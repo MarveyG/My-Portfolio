@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resolve — Case Study | Marvellous</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-mark">Marvellous Afolabi <span>Portfolio</span></a>
+    <div class="nav-links">
+      <a href="index.html#work">Projects</a>
+      <a href="about.html">About</a>
+      <div class="nav-contact-wrap" data-contact-dropdown>
+        <button class="nav-contact" type="button" aria-haspopup="true" aria-expanded="false">
+          Contact me <span aria-hidden="true">↗</span>
+        </button>
+        <div class="nav-contact-menu" role="menu">
+          <a href="https://wa.me/2347038646496" target="_blank" rel="noopener" role="menuitem" class="nav-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39c1.44.79 3.06 1.2 4.71 1.2h.01c5.46 0 9.9-4.45 9.9-9.9C21.91 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.19 1.25-1.95 1.42-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.01.9 2.16.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.19.5.3.07.11.07.62-.17 1.3z"/></svg>
+            WhatsApp
+          </a>
+          <a href="contact.html" role="menuitem" class="nav-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="cs-hero">
+  <div class="wrap">
+    <a href="index.html#work" class="cs-back">← Back to work</a>
+    <span class="status status-live">Live</span>
+    <h1>Resolve — Redesigning a Fintech Admin Dashboard for a Multi-Branch Lending Business</h1>
+    <p class="cs-tagline">A ground-up redesign of an outdated lending dashboard — adding issue escalation, SLA tracking, audit logs, and multi-state branch monitoring. Live and in active use.</p>
+
+    <div class="cs-meta-grid">
+      <div>
+        <div class="cs-meta-label">Role</div>
+        <div class="cs-meta-value">Product Designer</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Scope</div>
+        <div class="cs-meta-value">Full dashboard redesign + new features</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Access</div>
+        <div class="cs-meta-value">Admin-only, login required</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Status</div>
+        <div class="cs-meta-value">Live, in active use</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cs-shot-figure" data-reveal>
+    <div class="device-solo">
+      <div class="device-bar"><span></span><span></span><span></span></div>
+      <img class="cs-shot" src="images/resolve-dashboard.png" alt="Resolve dashboard — revenue, loans, savings overview with charts">
+    </div>
+    <p class="cs-shot-caption">Resolve dashboard — live build (member names shown are test data)</p>
+  </div>
+</div>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">01 — Context</div>
+    <div class="cs-body">
+      <h2>Modernizing how a lending business runs</h2>
+      <p>Resolve is a fintech admin dashboard used to manage a lending business end to end — from onboarding users to tracking active loans and monitoring overall business performance. I was brought on to redesign the platform's existing dashboard, which had grown outdated, alongside adding new features the business needed. Resolve is live and currently in use.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">02 — The Problem</div>
+    <div class="cs-body">
+      <h2>An outdated system running a growing business</h2>
+      <p>Before the redesign, the team was working with a dashboard that had become outdated — manual and error-prone in places, with data fragmented across different views rather than unified, and limited visibility into loan status and service-level performance.</p>
+      <p>On top of modernizing the interface itself, the business wanted deeper statistical information and analysis built in, plus a set of new features that hadn't existed in the original version — including the ability to monitor branches across multiple states from one place.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">03 — Constraints</div>
+    <div class="cs-body">
+      <h2>A dense, multi-layered design problem</h2>
+      <p>The dashboard needed to handle a high volume of complex data — user profiles, loan records, statuses — without becoming overwhelming. It had to meet compliance and audit requirements, meaning certain actions and histories needed to be tracked and traceable, not just visible. It needed to support multiple user roles with different permissions and views rather than a single generic admin experience.</p>
+      <p>A major new addition in this redesign was multi-branch monitoring — the business operates across multiple states, and the dashboard needed to let administrators view and compare performance across branches from one unified interface, rather than treating each location as a separate silo. Underlying all of it was the challenge of making dense financial and operational data usable for non-technical staff — administrators who needed to act on the information quickly, not decode it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">04 — Process &amp; Solution</div>
+    <div class="cs-body">
+      <h2>From silos to a single unified view</h2>
+      <p>I redesigned the dashboard around clearer information hierarchy — surfacing the statistics and analysis the business wanted without burying day-to-day operational tasks under them. Core to the rebuild was an issue management system with an escalation queue and SLA tracking, so problems could be flagged, routed, and resolved within accountable timeframes rather than getting lost.</p>
+
+      <p class="cs-persona-note">Who this is for</p>
+      <div class="ledger-card">
+        <div class="ledger-card-head">
+          <span class="lid">USER RECORD — ADM-0142</span>
+          <span class="lstatus">Active</span>
+        </div>
+        <div class="ledger-rows">
+          <div class="ledger-row">
+            <div class="lfield">Name</div>
+            <div class="lvalue ledger-name-row"><img class="ledger-avatar" src="images/persona-funmi-avatar.jpg" alt=""><strong>Funmi</strong></div>
+          </div>
+          <div class="ledger-row">
+            <div class="lfield">Role</div>
+            <div class="lvalue">Branch operations admin, manages 2 states</div>
+          </div>
+          <div class="ledger-row">
+            <div class="lfield">Context</div>
+            <div class="lvalue">Funmi processes 40–60 loan actions a day across two branches. She's not looking for more data — she's looking for the three things that need her attention right now.</div>
+          </div>
+          <div class="ledger-row">
+            <div class="lfield">Needs</div>
+            <div class="ltags">
+              <span>Fast issue triage</span>
+              <span>Cross-branch comparison</span>
+              <span>Traceable action history</span>
+            </div>
+          </div>
+          <div class="ledger-row">
+            <div class="lfield">Risk if unmet</div>
+            <div class="ltags risk">
+              <span>Missed SLA windows</span>
+              <span>Compliance gaps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p>I designed a multi-branch monitoring view, allowing administrators to track and compare performance across the business's branches in different states from a single, unified interface. I built in audit logs to satisfy compliance needs and give administrators a traceable history of key actions. User onboarding and profile management were redesigned to give admins full visibility into user data alongside the tools to act on it, and the interface was structured to accommodate different user roles rather than a one-size-fits-all view.</p>
+      <ul>
+        <li>Issue management with escalation queue and SLA tracking</li>
+        <li>Multi-branch, multi-state performance monitoring</li>
+        <li>Audit logs for compliance and traceability</li>
+        <li>Role-based views for different admin permission levels</li>
+        <li>Redesigned user onboarding and profile management</li>
+      </ul>
+
+      <div class="cs-diagram-label">Information architecture — the admin sidebar structure</div>
+      <div class="sidebar-ia">
+        <div class="sidebar-ia-rail">
+          <div class="rail-group-label">Operations</div>
+          <div class="rail-item active">Issue queue</div>
+          <div class="rail-item">Branches</div>
+          <div class="rail-item">Loans</div>
+          <div class="rail-item">Savings &amp; withdrawals</div>
+          <div class="rail-group-label">People</div>
+          <div class="rail-item">Members</div>
+          <div class="rail-item">Customers</div>
+          <div class="rail-group-label">Oversight</div>
+          <div class="rail-item">Reports &amp; analytics</div>
+          <div class="rail-item">Audit logs</div>
+        </div>
+        <div class="sidebar-ia-detail">
+          <h4>Issue queue</h4>
+          <p>The default landing view for admins — every open issue, its severity, and its SLA countdown, so the most urgent item is never more than one glance away.</p>
+        </div>
+      </div>
+
+      <div class="cs-diagram-label">User flow — escalating and resolving a flagged issue</div>
+      <div class="audit-checklist">
+        <div class="audit-item">
+          <div class="audit-check">✓</div>
+          <div class="audit-item-body"><strong>Issue flagged</strong><span>Auto-detected or reported by a branch admin</span><span class="audit-timestamp">STEP 1</span></div>
+        </div>
+        <div class="audit-item">
+          <div class="audit-check">✓</div>
+          <div class="audit-item-body"><strong>Severity tagged &amp; routed</strong><span>Enters the escalation queue with an SLA countdown</span><span class="audit-timestamp">STEP 2</span></div>
+        </div>
+        <div class="audit-item">
+          <div class="audit-check">✓</div>
+          <div class="audit-item-body"><strong>Admin contacts member</strong><span>Quick-reply templates speed up first response</span><span class="audit-timestamp">STEP 3</span></div>
+        </div>
+        <div class="audit-item">
+          <div class="audit-check">✓</div>
+          <div class="audit-item-body"><strong>Resolution logged</strong><span>Action recorded to the audit trail automatically</span><span class="audit-timestamp">STEP 4</span></div>
+        </div>
+      </div>
+
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-issues-contact-member.png" alt="Issue management — contact member conversation with severity tag and quick templates">
+          <p class="cs-shot-caption">Issue management — member conversation, severity tagging, quick-reply templates</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-select-branch.png" alt="Select a branch — Oyo Branch and Kwara Branch with active loans and open issues">
+          <p class="cs-shot-caption">Multi-branch monitoring — switch between branches, each with its own loan and issue metrics</p>
+        </div>
+      </div>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-edit-profile-documents.png" alt="Compliance documents with verified and pending status — audit trail">
+          <p class="cs-shot-caption">Compliance documents — verified/pending status per document, with upload history</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-add-member-modal.png" alt="Add new member form — onboarding">
+          <p class="cs-shot-caption">Member onboarding — add new member</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">Once onboarded, each member has a full profile — personal, business, and financial information, credit score, loan summary, and verified guarantors — giving admins everything they need in one place instead of piecing it together across screens.</p>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/resolve-member-profile.png" alt="Full member profile with credit score, loan summary, and guarantor information">
+        <p class="cs-shot-caption">Member profile — credit score, loan summary, guarantors, verified residence</p>
+      </div>
+
+      <p style="margin-top:8px;">Loan issuance runs as a guided two-step flow — loan details first, then documentation and review — with the interest, repayment amount, and due date all calculated and shown before the loan is confirmed, so there's no ambiguity for the admin issuing it.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-create-loan.png" alt="Create new loan — member selection, loan amount, duration, and summary">
+          <p class="cs-shot-caption">Create loan — amount, duration, and full repayment summary before confirming</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-savings-details.png" alt="Savings details — balance over time, deposits vs withdrawals, transaction history">
+          <p class="cs-shot-caption">Savings details — balance trend and full transaction history per member</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">The redesign also covers the business side — a Customers view for the corporate entities registered on the platform — and a granular notification system so admins can control exactly which events (loan status changes, failed transactions, suspicious activity) they're alerted on.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-customers.png" alt="Customers — registered business entities">
+          <p class="cs-shot-caption">Customers — registered business entities (shown with repeated test data)</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-notifications.png" alt="Notification settings — granular control over alerts">
+          <p class="cs-shot-caption">Notification settings — per-event control over alerts</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">A dedicated Reports &amp; Analytics view answers the "deeper statistical information" ask directly — portfolio-at-risk tracking, revenue breakdown, savings growth trends, member insights, and a top-defaulters list, all in one place for leadership to review without digging through raw tables.</p>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/resolve-reports-analytics.png" alt="Reports and Analytics — PAR, revenue summary, savings growth, member insights, top defaulters">
+        <p class="cs-shot-caption">Reports &amp; Analytics — portfolio risk, revenue, and member insights in one view</p>
+      </div>
+
+      <p style="margin-top:8px;">Withdrawals get the same treatment as loans — a filterable list with status tracking, plus a guided creation flow that shows the withdrawal summary before it's confirmed.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-withdrawals.png" alt="Withdrawals list with status filters and summary metrics">
+          <p class="cs-shot-caption">Withdrawals — filterable list with status tracking</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-withdrawal-modal.png" alt="Create new withdrawal modal">
+          <p class="cs-shot-caption">Create withdrawal — guided flow with summary before confirming</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">The redesign also extended to the product's public-facing surface — a marketing landing page and login screen — so the platform presents a consistent, professional face before an admin even reaches the dashboard.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-landing-page.png" alt="Public-facing admin landing page">
+          <p class="cs-shot-caption">Public landing page</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/resolve-login.png" alt="Login screen">
+          <p class="cs-shot-caption">Login screen</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">05 — Outcome</div>
+    <div class="cs-body">
+      <h2>Live, and running the business today</h2>
+      <p>Resolve replaced the business's outdated system and is live in active use today, giving administrators modern visibility into loans, users, and business performance across every branch, along with the issue-tracking and compliance infrastructure the previous version lacked.</p>
+      <p><em style="color:var(--muted); font-style:italic;">Note: Resolve is an internal, admin-only tool behind login and is not publicly browsable. Screens shown here are from the design files.</em></p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cs-nextprev">
+    <a href="case-study-elevate.html" class="np-card" style="text-align:right;">
+      <span class="np-link">← Previous</span>
+      <span class="np-title">Elevate</span>
+    </a>
+    <a href="case-study-marves.html" class="np-card">
+      <span class="np-link">Next →</span>
+      <span class="np-title">Marves</span>
+    </a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div class="footer-note">Marvellous · Product Designer, Lagos / Remote</div>
+    <div class="footer-links">
+      <a href="index.html#work">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="mailto:afolabimarvellous07@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="motion.js" defer></script>
+</body>
+</html>

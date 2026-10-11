@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marves — Case Study | Marvellous</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-mark">Marvellous Afolabi <span>Portfolio</span></a>
+    <div class="nav-links">
+      <a href="index.html#work">Projects</a>
+      <a href="about.html">About</a>
+
+      <div class="nav-contact-wrap" data-contact-dropdown>
+        <button class="nav-contact" type="button" aria-haspopup="true" aria-expanded="false">
+          Contact me <span aria-hidden="true">↗</span>
+        </button>
+        <div class="nav-contact-menu" role="menu">
+          <a href="https://wa.me/2347038646496" target="_blank" rel="noopener" role="menuitem" class="nav-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39c1.44.79 3.06 1.2 4.71 1.2h.01c5.46 0 9.9-4.45 9.9-9.9C21.91 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.19 1.25-1.95 1.42-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.01.9 2.16.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.19.5.3.07.11.07.62-.17 1.3z"/></svg>
+            WhatsApp
+          </a>
+          <a href="contact.html" role="menuitem" class="nav-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="cs-hero">
+  <div class="wrap">
+    <a href="index.html#work" class="cs-back">← Back to work</a>
+    <span class="status status-pre">Pre-launch</span>
+    <h1>Marves — Building a Nigeria-First Marketplace for Small Businesses</h1>
+    <p class="cs-tagline">A commission-based, multi-vendor marketplace giving small and medium Nigerian businesses a low-friction way to sell online — designed and built end to end as founder.</p>
+
+    <div class="cs-meta-grid">
+      <div>
+        <div class="cs-meta-label">Role</div>
+        <div class="cs-meta-value">Founder &amp; Product Designer</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Scope</div>
+        <div class="cs-meta-value">Product design, IA, dev</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Stack</div>
+        <div class="cs-meta-value">React, Supabase, Paystack, Vercel</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Status</div>
+        <div class="cs-meta-value">Pre-launch, vendor pilot planned</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cs-shot-figure" data-reveal>
+    <div class="device-stack">
+      <div class="hero-devices-stage">
+        <div class="hero-laptop">
+          <div class="hero-laptop-screen">
+            <div class="hero-laptop-screen-inner">
+              <img src="images/marves-homepage.png" alt="Marves homepage — storefront hero, category tiles, and trending products">
+            </div>
+          </div>
+          <div class="hero-laptop-base"></div>
+        </div>
+        <div class="hero-phone">
+          <div class="hero-phone-notch"></div>
+          <img src="images/marves-homepage.png" alt="Marves homepage on mobile">
+        </div>
+      </div>
+    </div>
+    <p class="cs-shot-caption">Marves homepage — live build. Category and product imagery shown is stock photography standing in for real vendor photos ahead of launch.</p>
+  </div>
+</div>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">01 — Context &amp; Problem</div>
+    <div class="cs-body">
+      <h2>A pattern too consistent to ignore</h2>
+      <p>As a designer with technical skills, I was repeatedly approached by people in my network wanting to sell products online — some needed a custom e-commerce build, others just wanted a place to list goods without building a full store. My default answer was Shopify, but as the requests kept coming, I noticed a pattern: these were small Nigerian sellers who found Shopify's cost structure, setup complexity, and lack of local payment and logistics support to be real barriers.</p>
+      <p>That gap — a low-friction, Nigeria-first marketplace for small vendors — became the starting point for Marves. Further research surfaced a couple of existing players addressing similar problems, which sharpened rather than killed the idea: it confirmed demand and pushed me to think about what I'd do differently, from commission structure to vendor onboarding to local payment rails via Paystack.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">02 — Constraints</div>
+    <div class="cs-body">
+      <h2>Designing lean, on purpose</h2>
+      <p>As a self-funded founder-designer, Marves faced real resource constraints from the start: no external capital for large-scale infrastructure or hosting, and no marketing budget to compete nationally or globally against funded players in the space.</p>
+      <p>This meant design decisions had to prioritize lean, scalable architecture — Supabase, Vercel — over premature investment in features that wouldn't matter until there was real vendor volume. It shaped a go-slow, validate-first approach rather than a race to launch.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">03 — Process</div>
+    <div class="cs-body">
+      <h2>Researching the drop-off point</h2>
+
+      <div class="cs-bold-headline">
+        <h3>Who is Marves actually for?</h3>
+        <div class="cs-scatter-tags">
+          <span class="cs-scatter-tag">not technical</span>
+          <span class="cs-scatter-tag">low budget</span>
+          <span class="cs-scatter-tag">needs trust fast</span>
+          <span class="cs-scatter-tag">sells on WhatsApp today</span>
+          <span class="cs-scatter-tag">wants to look legit</span>
+        </div>
+      </div>
+
+      <p class="cs-persona-note">Who this is for</p>
+      <div class="cs-persona-card">
+        <div>
+          <div class="cs-persona-avatar"><img src="images/persona-adaeze-avatar.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="cs-persona-name">Adaeze</div>
+          <div class="cs-persona-role">Small business owner, Lagos</div>
+          <p class="cs-persona-blurb">Adaeze represents the seller Marves is designed around — someone already selling informally through WhatsApp and Instagram DMs, who wants a real storefront but has been put off by Shopify's cost and setup complexity. She's confident running her business day to day, but not confident setting up software from scratch.</p>
+          <div class="cs-persona-cols">
+            <div class="cs-persona-col goals">
+              <h4>Goals</h4>
+              <ul>
+                <li>Get a shareable storefront live without hiring a developer</li>
+                <li>Understand exactly what she'll pay in fees, upfront</li>
+                <li>Look credible to new customers who don't know her yet</li>
+              </ul>
+            </div>
+            <div class="cs-persona-col pain">
+              <h4>Frustrations</h4>
+              <ul>
+                <li>Shopify's cost and setup steps feel built for a bigger business</li>
+                <li>Payment and logistics options that don't fit Nigerian rails</li>
+                <li>Fear of getting stuck mid-signup and giving up</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p>I ran competitor and market analysis to understand where existing platforms — both global (Shopify) and local alternatives — fell short for small Nigerian vendors, particularly around cost, setup complexity, and payment and logistics fit.</p>
+      <p>A core focus of this research was onboarding and registration friction: since small business owners are often not technical, I mapped where users were likely to drop off and designed the onboarding flow specifically to minimize that — reducing steps, clarifying what's needed upfront, and avoiding assumptions about technical fluency.</p>
+      <div class="cs-media-grid">
+        <figure class="competitor-artifact">
+          <img class="cs-shot" src="images/finstore-competitor-screen.webp" alt="Finstore merchant app screen used in Marves competitor analysis">
+          <figcaption><strong>Competitor scan — Finstore</strong><br>Its mobile-first merchant tooling covers store setup, orders, payments, and inventory. This reinforced Marves' focus on a low-friction, locally relevant onboarding experience.</figcaption>
+        </figure>
+        <div>
+          <img class="cs-shot" src="images/marves-onboarding-1-basics.png" alt="Marves vendor onboarding — store basics step" style="aspect-ratio:4/3; object-fit:cover; object-position:top;">
+        </div>
+      </div>
+
+      <div class="cs-diagram">
+        <div class="cs-diagram-label">Information architecture — the two sides of Marves</div>
+        <svg viewBox="0 0 980 360" xmlns="http://www.w3.org/2000/svg">
+          <rect class="node-box highlight" x="430" y="10" width="140" height="46" rx="8"/>
+          <text class="node-text" x="500" y="38" text-anchor="middle">Marves</text>
+
+          <path class="flow-line" d="M 500 56 L 230 100"/>
+          <path class="flow-line" d="M 500 56 L 730 100"/>
+
+          <rect class="node-box" x="140" y="100" width="180" height="46" rx="8"/>
+          <text class="node-text" x="230" y="128" text-anchor="middle">Buyer side</text>
+
+          <rect class="node-box" x="640" y="100" width="180" height="46" rx="8"/>
+          <text class="node-text" x="730" y="128" text-anchor="middle">Vendor side</text>
+
+          <path class="flow-line" d="M 230 146 L 120 190"/>
+          <path class="flow-line" d="M 230 146 L 340 190"/>
+          <path class="flow-line" d="M 730 146 L 640 190"/>
+          <path class="flow-line" d="M 730 146 L 840 190"/>
+
+          <rect class="node-box" x="30" y="190" width="180" height="70" rx="8"/>
+          <text class="node-text" x="120" y="218" text-anchor="middle">Browse marketplace</text>
+          <text class="node-subtext" x="120" y="238" text-anchor="middle">Category + price filters</text>
+
+          <rect class="node-box" x="250" y="190" width="180" height="70" rx="8"/>
+          <text class="node-text" x="340" y="218" text-anchor="middle">Checkout</text>
+          <text class="node-subtext" x="340" y="238" text-anchor="middle">Cart → Delivery → Payment</text>
+
+          <rect class="node-box" x="550" y="190" width="180" height="70" rx="8"/>
+          <text class="node-text" x="640" y="218" text-anchor="middle">4-step onboarding</text>
+          <text class="node-subtext" x="640" y="238" text-anchor="middle">Basics → Branding → Payout</text>
+
+          <rect class="node-box" x="750" y="190" width="180" height="70" rx="8"/>
+          <text class="node-text" x="840" y="218" text-anchor="middle">Product management</text>
+          <text class="node-subtext" x="840" y="238" text-anchor="middle">Add / edit listings</text>
+
+          <path class="flow-line" d="M 120 260 L 120 280"/>
+          <path class="flow-line" d="M 640 260 L 640 280"/>
+
+          <rect class="node-box" x="30" y="280" width="180" height="70" rx="8"/>
+          <text class="node-text" x="120" y="308" text-anchor="middle">Vendor storefront</text>
+          <text class="node-subtext" x="120" y="328" text-anchor="middle">Products + About tabs</text>
+
+          <rect class="node-box" x="550" y="280" width="180" height="70" rx="8"/>
+          <text class="node-text" x="640" y="308" text-anchor="middle">Vendor dashboard</text>
+          <text class="node-subtext" x="640" y="328" text-anchor="middle">Revenue, orders, settings</text>
+        </svg>
+      </div>
+
+      <div class="cs-diagram">
+        <div class="cs-diagram-label">User flow — vendor onboarding (the drop-off point this research targeted)</div>
+        <svg viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg">
+          <rect class="node-box" x="10" y="55" width="150" height="60" rx="8"/>
+          <text class="step-num" x="30" y="80">1</text>
+          <text class="node-text" x="95" y="82" text-anchor="middle">Sign up</text>
+          <text class="node-subtext" x="95" y="100" text-anchor="middle">Toggle to "sell"</text>
+
+          <path class="flow-line" d="M 160 85 L 205 85"/>
+          <polygon class="flow-arrow" points="205,80 215,85 205,90"/>
+
+          <rect class="node-box" x="215" y="55" width="150" height="60" rx="8"/>
+          <text class="step-num" x="235" y="80">2</text>
+          <text class="node-text" x="290" y="82" text-anchor="middle">Store basics</text>
+          <text class="node-subtext" x="290" y="100" text-anchor="middle">Name, URL, state</text>
+
+          <path class="flow-line" d="M 365 85 L 410 85"/>
+          <polygon class="flow-arrow" points="410,80 420,85 410,90"/>
+
+          <rect class="node-box" x="420" y="55" width="150" height="60" rx="8"/>
+          <text class="step-num" x="440" y="80">3</text>
+          <text class="node-text" x="495" y="82" text-anchor="middle">Branding</text>
+          <text class="node-subtext" x="495" y="100" text-anchor="middle">Logo, banner (optional)</text>
+
+          <path class="flow-line" d="M 570 85 L 615 85"/>
+          <polygon class="flow-arrow" points="615,80 625,85 615,90"/>
+
+          <rect class="node-box" x="625" y="55" width="150" height="60" rx="8"/>
+          <text class="step-num" x="645" y="80">4</text>
+          <text class="node-text" x="700" y="82" text-anchor="middle">Payout details</text>
+          <text class="node-subtext" x="700" y="100" text-anchor="middle">Commission shown upfront</text>
+
+          <path class="flow-line" d="M 775 85 L 820 85"/>
+          <polygon class="flow-arrow" points="820,80 830,85 820,90"/>
+
+          <rect class="node-box highlight" x="830" y="55" width="60" height="60" rx="8"/>
+          <text class="node-text" x="860" y="90" text-anchor="middle">Live</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">04 — Solution</div>
+
+    <div class="cs-body">
+      <h2>A storefront without the overhead</h2>
+      <p>Marves gives small and medium-scale businesses — many of whom can't afford or don't want to build a custom website — a fast, low-friction way to get a digital storefront online and start selling without needing a physical location.</p>
+      <p>Beyond just listing products, it handles inventory management and gives vendors visibility into their transactions and profits, functioning less like a simple listing site and more like a lightweight, all-in-one operations tool for small sellers.</p>
+      <ul>
+        <li>Vendor onboarding built around minimal technical assumptions</li>
+        <li>Commission-based payments via Paystack, built for Nigerian payment rails</li>
+        <li>Inventory and order management per vendor</li>
+        <li>Order conflict resolution across concurrent purchases</li>
+      </ul>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-signup-buyer.png" alt="Marves signup — buyer path">
+          <p class="cs-shot-caption">Buyer signup path</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-signup-seller.png" alt="Marves signup — seller path">
+          <p class="cs-shot-caption">Seller signup path — same form, single toggle to switch intent</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">Once a vendor signs up to sell, a four-step wizard walks them through everything needed to launch a store — store basics (including Nigerian state selection), branding, payout bank details, and go-live — with the commission structure shown transparently at every pricing step rather than buried in fine print.</p>
+
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-onboarding-1-basics.png" alt="Store setup — step 1, store basics">
+          <p class="cs-shot-caption">Step 1 — Store basics (name, URL, category, state)</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-onboarding-2-branding.png" alt="Store setup — step 2, branding">
+          <p class="cs-shot-caption">Step 2 — Branding (logo, banner, socials, optional)</p>
+        </div>
+      </div>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-onboarding-3-payment.png" alt="Store setup — step 3, payout details">
+          <p class="cs-shot-caption">Step 3 — Payout details, with commission shown transparently</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-onboarding-4-golive.png" alt="Store setup — step 4, store live confirmation">
+          <p class="cs-shot-caption">Step 4 — Store live, ready to share and add products</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">Product creation adapts to what's being sold — physical products get stock, weight, and delivery-estimate fields, while digital products swap those for file upload and download-limit settings, with a live earnings preview showing exactly what the vendor keeps after the service fee.</p>
+
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-product-form-filled.png" alt="Add product form — physical product, filled in">
+          <p class="cs-shot-caption">Add product — physical product, filled in with images and live earnings preview</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-product-form-digital.png" alt="Add product form — digital product">
+          <p class="cs-shot-caption">Add product — digital product fields</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">Once a store is live, vendors get an operational dashboard — revenue, orders, and pending items at a glance — plus store settings for managing contact details, return policy, and shipping terms without needing to touch support.</p>
+
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-vendor-dashboard.png" alt="Vendor dashboard — overview with revenue, orders, and quick actions">
+          <p class="cs-shot-caption">Vendor dashboard — overview</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-store-settings.png" alt="Vendor store settings — profile, contact, and policies">
+          <p class="cs-shot-caption">Store settings — profile, contact &amp; policies</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">On the buyer side, the marketplace browse page lets shoppers filter by category, product type, and price, while each vendor also gets their own branded storefront — a dedicated page with their products, story, and contact details, shareable as its own link.</p>
+
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/marves-browse-marketplace.png" alt="Marketplace browse page with category and price filters">
+        <p class="cs-shot-caption">Marketplace browse page, shown here with test listings used during QA</p>
+      </div>
+
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-storefront-products.png" alt="Individual vendor storefront — products tab">
+          <p class="cs-shot-caption">Vendor storefront — Products tab</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-storefront-about.png" alt="Individual vendor storefront — about tab">
+          <p class="cs-shot-caption">Vendor storefront — About tab</p>
+        </div>
+      </div>
+
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/marves-product-detail.png" alt="Product detail page">
+        <p class="cs-shot-caption">Product detail page</p>
+      </div>
+
+      <p style="margin-top:8px;">Checkout runs as a clear three-step flow — cart, delivery, payment — with the service fee and delivery cost itemized before the buyer ever reaches Paystack, so there are no surprise charges at the point of payment.</p>
+
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-checkout-cart.png" alt="Checkout — step 1, cart review">
+          <p class="cs-shot-caption">Checkout step 1 — Cart review</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/marves-checkout-delivery.png" alt="Checkout — step 2, delivery details">
+          <p class="cs-shot-caption">Checkout step 2 — Delivery details</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">05 — Outcome</div>
+    <div class="cs-body">
+      <h2>Validated before it's live</h2>
+      <p>While Marves hasn't launched publicly yet, early validation has been strong. The people who originally came to me looking for an e-commerce solution — the same group whose requests sparked this project — responded enthusiastically when shown the direction Marves was taking, several expressing more interest in it than in generic platforms like Shopify.</p>
+      <p>This early signal, combined with the architectural groundwork already in place — vendor onboarding, commission-based payments, order conflict resolution — positions Marves for a vendor pilot once funding and timing align.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cs-nextprev">
+    <a href="case-study-resolve.html" class="np-card" style="text-align:right;">
+      <span class="np-link">← Previous</span>
+      <span class="np-title">Resolve</span>
+    </a>
+    <a href="case-study-xparience.html" class="np-card">
+      <span class="np-link">Next →</span>
+      <span class="np-title">Xparience</span>
+    </a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div class="footer-note">Marvellous · Product Designer, Lagos / Remote</div>
+    <div class="footer-links">
+      <a href="index.html#work">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="mailto:afolabimarvellous07@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="motion.js" defer></script>
+</body>
+</html>

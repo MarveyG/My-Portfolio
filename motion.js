@@ -1,0 +1,99 @@
+/* Marvellous portfolio — scroll motion system
+   Adds .is-visible to any [data-reveal] element as it enters the viewport,
+   with optional stagger via [data-reveal-group] siblings. */
+(function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var targets = document.querySelectorAll('[data-reveal]');
+  if (!targets.length) return;
+
+  if (reduced || !('IntersectionObserver' in window)) {
+    targets.forEach(function (el) { el.classList.add('is-visible'); });
+    return;
+  }
+
+  // Stagger children within the same reveal group
+  var groups = {};
+  targets.forEach(function (el) {
+    var group = el.getAttribute('data-reveal-group') || '__none__';
+    groups[group] = groups[group] || [];
+    groups[group].push(el);
+  });
+  Object.keys(groups).forEach(function (key) {
+    if (key === '__none__') return;
+    groups[key].forEach(function (el, i) {
+      el.style.setProperty('--reveal-delay', Math.min(i * 0.08, 0.4) + 's');
+    });
+  });
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+  targets.forEach(function (el) { observer.observe(el); });
+
+  // --- THEME SYSTEM ---
+  function initTheme() {
+    var navLinks = document.querySelector('.nav-links');
+    if (!navLinks) return;
+
+    var toggle = document.createElement('button');
+    toggle.className = 'theme-toggle';
+    toggle.ariaLabel = 'Toggle theme';
+    toggle.innerHTML = '<span class="sun">☀️</span><span class="moon">🌙</span>';
+    navLinks.prepend(toggle);
+
+    var saved = localStorage.getItem('marve-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+
+    toggle.addEventListener('click', function() {
+      var current = document.documentElement.getAttribute('data-theme');
+      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var next = isDark ? 'light' : 'dark';
+      
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('marve-theme', next);
+    });
+  }
+  
+  initTheme();
+})();
+
+/* Contact dropdown — WhatsApp / Email menu on the nav "Contact me" button */
+(function () {
+  var wraps = document.querySelectorAll('[data-contact-dropdown]');
+  if (!wraps.length) return;
+
+  wraps.forEach(function (wrap) {
+    var btn = wrap.querySelector('.nav-contact');
+    if (!btn) return;
+
+    function close() {
+      wrap.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+    function open() {
+      wraps.forEach(function (w) { if (w !== wrap) w.classList.remove('is-open'); });
+      wrap.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (wrap.classList.contains('is-open')) close(); else open();
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target)) close();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+  });
+})();

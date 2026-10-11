@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevate — Case Study | Marvellous</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-mark">Marvellous Afolabi <span>Portfolio</span></a>
+    <div class="nav-links">
+      <a href="index.html#work">Projects</a>
+      <a href="about.html">About</a>
+      <div class="nav-contact-wrap" data-contact-dropdown>
+        <button class="nav-contact" type="button" aria-haspopup="true" aria-expanded="false">
+          Contact me <span aria-hidden="true">↗</span>
+        </button>
+        <div class="nav-contact-menu" role="menu">
+          <a href="https://wa.me/2347038646496" target="_blank" rel="noopener" role="menuitem" class="nav-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39c1.44.79 3.06 1.2 4.71 1.2h.01c5.46 0 9.9-4.45 9.9-9.9C21.91 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.19 1.25-1.95 1.42-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.01.9 2.16.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.19.5.3.07.11.07.62-.17 1.3z"/></svg>
+            WhatsApp
+          </a>
+          <a href="contact.html" role="menuitem" class="nav-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="cs-hero">
+  <div class="wrap">
+    <a href="index.html#work" class="cs-back">← Back to work</a>
+    <span class="status status-dev">In development</span>
+    <h1>Elevate — Designing a Psychometric Leadership Diagnostic Platform</h1>
+    <p class="cs-tagline">A multi-tenant coaching SaaS built around a 60-question leadership assessment — designed end to end, from marketing site to coach dashboard.</p>
+
+    <div class="cs-meta-grid">
+      <div>
+        <div class="cs-meta-label">Role</div>
+        <div class="cs-meta-value">Product Designer</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Scope</div>
+        <div class="cs-meta-value">Website, assessment UX, web app, coach dashboard</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Domain</div>
+        <div class="cs-meta-value">Leadership coaching, psychometrics</div>
+      </div>
+      <div>
+        <div class="cs-meta-label">Status</div>
+        <div class="cs-meta-value">In development</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cs-shot-figure" data-reveal>
+    <div class="device-solo">
+      <div class="device-bar"><span></span><span></span><span></span></div>
+      <img class="cs-shot" src="images/elevate-admin-dashboard.png" alt="Elevate admin dashboard — coaches, clients, platform performance, domain overview">
+    </div>
+    <p class="cs-shot-caption">Elevate admin dashboard — live build (names and figures shown are test data)</p>
+  </div>
+</div>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">01 — Context</div>
+    <div class="cs-body">
+      <h2>A diagnostic tool for coaches, at scale</h2>
+      <p>Elevate is a psychometric leadership diagnostic platform built for a coaching client, centered on a 60-question assessment that generates a proprietary composite mindset score. The platform was designed as a multi-tenant SaaS product, allowing coaches to administer assessments and manage results across multiple clients.</p>
+      <p>I was engaged to design the full experience — the marketing website, the assessment and question-flow logic, the web app itself, and the coach-facing dashboard for the multi-tenant side.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">02 — The Problem</div>
+    <div class="cs-body">
+      <h2>Four layers of complexity at once</h2>
+      <p>The brief arrived layered with complexity: the underlying psychometric scoring logic was intricate and unfamiliar to me going in, the client's vision for the product was still taking shape and evolved as we worked, the domain itself — leadership coaching and psychometric assessment — was new territory for me as a designer, and the product needed a multi-tenant structure to support coaches managing multiple clients simultaneously.</p>
+      <p>Untangling which of these was a design problem versus a business-logic or domain problem was, in itself, the first real challenge.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">03 — Constraints</div>
+    <div class="cs-body">
+      <h2>Designing against a moving target</h2>
+      <p>With the concept still solidifying on the client's end, I had to design without a fully fixed spec — building in a way that could flex as the scoring logic and product vision were refined, rather than locking into decisions too early.</p>
+      <p>The multi-tenant requirement added structural demands most single-user tools don't have: the dashboard needed to work for a coach managing many clients' results, not just one user's own data.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">04 — Process &amp; Solution</div>
+    <div class="cs-body">
+      <h2>Understanding as its own design task</h2>
+      <p>I spent significant time upfront getting to a clear understanding of the assessment logic and scoring model before designing around it with confidence — treating comprehension as its own design task, not a preamble to one.</p>
+
+      <p class="cs-persona-note">Who this is for</p>
+      <div class="scorecard-wrap">
+        <div class="score-ring">
+          <svg viewBox="0 0 180 180" width="180" height="180">
+            <circle class="ring-bg" cx="90" cy="90" r="80"/>
+            <circle class="ring-fill" cx="90" cy="90" r="80" stroke-dasharray="502" stroke-dashoffset="126"/>
+          </svg>
+          <div class="score-ring-label">
+            <div class="num">75%</div>
+            <div class="lbl">Composite</div>
+          </div>
+        </div>
+        <div>
+          <div class="scorecard-name-row">
+            <img class="scorecard-avatar" src="images/persona-kunle-avatar.jpg" alt="">
+            <div class="scorecard-name">Kunle</div>
+          </div>
+          <div class="scorecard-role">Mid-level manager, first leadership role</div>
+          <p class="scorecard-blurb">Kunle was promoted for being technically excellent, not for people skills he's never had to formally develop. He wants to know, concretely, what "being a better leader" means for him — not generic advice.</p>
+          <div class="scorecard-domains">
+            <div class="scorecard-domain-row"><span class="dlabel">Self-Perception</span><div class="dbar"><span style="width:82%"></span></div></div>
+            <div class="scorecard-domain-row"><span class="dlabel">Achievement Capacity</span><div class="dbar"><span style="width:88%"></span></div></div>
+            <div class="scorecard-domain-row"><span class="dlabel">Interpersonal Influence</span><div class="dbar"><span style="width:54%"></span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <p>Once that clicked, I designed the full landing page and marketing site — homepage, coaches page, pricing, and contact — the assessment and question-flow experience for end users, the results and score presentation, and the coach dashboard for managing multiple clients across the multi-tenant structure.</p>
+
+      <div class="cs-diagram-label">Information architecture — grouped by who uses each part</div>
+      <div class="domain-clusters">
+        <div class="domain-cluster">
+          <h4>Marketing site</h4>
+          <ul>
+            <li>Homepage</li>
+            <li>Coaches</li>
+            <li>Pricing</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+        <div class="domain-cluster">
+          <h4>Client experience</h4>
+          <ul>
+            <li>60-question assessment</li>
+            <li>Composite score &amp; domains</li>
+            <li>Client profile &amp; goals</li>
+          </ul>
+        </div>
+        <div class="domain-cluster">
+          <h4>Coach dashboard</h4>
+          <ul>
+            <li>Assessment builder</li>
+            <li>Scoring configuration</li>
+            <li>Session calendar</li>
+            <li>Client management</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cs-diagram-label">User flow — from assessment to coaching program</div>
+      <div class="roadmap-flow">
+        <div class="roadmap-step">
+          <div class="rnum">1</div>
+          <div class="rtitle">Take assessment</div>
+          <div class="rdesc">60 questions across diagnostic domains</div>
+        </div>
+        <div class="roadmap-step">
+          <div class="rnum">2</div>
+          <div class="rtitle">Get scored</div>
+          <div class="rdesc">Composite score + per-domain breakdown</div>
+        </div>
+        <div class="roadmap-step">
+          <div class="rnum">3</div>
+          <div class="rtitle">Matched program</div>
+          <div class="rdesc">Recommended coaching path from results</div>
+        </div>
+        <div class="roadmap-step">
+          <div class="rnum">4</div>
+          <div class="rtitle">Book a session</div>
+          <div class="rdesc">Individual or group, coach's availability</div>
+        </div>
+        <div class="roadmap-step">
+          <div class="rnum">5</div>
+          <div class="rtitle">Track growth</div>
+          <div class="rdesc">Progress and notes across sessions</div>
+        </div>
+      </div>
+
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/elevate-site-home-crop.png" alt="Elevate marketing homepage hero and product preview">
+        <p class="cs-shot-caption">Marketing homepage — translating the diagnostic concept for prospective coaches</p>
+      </div>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-site-coaches-crop.png" alt="Coaches landing page — problem, solution, and platform features">
+          <p class="cs-shot-caption">Coaches page — problem framing and platform capabilities</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-site-pricing-crop.png" alt="Pricing page — Starter, Pro, and Enterprise tiers">
+          <p class="cs-shot-caption">Pricing — tiered plans with a full feature comparison below</p>
+        </div>
+      </div>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-site-contact-crop.png" alt="Contact page with inquiry form and FAQ">
+          <p class="cs-shot-caption">Contact — inquiry form, direct contact details, FAQ</p>
+        </div>
+        <div data-reveal>
+          <div class="phone-shot"><img src="images/elevate-site-home-mobile-crop.png" alt="Mobile view of the marketing homepage"></div>
+          <p class="cs-shot-caption">Fully responsive — mobile view of the same homepage</p>
+        </div>
+      </div>
+      <ul>
+        <li>Marketing site translating a technical concept into approachable language</li>
+        <li>60-question assessment flow designed to avoid feeling like a chore</li>
+        <li>Score and results presentation</li>
+        <li>Coach dashboard for managing multiple clients within a multi-tenant structure</li>
+      </ul>
+      <p style="margin-top:8px;">Building an assessment starts with the question builder — organizing items by diagnostic domain (Self-Perception, Achievement Capacity, Interpersonal Influence, and others), with support for reverse-scored items where a high raw answer should count as a low score.</p>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/elevate-assessment-builder-questions.png" alt="Assessment builder — domain question builder with reverse scoring toggle">
+        <p class="cs-shot-caption">Assessment builder — domain question builder</p>
+      </div>
+
+      <p style="margin-top:8px;">Scoring configuration is where the psychometric complexity lives — rating-scale point values, per-domain question counts and weight distribution, and an automatic audit that flags every reverse-scored item so nothing gets miscalculated at publish time.</p>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/elevate-configure-scoring.png" alt="Configure scoring — rating scale, domain weight distribution, reverse-scored audit">
+        <p class="cs-shot-caption">Configure scoring — domain weights and reverse-scored audit</p>
+      </div>
+
+      <p style="margin-top:8px;">Before publishing, coaches get a live preview of exactly what the client will see, plus access controls — public marketplace visibility, retake rules — and distribution options, from a shareable link to assigning it directly to specific clients.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-assessment-builder-preview.png" alt="Assessment preview with access controls and distribution options">
+          <p class="cs-shot-caption">Live preview, access controls, and distribution</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-assessment-created.png" alt="Assessment created successfully confirmation">
+          <p class="cs-shot-caption">Publish confirmation — share link or list in the assessment hub</p>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">On the client side, completed assessments return a full breakdown — an overall composite score, per-domain performance, strengths versus growth areas, and a recommended coaching program based on the result.</p>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/elevate-assessment-results.png" alt="Assessment results — overall score, domain breakdown, strengths, growth opportunities">
+        <p class="cs-shot-caption">Assessment results — composite score and domain breakdown</p>
+      </div>
+
+      <p style="margin-top:8px;">Each client then gets a profile bringing everything together — progress, session history, growth trend, goals, and coach notes — so a coach walks into every session already knowing where the client stands.</p>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/elevate-client-profile.png" alt="Client profile — progress, session history, growth trend, goals, coach notes">
+        <p class="cs-shot-caption">Client profile — progress, goals, and coach notes in one view</p>
+      </div>
+
+      <p style="margin-top:8px;">Coaches manage their own side of the platform too: a dedicated account setup, a calendar view of scheduled sessions, and full session detail pages showing focus agenda, clinical context, and the client's latest assessment score right alongside the join-session button.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-coach-signup.png" alt="Coach account creation screen">
+          <p class="cs-shot-caption">Coach account setup</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-coach-calendar.png" alt="Coach dashboard session calendar">
+          <p class="cs-shot-caption">Session calendar</p>
+        </div>
+      </div>
+      <div class="cs-shot-figure" data-reveal>
+        <img class="cs-shot" src="images/elevate-session-details.png" alt="Session details — focus agenda, clinical context, mindset score integration">
+        <p class="cs-shot-caption">Session detail — agenda, context, and assessment score together</p>
+      </div>
+
+      <p style="margin-top:8px;">Scheduling covers both formats coaching happens in — one-on-one and group — plus a dedicated availability system so coaches control exactly when clients can book, down to session duration and buffer time between calls.</p>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-schedule-individual.png" alt="Schedule individual coaching session form">
+          <p class="cs-shot-caption">Schedule individual session</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-schedule-group.png" alt="Schedule group coaching session form">
+          <p class="cs-shot-caption">Schedule group session</p>
+        </div>
+      </div>
+      <div class="cs-shot-grid" data-reveal-group="shots">
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-sessions-list.png" alt="Sessions list with availability panel">
+          <p class="cs-shot-caption">Sessions overview with weekly availability</p>
+        </div>
+        <div data-reveal>
+          <img class="cs-shot" src="images/elevate-set-availability.png" alt="Set availability modal with duration and buffer settings">
+          <p class="cs-shot-caption">Set availability — duration, buffer, and booking rules</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-section" data-reveal>
+  <div class="wrap cs-section-inner">
+    <div class="cs-label">05 — Outcome</div>
+    <div class="cs-body">
+      <h2>A complete system for a complex product</h2>
+      <p>The result was a full-scope design system for a genuinely complex product: a marketing site that translates a technical psychometric concept into something approachable for prospective clients, an assessment flow that guides users through 60 questions without feeling like a chore, clear score presentation, and a coach dashboard capable of handling multiple clients within a multi-tenant structure.</p>
+      <p>The project pushed me to treat understanding a complex domain as a first-class part of the design process — before a single screen could be designed well, the underlying logic had to be genuinely understood, not just approximated.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cs-nextprev">
+    <a href="case-study-xparience.html" class="np-card" style="text-align:right;">
+      <span class="np-link">← Previous</span>
+      <span class="np-title">Xparience</span>
+    </a>
+    <a href="case-study-resolve.html" class="np-card">
+      <span class="np-link">Next →</span>
+      <span class="np-title">Resolve</span>
+    </a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div class="footer-note">Marvellous · Product Designer, Lagos / Remote</div>
+    <div class="footer-links">
+      <a href="index.html#work">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="mailto:afolabimarvellous07@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="motion.js" defer></script>
+</body>
+</html>
