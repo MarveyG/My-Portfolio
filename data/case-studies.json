@@ -1,0 +1,77 @@
+{
+  "updated": "2026-10-11",
+  "items": [
+    {
+      "slug": "marves",
+      "order": 1,
+      "indexLabel": "01 · Marketplace",
+      "title": "Marves",
+      "role": "Founder & Product Designer",
+      "description": "A Nigeria-first, commission-based marketplace giving small businesses a low-friction way to sell online — from onboarding to inventory to payouts.",
+      "status": { "label": "Pre-launch", "class": "status-pre" },
+      "tags": ["E-commerce", "Vendor tools", "Payments"],
+      "panelColor": "#6C3FC5",
+      "link": "case-study-marves.html",
+      "custom": true,
+      "media": {
+        "primary": { "src": "images/marves-vendor-dashboard.png", "alt": "Marves vendor dashboard showing revenue, orders, and quick actions" },
+        "secondary": { "src": "images/marves-onboarding-1-basics.png", "alt": "Marves seller onboarding screen" },
+        "layout": "stage"
+      }
+    },
+    {
+      "slug": "xparience",
+      "order": 2,
+      "indexLabel": "02 · Dating & Relationships",
+      "title": "Xparience",
+      "role": "Product Designer",
+      "description": "Redesigned onboarding and match logic for a premium dating app, then built its full marketing site, admin dashboard, and campaign posters.",
+      "status": { "label": "In development", "class": "status-dev" },
+      "tags": ["Mobile app", "Web", "Admin dashboard"],
+      "panelColor": "#006989",
+      "link": "case-study-xparience.html",
+      "custom": true,
+      "media": {
+        "primary": { "src": "images/xp-site-home-crop.png", "alt": "Xparience marketing website homepage" },
+        "secondary": { "src": "images/xp-onboarding-nonnegotiables.png", "alt": "Xparience mobile onboarding screen" },
+        "layout": "stage-phone"
+      }
+    },
+    {
+      "slug": "elevate",
+      "order": 3,
+      "indexLabel": "03 · Leadership SaaS",
+      "title": "Elevate",
+      "role": "Product Designer",
+      "description": "A psychometric leadership diagnostic platform — designed end to end for a multi-tenant coaching SaaS, from landing page to assessment to coach dashboard.",
+      "status": { "label": "In development", "class": "status-dev" },
+      "tags": ["SaaS", "Multi-tenant", "Assessment UX"],
+      "panelColor": "#19132D",
+      "link": "case-study-elevate.html",
+      "custom": true,
+      "media": {
+        "primary": { "src": "images/elevate-site-home-crop.png", "alt": "Elevate marketing website homepage" },
+        "secondary": { "src": "images/elevate-site-home-mobile-crop.png", "alt": "Elevate mobile website homepage" },
+        "layout": "stage-phone"
+      }
+    },
+    {
+      "slug": "resolve",
+      "order": 4,
+      "indexLabel": "04 · Fintech Operations",
+      "title": "Resolve",
+      "role": "Product Designer",
+      "description": "A full redesign of a lending business's admin dashboard — issue escalation, SLA tracking, audit logs, and multi-branch monitoring across states.",
+      "status": { "label": "Live", "class": "status-live" },
+      "tags": ["Fintech", "Admin dashboard", "Compliance"],
+      "panelColor": "#1E59BF",
+      "link": "case-study-resolve.html",
+      "custom": true,
+      "media": {
+        "primary": { "src": "images/resolve-dashboard.png", "alt": "Resolve lending dashboard showing performance metrics" },
+        "secondary": null,
+        "layout": "stage-solo"
+      }
+    }
+  ]
+}

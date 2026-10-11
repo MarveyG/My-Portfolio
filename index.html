@@ -73,87 +73,8 @@
       <p>Four case studies, four different roles</p>
     </div>
 
-    <div class="projects">
-
-      <a href="case-study-marves.html" class="project-card project-marves" data-index="01" data-reveal data-reveal-group="projects">
-        <div class="project-body">
-          <div class="project-index">01 · Marketplace</div>
-          <h3>Marves</h3>
-          <div class="project-role">Founder &amp; Product Designer</div>
-          <p class="project-desc">A Nigeria-first, commission-based marketplace giving small businesses a low-friction way to sell online — from onboarding to inventory to payouts.</p>
-          <div class="project-meta">
-            <span class="status status-pre">Pre-launch</span>
-            <span class="tag">E-commerce</span>
-            <span class="tag">Vendor tools</span>
-            <span class="tag">Payments</span>
-          </div>
-          <span class="project-link">Read case study →</span>
-        </div>
-        <div class="project-media mockup-stage" aria-label="Marves dashboard and seller onboarding screens">
-          <div class="mockup-window mockup-primary"><span class="mockup-chrome" aria-hidden="true"></span><img src="images/marves-vendor-dashboard.png" alt="Marves vendor dashboard showing revenue, orders, and quick actions"></div>
-          <div class="mockup-window mockup-secondary"><span class="mockup-chrome" aria-hidden="true"></span><img src="images/marves-onboarding-1-basics.png" alt="Marves seller onboarding screen"></div>
-        </div>
-      </a>
-
-      <a href="case-study-xparience.html" class="project-card project-xparience" data-index="02" data-reveal data-reveal-group="projects">
-        <div class="project-body">
-          <div class="project-index">02 · Dating &amp; Relationships</div>
-          <h3>Xparience</h3>
-          <div class="project-role">Product Designer</div>
-          <p class="project-desc">Redesigned onboarding and match logic for a premium dating app, then built its full marketing site, admin dashboard, and campaign posters.</p>
-          <div class="project-meta">
-            <span class="status status-dev">In development</span>
-            <span class="tag">Mobile app</span>
-            <span class="tag">Web</span>
-            <span class="tag">Admin dashboard</span>
-          </div>
-          <span class="project-link">Read case study →</span>
-        </div>
-        <div class="project-media mockup-stage" aria-label="Xparience website and mobile onboarding screens">
-          <div class="mockup-window mockup-primary"><span class="mockup-chrome" aria-hidden="true"></span><img src="images/xp-site-home-crop.png" alt="Xparience marketing website homepage"></div>
-          <div class="mockup-phone"><span class="mockup-speaker" aria-hidden="true"></span><img src="images/xp-onboarding-nonnegotiables.png" alt="Xparience mobile onboarding screen"></div>
-        </div>
-      </a>
-
-      <a href="case-study-elevate.html" class="project-card project-elevate" data-index="03" data-reveal data-reveal-group="projects">
-        <div class="project-body">
-          <div class="project-index">03 · Leadership SaaS</div>
-          <h3>Elevate</h3>
-          <div class="project-role">Product Designer</div>
-          <p class="project-desc">A psychometric leadership diagnostic platform — designed end to end for a multi-tenant coaching SaaS, from landing page to assessment to coach dashboard.</p>
-          <div class="project-meta">
-            <span class="status status-dev">In development</span>
-            <span class="tag">SaaS</span>
-            <span class="tag">Multi-tenant</span>
-            <span class="tag">Assessment UX</span>
-          </div>
-          <span class="project-link">Read case study →</span>
-        </div>
-        <div class="project-media mockup-stage" aria-label="Elevate website desktop and mobile screens">
-          <div class="mockup-window mockup-primary"><span class="mockup-chrome" aria-hidden="true"></span><img src="images/elevate-site-home-crop.png" alt="Elevate marketing website homepage"></div>
-          <div class="mockup-phone"><span class="mockup-speaker" aria-hidden="true"></span><img src="images/elevate-site-home-mobile-crop.png" alt="Elevate mobile website homepage"></div>
-        </div>
-      </a>
-
-      <a href="case-study-resolve.html" class="project-card project-resolve" data-index="04" data-reveal data-reveal-group="projects">
-        <div class="project-body">
-          <div class="project-index">04 · Fintech Operations</div>
-          <h3>Resolve</h3>
-          <div class="project-role">Product Designer</div>
-          <p class="project-desc">A full redesign of a lending business's admin dashboard — issue escalation, SLA tracking, audit logs, and multi-branch monitoring across states.</p>
-          <div class="project-meta">
-            <span class="status status-live">Live</span>
-            <span class="tag">Fintech</span>
-            <span class="tag">Admin dashboard</span>
-            <span class="tag">Compliance</span>
-          </div>
-          <span class="project-link">Read case study →</span>
-        </div>
-        <div class="project-media mockup-stage" aria-label="Resolve lending dashboard">
-          <div class="mockup-window mockup-primary mockup-solo"><span class="mockup-chrome" aria-hidden="true"></span><img src="images/resolve-dashboard.png" alt="Resolve lending dashboard showing performance metrics"></div>
-        </div>
-      </a>
-
+    <div class="projects" data-cms-cards>
+      <!-- Cards are rendered from data/case-studies.json by cards.js -->
     </div>
   </div>
 </section>
@@ -169,6 +90,7 @@
   </div>
 </footer>
 
+<script src="cards.js"></script>
 <script src="motion.js" defer></script>
 </body>
 </html>

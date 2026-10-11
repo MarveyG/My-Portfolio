@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Portfolio Admin</title>
+<style>
+  :root { --ink:#0F1420; --ink-raised:#161D2E; --line:#262F45; --amber:#F2B134; --paper:#F5F3EE; --muted:#8B93A7; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--ink); color:var(--paper); font-family: 'Space Grotesk', Arial, sans-serif; line-height:1.5; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 100px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 0 0 14px; color: var(--amber); }
+  p.lead { color: var(--muted); margin: 0 0 28px; font-size: 14px; }
+  .panel { background: var(--ink-raised); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+  label { display:block; font-size: 12px; color: var(--muted); margin: 12px 0 4px; }
+  input[type=text], input[type=password], input[type=color], textarea, select {
+    width: 100%; background: #0B0E17; border: 1px solid var(--line); color: var(--paper);
+    border-radius: 8px; padding: 9px 10px; font-size: 14px; font-family: inherit;
+  }
+  textarea { min-height: 90px; resize: vertical; font-family: monospace; font-size: 13px; }
+  .row2 { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .inline-check { display:flex; align-items:center; gap:8px; margin-top:14px; }
+  .inline-check input { width:auto; }
+  button { cursor:pointer; border:none; border-radius:8px; padding:10px 18px; font-size:14px; font-weight:600; font-family:inherit; }
+  button.primary { background: var(--amber); color: #1a1200; }
+  button.ghost { background: transparent; color: var(--paper); border:1px solid var(--line); }
+  .actions { display:flex; gap:10px; margin-top:18px; }
+  .status-bar { margin: 14px 0; font-size: 13px; color: var(--muted); min-height: 18px; }
+  .status-bar.error { color: #FF6F59; }
+  .cs-row { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+  .cs-row:last-child { border-bottom:none; }
+  .cs-row-swatch { width:14px; height:14px; border-radius:4px; flex-shrink:0; }
+  .cs-row-main { flex:1; display:flex; flex-direction:column; }
+  .cs-row-main span { font-size:12px; color:var(--muted); }
+  details summary { cursor:pointer; color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+  .hint { font-size: 11px; color: var(--muted); margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Portfolio admin</h1>
+  <p class="lead">Edit or add case studies without touching code. Changes save straight to your GitHub repo.</p>
+
+  <div class="panel">
+    <h2>GitHub connection</h2>
+    <form id="settings-form">
+      <div class="row2">
+        <div><label for="f-owner">Owner</label><input id="f-owner" type="text" placeholder="MarveyG" required></div>
+        <div><label for="f-repo">Repo</label><input id="f-repo" type="text" placeholder="My-Portfolio" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="f-branch">Branch</label><input id="f-branch" type="text" placeholder="main"></div>
+        <div><label for="f-token">GitHub token</label><input id="f-token" type="password" placeholder="github_pat_..." required></div>
+      </div>
+      <p class="hint">Use a fine-grained personal access token scoped to only this repo, with Contents: read &amp; write. It's stored only in this browser (localStorage) and sent directly to api.github.com.</p>
+      <div class="actions">
+        <button type="submit" class="primary">Save &amp; load</button>
+        <button type="button" class="ghost" id="btn-reload">Reload</button>
+      </div>
+    </form>
+    <div class="status-bar" id="status-bar"></div>
+  </div>
+
+  <div class="panel" id="list-panel" style="display:none;">
+    <h2>Case studies</h2>
+    <div id="case-study-list"></div>
+    <div class="actions"><button type="button" class="primary" id="btn-add-new">+ Add new case study</button></div>
+  </div>
+
+  <div class="panel" id="editor-panel" style="display:none;">
+    <h2 id="editor-title">Edit case study</h2>
+    <form id="editor-form">
+      <div class="row2">
+        <div><label>Slug (URL-safe id)</label><input name="slug" type="text" placeholder="e.g. new-project" required></div>
+        <div><label>Index label</label><input name="indexLabel" type="text" placeholder="05 · Category"></div>
+      </div>
+      <label>Title</label><input name="title" type="text" required>
+      <label>Role</label><input name="role" type="text" required>
+      <label>Short description (homepage card)</label><textarea name="description" required></textarea>
+      <div class="row2">
+        <div><label>Status label</label><input name="statusLabel" type="text" placeholder="Live / In development / Pre-launch"></div>
+        <div><label>Panel color</label><input name="panelColor" type="color"></div>
+      </div>
+      <label>Tags (comma separated)</label><input name="tags" type="text" placeholder="Fintech, Admin dashboard">
+
+      <label>Primary image path</label><input name="primarySrc" type="text" placeholder="images/your-file.png">
+      <input type="file" id="primaryFile" accept="image/*">
+      <label>Primary image alt text</label><input name="primaryAlt" type="text">
+
+      <label>Secondary image path (optional)</label><input name="secondarySrc" type="text" placeholder="images/your-file-2.png">
+      <input type="file" id="secondaryFile" accept="image/*">
+      <label>Secondary image alt text</label><input name="secondaryAlt" type="text">
+
+      <div class="inline-check">
+        <input type="checkbox" name="custom" id="f-custom">
+        <label for="f-custom" style="margin:0;">This case study has its own hand-built HTML page (don't generate one)</label>
+      </div>
+
+      <div id="custom-link-row">
+        <label>Page file (existing custom HTML)</label><input name="link" type="text" placeholder="case-study-yourslug.html">
+      </div>
+
+      <div id="template-fields">
+        <details open>
+          <summary>Case study page content (generated page)</summary>
+          <label>Tagline</label><input name="tagline" type="text">
+          <label>Meta rows — one "Label: Value" per line</label>
+          <textarea name="metaText" placeholder="Role: Product Designer&#10;Status: Live"></textarea>
+          <label>Sections — separate sections with a line of ---</label>
+          <textarea name="sectionsText" style="min-height:160px"
+            placeholder="Label: Context&#10;Heading: Why this mattered&#10;Body: First paragraph.&#10;Body: Second paragraph.&#10;---&#10;Label: The Problem&#10;Heading: What was broken&#10;Body: ..."></textarea>
+        </details>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">Save to GitHub</button>
+        <button type="button" class="ghost" id="btn-cancel-edit">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>
