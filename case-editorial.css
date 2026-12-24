@@ -1,0 +1,294 @@
+.portfolio-case {
+  --max: 1320px;
+  --case-rule: #ded1c7;
+}
+
+[data-theme="dark"] .portfolio-case {
+  --ink: #19161b;
+  --ink-raised: #252027;
+  --ink-deep: #131016;
+  --ink-line: #493d43;
+  --paper: #fff0df;
+  --paper-dim: #d9c5b9;
+  --muted: #bfaaa5;
+  --amber: #ffae87;
+  --case-rule: #57434a;
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.portfolio-case .nav-links .nav-contact {
+  transition: transform 200ms ease;
+}
+
+[data-theme="dark"] .portfolio-case .nav {
+  --nav-bg: 25, 22, 27;
+}
+
+.portfolio-case .case-story-marves {
+  --case-accent: #65369a;
+  --case-hero-base: #23143a;
+  --case-hero-glow: #613c89;
+  --case-hero-accent: #e5c5ff;
+  --case-hero-ink: #26163e;
+}
+
+.portfolio-case .case-story-xparience {
+  --case-accent: #086775;
+  --case-hero-base: #102b35;
+  --case-hero-glow: #23616a;
+  --case-hero-accent: #a6f3e6;
+  --case-hero-ink: #0a2e31;
+}
+
+.portfolio-case .case-story-mindshift {
+  --case-accent: #5e3e8b;
+  --case-hero-base: #21192e;
+  --case-hero-glow: #574276;
+  --case-hero-accent: #e1cfff;
+  --case-hero-ink: #2b1743;
+}
+
+.portfolio-case .case-story-vetlep {
+  --case-accent: #285caf;
+  --case-hero-base: #13243e;
+  --case-hero-glow: #304e81;
+  --case-hero-accent: #b8d8ff;
+  --case-hero-ink: #142a4c;
+}
+
+[data-theme="dark"] .portfolio-case .case-story {
+  --case-accent: var(--case-hero-accent);
+}
+
+.portfolio-case .case-story .case-editorial {
+  padding-block: clamp(20px, 4vw, 52px) 0;
+  background: radial-gradient(ellipse at 86% 8%, var(--case-hero-glow), transparent 66%), var(--case-hero-base);
+  color: #fff0df;
+}
+
+.case-editorial::before,
+.case-editorial::after {
+  display: none;
+}
+
+.case-editorial .cs-back {
+  color: #f4e5dd;
+  min-height: 44px;
+  margin: 0 0 10px;
+}
+
+.case-editorial .cs-back:hover,
+.case-editorial .cs-back:focus-visible {
+  color: var(--case-hero-accent);
+}
+
+.case-masthead {
+  padding-bottom: clamp(18px, 3vw, 40px);
+  border-bottom: 1px solid #fff4e160;
+}
+
+.case-kicker {
+  color: var(--case-accent);
+  margin: 0 0 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.case-masthead .case-kicker {
+  color: var(--case-hero-accent);
+}
+
+.portfolio-case .case-editorial .case-masthead h1 {
+  margin: 0;
+  max-width: none;
+  color: var(--case-hero-accent);
+  font: italic 400 clamp(3.65rem, 12vw, 10rem)/0.93 var(--serif);
+  letter-spacing: -0.07em;
+}
+
+.case-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.65fr);
+  gap: clamp(20px, 4vw, 60px);
+  align-items: center;
+  padding-block: clamp(24px, 4vw, 52px);
+}
+
+.case-editorial .case-lead .case-deck {
+  max-width: 16ch;
+  margin: 0 0 14px;
+  color: #fff0df;
+  font: 400 clamp(1.85rem, 4vw, 3.8rem)/1.02 var(--serif);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.case-editorial .case-lead .case-summary {
+  max-width: 41ch;
+  margin: 0 0 20px;
+  color: #f6e8e3;
+  font-size: 1rem;
+}
+
+.case-editorial-button,
+.case-editorial .marves-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 16px;
+  background: var(--case-hero-accent);
+  color: var(--case-hero-ink);
+  border-radius: 5px;
+  font-weight: 650;
+  text-underline-offset: 4px;
+}
+
+.case-editorial-button:hover,
+.case-editorial .marves-cta:hover {
+  background: #fff0df;
+  text-decoration: underline;
+}
+
+.case-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: clamp(8px, 1.4vw, 18px);
+  min-width: 0;
+}
+
+.case-cover-frame {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #fff4e160;
+  border-radius: 12px;
+  background: var(--case-hero-base);
+}
+
+.case-cover-art {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.22;
+  background: radial-gradient(ellipse at 48% 44%, var(--case-hero-glow), var(--case-hero-base));
+}
+
+.case-cover-frame:nth-child(2) .case-cover-art {
+  aspect-ratio: auto;
+}
+
+.case-cover-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.case-cover-frame figcaption {
+  align-content: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  color: #fff0df;
+  font-size: 0.83rem;
+  font-weight: 600;
+}
+
+.case-editorial .cs-meta-grid {
+  margin: 0;
+  padding: 20px 0 28px;
+  border-color: #fff4e160;
+}
+
+.case-editorial .cs-meta-label {
+  color: #f4ddcf;
+}
+
+.case-editorial .cs-meta-value {
+  color: #fff0df;
+}
+
+.case-editorial .marves-hero-copy {
+  padding-top: clamp(24px, 4vw, 42px);
+}
+
+.case-editorial .marves-hero-copy .case-deck,
+.case-editorial .marves-hero-copy .case-summary {
+  margin-inline: auto;
+}
+
+.case-editorial .marves-hero-copy .case-deck {
+  max-width: 27ch;
+}
+
+.case-editorial .marves-stage {
+  margin-top: clamp(18px, 3vw, 34px);
+}
+
+.portfolio-case .case-story :is(.case-flow h2, .cs-body > h2) {
+  font: 400 clamp(2.35rem, 6vw, 5.3rem)/1.03 var(--serif);
+  letter-spacing: -0.055em;
+  text-wrap: pretty;
+}
+
+.portfolio-case .case-story .cs-section {
+  padding-block: clamp(38px, 6.3vw, 84px);
+  border-color: var(--case-rule);
+}
+
+.portfolio-case .cs-section-inner {
+  align-items: start;
+}
+
+.portfolio-case .case-story .cs-label {
+  color: var(--case-accent);
+  align-self: start;
+  padding-top: 4px;
+}
+
+.portfolio-case .case-flow {
+  scroll-margin-top: 64px;
+}
+
+.portfolio-case .flow-viewport,
+.portfolio-case .cs-nextprev .np-card {
+  border-color: var(--case-rule);
+}
+
+.portfolio-case .flow-jump button[aria-current="step"] {
+  border-color: var(--case-accent);
+}
+
+.portfolio-case .footer-links a {
+  color: var(--paper);
+}
+
+.portfolio-case .footer-links a:hover {
+  color: var(--amber);
+}
+
+@media (max-width: 800px) {
+  .case-opening {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .case-editorial .case-lead .case-deck {
+    max-width: 23ch;
+  }
+}
+
+@media (max-width: 450px) {
+  .case-editorial .cs-meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .case-cover-frame figcaption {
+    padding-inline: 8px;
+  }
+}

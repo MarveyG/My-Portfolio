@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vetlep — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-editorial.css">
 </head>
-<body>
+<body class="portfolio-case">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
@@ -36,15 +37,30 @@
 
 <main id="main-content" tabindex="-1" class="case-story case-story-vetlep">
 
-<header class="cs-hero">
+<header class="cs-hero case-editorial">
   <div class="wrap">
     <a href="index.html#work" class="cs-back">← Back to work</a>
-    <span class="status status-live">Live</span>
-    <h1><span class="case-project-name">Vetlep</span> — Redesigning a Fintech Admin Dashboard for a Multi-Branch Lending Business</h1>
-    <p class="cs-tagline">A ground-up redesign of an outdated lending dashboard — adding issue escalation, SLA tracking, audit logs, and multi-state branch monitoring. Live and in active use.</p>
-
-    <a class="btn flow-hero-link" href="#product-flow">Walk through the flow <span aria-hidden="true">↓</span></a>
-
+    <div class="case-masthead">
+      <p class="case-kicker">Lending operations</p>
+      <h1>Vetlep</h1>
+    </div>
+    <div class="case-opening">
+      <div class="case-lead">
+        <p class="case-deck">A clearer view of lending operations</p>
+        <p class="case-summary">I redesigned the dashboard used to manage lending across branches, adding issue escalation, SLA tracking, and an audit trail.</p>
+        <a class="case-editorial-button" href="#product-flow">Try the lending demo <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="case-cover">
+        <figure class="case-cover-frame">
+          <div class="case-cover-art"><img src="images/vetlep-select-branch.png" width="1440" height="1024" alt="Vetlep branch selector with three branch cards" fetchpriority="high"></div>
+          <figcaption>Branch selection</figcaption>
+        </figure>
+        <figure class="case-cover-frame">
+          <div class="case-cover-art"><img src="images/vetlep-loan-review.webp" width="1440" height="1456" alt="Loan review panel open over the Vetlep dashboard" decoding="async"></div>
+          <figcaption>Loan review</figcaption>
+        </figure>
+      </div>
+    </div>
     <div class="cs-meta-grid">
       <div>
         <div class="cs-meta-label">Role</div>
@@ -67,6 +83,7 @@
 </header>
 
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
+  <p class="case-kicker">Interactive walkthrough</p>
   <h2 id="flow-heading">From branch selection to loan setup</h2>
   <p class="case-flow-intro">Walk through how a lending administrator adds a member and prepares a loan.</p>
   <p class="flow-demo-hint" hidden>Tap the highlighted controls to try the demo.</p>

@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Xparience — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-editorial.css">
 </head>
-<body>
+<body class="portfolio-case">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
@@ -36,15 +37,30 @@
 
 <main id="main-content" tabindex="-1" class="case-story case-story-xparience">
 
-<header class="cs-hero">
+<header class="cs-hero case-editorial">
   <div class="wrap">
     <a href="index.html#work" class="cs-back">← Back to work</a>
-    <span class="status status-dev">In development</span>
-    <h1><span class="case-project-name">Xparience</span> — Redesigning Onboarding &amp; Building the Web Presence for a Premium Dating App</h1>
-    <p class="cs-tagline">Joined an already-designed app to rework onboarding, add key flows, and build the marketing site, admin dashboard, and campaign posters from scratch.</p>
-
-    <a class="btn flow-hero-link" href="#product-flow">Walk through the flow <span aria-hidden="true">↓</span></a>
-
+    <div class="case-masthead">
+      <p class="case-kicker">Dating &amp; relationships</p>
+      <h1>Xparience</h1>
+    </div>
+    <div class="case-opening">
+      <div class="case-lead">
+        <p class="case-deck">Designing for connection and control</p>
+        <p class="case-summary">I reworked onboarding and safety flows for a premium dating app, then designed its marketing site, admin tools, and launch campaign.</p>
+        <a class="case-editorial-button" href="#product-flow">Try the chat safety demo <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="case-cover">
+        <figure class="case-cover-frame">
+          <div class="case-cover-art"><img src="images/xp-site-home-crop.png" width="1440" height="1250" alt="The Xparience marketing site with a hero introducing the dating app" fetchpriority="high"></div>
+          <figcaption>Marketing site</figcaption>
+        </figure>
+        <figure class="case-cover-frame">
+          <div class="case-cover-art"><img src="images/xp-poster-stopswiping.png" width="1080" height="1350" alt="Launch poster featuring the app and its Stop Swiping, Start Connecting message" decoding="async"></div>
+          <figcaption>Launch campaign</figcaption>
+        </figure>
+      </div>
+    </div>
     <div class="cs-meta-grid">
       <div>
         <div class="cs-meta-label">Role</div>
@@ -67,6 +83,7 @@
 </header>
 
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
+  <p class="case-kicker">Interactive walkthrough</p>
   <h2 id="flow-heading">Blocking a match in chat</h2>
   <p class="case-flow-intro">See how someone can block a match, report the account, or reverse the decision without leaving the conversation.</p>
   <p class="flow-demo-hint" hidden>Tap the highlighted controls to try the demo.</p>

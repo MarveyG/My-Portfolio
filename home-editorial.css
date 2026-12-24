@@ -38,6 +38,7 @@
   background: var(--home-cta);
   color: var(--home-cta-text);
   border-color: var(--home-cta);
+  transition: transform 200ms ease;
 }
 
 .editorial-hero {

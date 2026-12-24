@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mindshift — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-editorial.css">
 </head>
-<body>
+<body class="portfolio-case">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
@@ -36,15 +37,30 @@
 
 <main id="main-content" tabindex="-1" class="case-story case-story-mindshift">
 
-<header class="cs-hero">
+<header class="cs-hero case-editorial">
   <div class="wrap">
     <a href="index.html#work" class="cs-back">← Back to work</a>
-    <span class="status status-dev">In development</span>
-    <h1><span class="case-project-name">Mindshift</span> — Designing a Psychometric Leadership Diagnostic Platform</h1>
-    <p class="cs-tagline">A multi-tenant coaching SaaS built around a 60-question leadership assessment — designed end to end, from marketing site to coach dashboard.</p>
-
-    <a class="btn flow-hero-link" href="#product-flow">Walk through the flow <span aria-hidden="true">↓</span></a>
-
+    <div class="case-masthead">
+      <p class="case-kicker">Leadership coaching</p>
+      <h1>Mindshift</h1>
+    </div>
+    <div class="case-opening">
+      <div class="case-lead">
+        <p class="case-deck">From assessment to action</p>
+        <p class="case-summary">A 60-question leadership assessment gives coaches and clients a starting point for their work together. I designed the journey from the website to the coach dashboard.</p>
+        <a class="case-editorial-button" href="#product-flow">Try the coaching demo <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="case-cover">
+        <figure class="case-cover-frame">
+          <div class="case-cover-art"><img src="images/mindshift-site-home-crop.png" width="1440" height="1224" alt="Mindshift homepage introducing its science-backed leadership platform" fetchpriority="high"></div>
+          <figcaption>Mindshift website</figcaption>
+        </figure>
+        <figure class="case-cover-frame">
+          <div class="case-cover-art"><img src="images/mindshift-site-home-mobile-crop.png" width="430" height="937" alt="Mobile version of the Mindshift homepage" decoding="async"></div>
+          <figcaption>Mobile website</figcaption>
+        </figure>
+      </div>
+    </div>
     <div class="cs-meta-grid">
       <div>
         <div class="cs-meta-label">Role</div>
@@ -67,6 +83,7 @@
 </header>
 
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
+  <p class="case-kicker">Interactive walkthrough</p>
   <h2 id="flow-heading">Building and publishing an assessment</h2>
   <p class="case-flow-intro">Follow a coach from writing questions to releasing an assessment.</p>
   <p class="flow-demo-hint" hidden>Tap the highlighted controls to try the demo.</p>
