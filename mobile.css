@@ -1,3 +1,7 @@
+.mobile-nav-toggle {
+  display: none;
+}
+
 .nav-mark .nav-name {
   display: inline;
   color: var(--paper);
@@ -43,6 +47,93 @@
   .nav-links .nav-contact,
   .nav-contact-menu .nav-contact-item {
     min-height: 44px;
+  }
+
+  .mobile-nav-ready .nav-mark .nav-name {
+    display: inline;
+  }
+
+  .mobile-nav-ready .nav-mark .nav-initials {
+    display: none;
+  }
+
+  .mobile-nav-ready .mobile-nav-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    padding: 0;
+    border: 1px solid var(--input-border);
+    border-radius: 8px;
+    background: var(--ink-raised);
+    color: var(--paper);
+    cursor: pointer;
+  }
+
+  .mobile-nav-toggle .mobile-nav-close,
+  .mobile-nav-toggle[aria-expanded="true"] .mobile-nav-lines {
+    display: none;
+  }
+
+  .mobile-nav-toggle[aria-expanded="true"] .mobile-nav-close {
+    display: block;
+  }
+
+  .mobile-nav-ready .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: calc(100dvh - 60px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    align-items: stretch;
+    gap: 4px;
+    padding: 12px clamp(16px, 5vw, 28px) 18px;
+    background: var(--ink);
+    border-bottom: 1px solid var(--ink-line);
+    box-shadow: 0 16px 24px #0003;
+    font-size: 1rem;
+  }
+
+  .mobile-nav-ready.mobile-nav-open .nav-links {
+    display: grid;
+  }
+
+  .mobile-nav-ready .nav-links > a {
+    display: flex;
+    min-height: 44px;
+    padding-inline: 12px;
+    border-radius: 6px;
+  }
+
+  .mobile-nav-ready .nav-links > a:is(:hover, :focus-visible) {
+    background: var(--ink-raised);
+  }
+
+  .mobile-nav-ready .nav-links > .theme-toggle {
+    justify-self: end;
+  }
+
+  .mobile-nav-ready .nav-links .nav-contact {
+    justify-content: space-between;
+    width: 100%;
+    min-height: 44px;
+    margin-top: 4px;
+    padding-inline: 12px;
+  }
+
+  .mobile-nav-ready .nav-links .nav-contact span {
+    display: inline;
+  }
+
+  .mobile-nav-ready .nav-contact-menu {
+    position: static;
+    margin-top: 6px;
+    min-width: 0;
+    box-shadow: none;
   }
 
   .site-footer {
@@ -127,7 +218,7 @@
 }
 
 @media (max-width: 600px) {
-  .nav-links > .home-gallery-nav {
+  .nav:not(.mobile-nav-ready) .nav-links > .home-gallery-nav {
     display: none;
   }
 }

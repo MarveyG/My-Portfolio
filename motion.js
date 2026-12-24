@@ -145,6 +145,65 @@
   });
 })();
 
+/* The mobile navigation is a disclosure, with the desktop links as its content. */
+(function () {
+  var nav = document.querySelector('.nav:has(.nav-name)');
+  if (!nav) return;
+
+  var panel = nav.querySelector('.nav-links');
+  var toggle = document.createElement('button');
+  var mobile = window.matchMedia('(max-width: 760px)');
+  var contact = panel.querySelector('[data-contact-dropdown]');
+  var contactToggle = contact.querySelector('.nav-contact');
+  panel.id = 'mobile-navigation';
+  toggle.type = 'button';
+  toggle.className = 'mobile-nav-toggle';
+  toggle.setAttribute('aria-label', 'Navigation menu');
+  toggle.setAttribute('aria-controls', panel.id);
+  toggle.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="mobile-nav-lines" d="M4 6h16M4 12h16M4 18h16"/><path class="mobile-nav-close" d="m5 5 14 14M19 5 5 19"/></svg>';
+  panel.before(toggle);
+
+  function setOpen(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('mobile-nav-open', open);
+    if (!open && contact.classList.contains('is-open')) {
+      contact.classList.remove('is-open');
+      contactToggle.setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  setOpen(false);
+  nav.classList.add('mobile-nav-ready');
+
+  toggle.addEventListener('click', function () {
+    setOpen(toggle.getAttribute('aria-expanded') === 'false');
+  });
+
+  panel.addEventListener('click', function (event) {
+    if (mobile.matches && event.target.closest('a[href]')) setOpen(false);
+  });
+
+  document.addEventListener('click', function (event) {
+    if (mobile.matches && !nav.contains(event.target) && nav.classList.contains('mobile-nav-open')) setOpen(false);
+  });
+
+  nav.addEventListener('focusout', function (event) {
+    if (mobile.matches && event.relatedTarget && !nav.contains(event.relatedTarget)) setOpen(false);
+  });
+
+  nav.addEventListener('keydown', function (event) {
+    if (event.defaultPrevented || event.key !== 'Escape' || !nav.classList.contains('mobile-nav-open')) return;
+    event.preventDefault();
+    toggle.focus();
+    setOpen(false);
+  });
+
+  mobile.addEventListener('change', function () {
+    if (mobile.matches && panel.contains(document.activeElement)) toggle.focus();
+    setOpen(false);
+  });
+})();
+
 /* Repeat one measured set far enough to cover the viewport throughout the loop. */
 (function () {
   var reel = document.querySelector('.work-reel');
