@@ -2762,7 +2762,7 @@ section.block-line { border-top: 1px solid var(--ink-line); }
 
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
-    body:has(.home-hero, .cs-hero) .nav::after {
+    body:has(.editorial-hero, .cs-hero) .nav::after {
       content: '';
       position: absolute;
       inset: auto 0 0;

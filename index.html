@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,15 +7,17 @@
 <meta name="description" content="Product design portfolio of Marvellous — marketplace, fintech, and consumer app case studies.">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="macbook.css">
+<link rel="stylesheet" href="home-editorial.css">
 </head>
-<body>
+<body class="portfolio-home">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
   <div class="wrap">
     <a href="index.html" class="nav-mark">Marvellous Afolabi <span>Portfolio</span></a>
     <div class="nav-links">
-      <a href="index.html#work" class="active">Projects</a>
+      <a href="#work">Projects</a>
+      <a href="#gallery" class="home-gallery-nav">Gallery</a>
       <a href="about.html">About</a>
       <div class="nav-contact-wrap" data-contact-dropdown>
         <button class="nav-contact" type="button" aria-controls="contact-options" aria-expanded="false">
@@ -38,89 +40,84 @@
 
 <main id="main-content" tabindex="-1">
 
-<header class="hero home-hero">
-  <div class="wrap home-hero-grid">
-    <div class="home-hero-copy">
-      <p class="hero-eyebrow">Marvellous Afolabi · Product designer</p>
-      <h1>I design products that make <em>complex tasks easier.</em></h1>
-      <p class="hero-sub">I design marketplaces, fintech tools, and consumer apps for people and businesses in Nigeria and beyond. I work in Figma, React, and Supabase.</p>
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">View case studies</a>
-        <a href="contact.html" class="btn btn-ghost">Get in touch</a>
-      </div>
+<header class="editorial-hero">
+  <div class="wrap">
+    <div class="editorial-intro">
+      <p class="home-kicker">Product designer &amp; builder · Lagos, Nigeria</p>
+      <h1>Marvellous <em>Afolabi</em></h1>
     </div>
 
-    <figure class="home-hero-art" data-preview-motion>
-      <div class="home-hero-stage">
-        <div class="hero-gallery-desktop">
-          <img src="images/mindshift-site-home-crop.png" width="1440" height="1224" alt="Mindshift leadership platform homepage" fetchpriority="high">
-        </div>
-        <div class="hero-gallery-phone">
-          <img src="images/xp-quiz-question.png" width="375" height="812" alt="Xparience personality quiz screen">
+    <div class="editorial-opening">
+      <div class="editorial-copy">
+        <p class="editorial-lead">I design products that make complex tasks easier.</p>
+        <p class="editorial-summary">Marketplaces, fintech tools, and consumer apps for people and businesses in Nigeria and beyond.</p>
+        <div class="editorial-actions">
+          <a href="#work" class="editorial-button">Explore the work <span aria-hidden="true">↓</span></a>
+          <a href="about.html" class="editorial-text-link">About me <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <figcaption>Mindshift and Xparience</figcaption>
-    </figure>
+
+      <div class="editorial-collage" aria-label="Featured projects">
+        <a class="editorial-frame editorial-frame-main" href="case-study-marves.html">
+          <span class="editorial-art">
+            <span class="macbook"><span class="macbook-display">
+              <img src="images/marves-current-storefront.webp" width="1400" height="900" alt="" fetchpriority="high">
+            </span></span>
+          </span>
+          <span class="editorial-frame-label">Marves storefront <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="editorial-frame editorial-frame-poster" href="case-study-xparience.html">
+          <span class="editorial-art"><img src="images/xp-poster-stopswiping.png" width="1080" height="1350" alt=""></span>
+          <span class="editorial-frame-label">Xparience campaign <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
   </div>
 </header>
 
-<section class="work-showcase" aria-label="Selected project screens">
-  <div class="wrap work-reel-controls">
-    <button class="work-reel-toggle" type="button" aria-controls="project-screens" hidden>Pause reel</button>
-  </div>
-  <div class="work-reel" id="project-screens" role="region" aria-label="Project screenshots" tabindex="0">
-    <div class="work-reel-track">
-      <div class="work-reel-set">
-        <figure class="work-reel-card" style="--screen-ratio: 1280 / 720">
-          <img src="images/marves-browse-marketplace.jpg" width="1280" height="720" alt="Marketplace browse page with seller products and category filters">
-          <figcaption>Marves marketplace</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 375 / 812">
-          <img src="images/xp-quiz-question.png" width="375" height="812" alt="Xparience personality quiz question with voice input">
-          <figcaption>Xparience quiz</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1440 / 1224">
-          <img src="images/mindshift-site-home-crop.png" width="1440" height="1224" alt="Mindshift marketing homepage and product introduction">
-          <figcaption>Mindshift website</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1440 / 2682">
-          <img src="images/vetlep-dashboard.png" width="1440" height="2682" alt="Vetlep lending dashboard with branch performance and loan metrics">
-          <figcaption>Vetlep dashboard</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1080 / 1350">
-          <img src="images/xp-poster-stopswiping.png" width="1080" height="1350" alt="Xparience campaign poster">
-          <figcaption>Xparience campaign</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1440 / 980">
-          <img src="images/marves-vendor-dashboard.png" width="1440" height="980" alt="Marves seller dashboard with orders and revenue">
-          <figcaption>Marves seller tools</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1440 / 1024">
-          <img src="images/mindshift-coach-calendar.png" width="1440" height="1024" alt="Mindshift coach dashboard with session calendar">
-          <figcaption>Mindshift calendar</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1442 / 1946">
-          <img src="images/xp-admin-dashboard.png" width="1442" height="1946" alt="Xparience admin dashboard">
-          <figcaption>Xparience admin</figcaption>
-        </figure>
-        <figure class="work-reel-card" style="--screen-ratio: 1440 / 1024">
-          <img src="images/vetlep-login.png" width="1440" height="1024" alt="Vetlep administrator login screen">
-          <figcaption>Vetlep login</figcaption>
-        </figure>
-      </div>
+<section class="home-work" id="work" aria-labelledby="work-heading">
+  <div class="wrap">
+    <div class="home-section-head">
+      <h2 id="work-heading">Selected <em>work</em></h2>
+      <p>Four case studies across commerce, dating, coaching, and lending.</p>
+    </div>
+    <div class="projects" data-cms-cards>
+      <!-- Cards are rendered from data/case-studies.json by cards.js. -->
     </div>
   </div>
 </section>
 
-<section class="block" id="work">
+<section class="home-gallery" id="gallery" aria-labelledby="gallery-heading">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <h2>Selected work</h2>
+    <div class="home-section-head">
+      <h2 id="gallery-heading">A closer <em>look</em></h2>
+      <p>Explore individual screens and open the case study behind each one.</p>
     </div>
+    <div class="editorial-gallery">
+      <a class="editorial-frame" href="case-study-mindshift.html">
+        <span class="editorial-art"><img src="images/mindshift-coach-calendar.png" width="1440" height="1024" alt="Coach dashboard with a session calendar" loading="lazy"></span>
+        <span class="editorial-frame-label">Mindshift · Coach calendar <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="editorial-frame" href="case-study-vetlep.html">
+        <span class="editorial-art"><img src="images/vetlep-loan-review.webp" alt="Loan request review screen" loading="lazy"></span>
+        <span class="editorial-frame-label">Vetlep · Loan review <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="editorial-frame" href="case-study-marves.html">
+        <span class="editorial-art"><img src="images/marves-vendor-dashboard.png" width="1440" height="980" alt="Seller dashboard showing orders and revenue" loading="lazy"></span>
+        <span class="editorial-frame-label">Marves · Seller dashboard <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="editorial-frame" href="case-study-xparience.html">
+        <span class="editorial-art"><img src="images/xp-quiz-question.png" width="375" height="812" alt="Personality quiz question with voice input" loading="lazy"></span>
+        <span class="editorial-frame-label">Xparience · Personality quiz <span aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+  </div>
+</section>
 
-    <div class="projects" data-cms-cards>
-      <!-- Cards are rendered from data/case-studies.json by cards.js -->
-    </div>
+<section class="home-invitation" aria-labelledby="invitation-heading">
+  <div class="wrap">
+    <h2 id="invitation-heading">Have a product in <em>mind?</em></h2>
+    <a href="contact.html" class="editorial-button">Get in touch <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 
