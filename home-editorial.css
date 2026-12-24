@@ -306,12 +306,13 @@
   align-items: center;
   justify-content: center;
   gap: clamp(8px, 2vw, 22px);
+  container-type: size;
 }
 
 .editorial-quiz-screen {
   display: block;
-  width: min(42%, 170px);
-  height: 100%;
+  width: min(44%, calc(100cqh * var(--phone-aspect)));
+  aspect-ratio: var(--phone-aspect);
   overflow: hidden;
   border: 2px solid #16232e;
   border-radius: 12px;

@@ -190,6 +190,25 @@
   object-fit: contain;
 }
 
+.case-cover-phone {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 90%;
+  max-width: 94%;
+  aspect-ratio: var(--phone-aspect);
+  overflow: hidden;
+  border: 3px solid #14161c;
+  border-radius: clamp(10px, 2vw, 20px);
+  background: #14161c;
+  transform: translate(-50%, -50%);
+}
+
+.case-cover-phone img {
+  object-fit: cover;
+  object-position: top;
+}
+
 .case-cover-frame figcaption {
   align-content: center;
   min-height: 44px;

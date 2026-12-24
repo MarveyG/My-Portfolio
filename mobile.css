@@ -12,6 +12,10 @@
 }
 
 @media (max-width: 760px) {
+  :root {
+    --phone-max-height: 358px;
+  }
+
   .wrap {
     padding-inline: clamp(16px, 5vw, 28px);
   }
