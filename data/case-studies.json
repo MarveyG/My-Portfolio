@@ -14,8 +14,8 @@
       "link": "case-study-marves.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/marves-vendor-dashboard.png", "alt": "Marves vendor dashboard showing revenue, orders, and quick actions" },
-        "secondary": { "src": "images/marves-onboarding-1-basics.png", "alt": "Marves seller onboarding screen" },
+        "primary": { "src": "images/marves-vendor-dashboard.png", "alt": "Marves seller dashboard showing an overview of orders and revenue" },
+        "secondary": { "src": "images/marves-onboarding-1-basics.png", "alt": "Marves seller onboarding with the store basics form" },
         "layout": "stage"
       }
     },
@@ -32,43 +32,43 @@
       "link": "case-study-xparience.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/xp-site-home-crop.png", "alt": "Xparience marketing website homepage" },
-        "secondary": { "src": "images/xp-onboarding-nonnegotiables.png", "alt": "Xparience mobile onboarding screen" },
+        "primary": { "src": "images/xp-admin-dashboard.png", "alt": "Xparience admin dashboard overview" },
+        "secondary": { "src": "images/xp-quiz-question.png", "alt": "Xparience personality quiz question with voice input" },
         "layout": "stage-phone"
       }
     },
     {
-      "slug": "elevate",
+      "slug": "mindshift",
       "order": 3,
       "indexLabel": "03 · Leadership SaaS",
-      "title": "Elevate",
+      "title": "Mindshift",
       "role": "Product Designer",
       "description": "A psychometric leadership diagnostic platform — designed end to end for a multi-tenant coaching SaaS, from landing page to assessment to coach dashboard.",
       "status": { "label": "In development", "class": "status-dev" },
       "tags": ["SaaS", "Multi-tenant", "Assessment UX"],
       "panelColor": "#19132D",
-      "link": "case-study-elevate.html",
+      "link": "case-study-mindshift.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/elevate-site-home-crop.png", "alt": "Elevate marketing website homepage" },
-        "secondary": { "src": "images/elevate-site-home-mobile-crop.png", "alt": "Elevate mobile website homepage" },
+        "primary": { "src": "images/mindshift-site-home-crop.png", "alt": "Mindshift marketing website homepage" },
+        "secondary": { "src": "images/mindshift-site-home-mobile-crop.png", "alt": "Mindshift mobile website homepage" },
         "layout": "stage-phone"
       }
     },
     {
-      "slug": "resolve",
+      "slug": "vetlep",
       "order": 4,
       "indexLabel": "04 · Fintech Operations",
-      "title": "Resolve",
+      "title": "Vetlep",
       "role": "Product Designer",
       "description": "A full redesign of a lending business's admin dashboard — issue escalation, SLA tracking, audit logs, and multi-branch monitoring across states.",
       "status": { "label": "Live", "class": "status-live" },
       "tags": ["Fintech", "Admin dashboard", "Compliance"],
       "panelColor": "#1E59BF",
-      "link": "case-study-resolve.html",
+      "link": "case-study-vetlep.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/resolve-dashboard.png", "alt": "Resolve lending dashboard showing performance metrics" },
+        "primary": { "src": "images/vetlep-dashboard.png", "alt": "Vetlep lending dashboard showing performance metrics" },
         "secondary": null,
         "layout": "stage-solo"
       }

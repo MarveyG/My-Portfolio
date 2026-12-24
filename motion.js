@@ -1,3 +1,31 @@
+/* Keep galleries and project cards usable while original screenshots are recovered. */
+(function () {
+  var unavailable = 'media-unavailable';
+  var gallery = '.cs-shot-figure, .cs-shot-grid > div, .competitor-artifact';
+  var device = '.mockup-window, .mockup-phone';
+
+  function hideUnavailableImage(img) {
+    if (img.tagName !== 'IMG' || !img.getAttribute('src')) return;
+    var stage = img.closest('.mockup-stage');
+    if (stage && img.closest('.mockup-primary')) {
+      stage.classList.add(unavailable);
+      stage.closest('.project-card').classList.add('project-card-text-only');
+      return;
+    }
+
+    var item = img.closest(device) || img.closest(gallery);
+    if (item) item.classList.add(unavailable);
+  }
+
+  document.addEventListener('error', function (event) {
+    hideUnavailableImage(event.target);
+  }, true);
+
+  document.querySelectorAll('img').forEach(function (img) {
+    if (img.complete && !img.naturalWidth) hideUnavailableImage(img);
+  });
+})();
+
 /* Marvellous portfolio — scroll motion system
    Adds .is-visible to any [data-reveal] element as it enters the viewport,
    with optional stagger via [data-reveal-group] siblings. */
