@@ -34,14 +34,16 @@
   </div>
 </nav>
 
-<main id="main-content" tabindex="-1">
+<main id="main-content" tabindex="-1" class="case-story case-story-mindshift">
 
 <header class="cs-hero">
   <div class="wrap">
     <a href="index.html#work" class="cs-back">← Back to work</a>
     <span class="status status-dev">In development</span>
-    <h1>Mindshift — Designing a Psychometric Leadership Diagnostic Platform</h1>
+    <h1><span class="case-project-name">Mindshift</span> — Designing a Psychometric Leadership Diagnostic Platform</h1>
     <p class="cs-tagline">A multi-tenant coaching SaaS built around a 60-question leadership assessment — designed end to end, from marketing site to coach dashboard.</p>
+
+    <a class="btn flow-hero-link" href="#product-flow">Walk through the flow <span aria-hidden="true">↓</span></a>
 
     <div class="cs-meta-grid">
       <div>
@@ -63,6 +65,58 @@
     </div>
   </div>
 </header>
+
+<section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
+  <h2 id="flow-heading">Building and publishing an assessment</h2>
+  <p class="case-flow-intro">Follow a coach from writing questions to releasing an assessment.</p>
+  <div class="flow-jump" role="group" aria-label="Jump to a step" hidden>
+    <button type="button" data-flow-step aria-controls="flow-screens"><span>1</span> Questions</button>
+    <button type="button" data-flow-step aria-controls="flow-screens"><span>2</span> Scoring</button>
+    <button type="button" data-flow-step aria-controls="flow-screens"><span>3</span> Preview</button>
+    <button type="button" data-flow-step aria-controls="flow-screens"><span>4</span> Publish</button>
+  </div>
+  <div id="flow-screens" class="flow-viewport" role="region" aria-label="Product flow screens" tabindex="0">
+    <ol class="flow-steps">
+      <li class="flow-step">
+        <div class="flow-step-copy">
+          <h3>Write questions by domain</h3>
+          <p>Group questions by assessment domain and mark items that need reverse scoring.</p>
+          <a class="flow-full-image" href="images/mindshift-assessment-builder-questions.png" target="_blank" rel="noopener" aria-label="View full screenshot: Questions (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="flow-screen"><img src="images/mindshift-assessment-builder-questions.png" width="1440" height="1543" alt="Assessment question builder with domain and reverse scoring controls" loading="lazy" decoding="async"></figure>
+      </li>
+      <li class="flow-step">
+        <div class="flow-step-copy">
+          <h3>Set the scoring rules</h3>
+          <p>Review the rating scale, domain weights, and reverse-scored items before publishing.</p>
+          <a class="flow-full-image" href="images/mindshift-configure-scoring.png" target="_blank" rel="noopener" aria-label="View full screenshot: Scoring (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="flow-screen"><img src="images/mindshift-configure-scoring.png" width="1440" height="1600" alt="Scoring configuration showing the rating scale and domain weights" loading="lazy" decoding="async"></figure>
+      </li>
+      <li class="flow-step">
+        <div class="flow-step-copy">
+          <h3>Check access and distribution</h3>
+          <p>Preview the assessment and decide how clients can access or retake it.</p>
+          <a class="flow-full-image" href="images/mindshift-assessment-builder-preview.png" target="_blank" rel="noopener" aria-label="View full screenshot: Preview (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="flow-screen"><img src="images/mindshift-assessment-builder-preview.png" width="1440" height="1547" alt="Assessment preview with access and distribution settings" loading="lazy" decoding="async"></figure>
+      </li>
+      <li class="flow-step">
+        <div class="flow-step-copy">
+          <h3>Share the assessment</h3>
+          <p>The confirmation provides a share link and a route to the assessment hub.</p>
+          <a class="flow-full-image" href="images/mindshift-assessment-created.png" target="_blank" rel="noopener" aria-label="View full screenshot: Publish (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="flow-screen"><img src="images/mindshift-assessment-created.png" width="1440" height="1411" alt="Assessment creation confirmation with a share link" loading="lazy" decoding="async"></figure>
+      </li>
+    </ol>
+  </div>
+  <div class="flow-controls" hidden>
+    <button type="button" data-flow-prev aria-controls="flow-screens"><span aria-hidden="true">←</span> Previous</button>
+    <p class="flow-position" aria-live="polite" aria-atomic="true">Step 1 of 4</p>
+    <button type="button" data-flow-next aria-controls="flow-screens">Next <span aria-hidden="true">→</span></button>
+  </div>
+</section>
 
 <div class="wrap">
   <div class="cs-shot-figure" data-reveal>

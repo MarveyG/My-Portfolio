@@ -218,3 +218,75 @@
   document.documentElement.addEventListener('pointerleave', reset);
   enabled.addEventListener('change', reset);
 })();
+
+/* Native swipe, keyboard, and button navigation for the case study walkthroughs. */
+(function () {
+  var flow = document.querySelector('.case-flow');
+  if (!flow) return;
+
+  var viewport = flow.querySelector('.flow-viewport');
+  var steps = Array.from(flow.querySelectorAll('.flow-step'));
+  var jumps = Array.from(flow.querySelectorAll('[data-flow-step]'));
+  var previous = flow.querySelector('[data-flow-prev]');
+  var next = flow.querySelector('[data-flow-next]');
+  var position = flow.querySelector('.flow-position');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var current = -1;
+  var frame = 0;
+  var announcement;
+
+  function update() {
+    var index = Math.min(steps.length - 1, Math.round(viewport.scrollLeft / viewport.clientWidth));
+    if (index === current) return;
+    if (current >= 0) {
+      steps[current].classList.remove('is-current');
+      jumps[current].removeAttribute('aria-current');
+    }
+    current = index;
+    steps[index].classList.add('is-current');
+    jumps[index].setAttribute('aria-current', 'step');
+    previous.setAttribute('aria-disabled', String(index === 0));
+    next.setAttribute('aria-disabled', String(index === steps.length - 1));
+    clearTimeout(announcement);
+    announcement = setTimeout(function () {
+      position.textContent = 'Step ' + (index + 1) + ' of ' + steps.length;
+    }, 150);
+  }
+
+  function goTo(index) {
+    if (index < 0 || index >= steps.length) return;
+    viewport.scrollTo({ left: index * viewport.clientWidth, behavior: reduced.matches ? 'auto' : 'smooth' });
+  }
+
+  viewport.classList.add('is-interactive');
+  flow.querySelector('.flow-jump').hidden = false;
+  flow.querySelector('.flow-controls').hidden = false;
+  update();
+
+  jumps.forEach(function (button, index) {
+    button.addEventListener('click', function () { goTo(index); });
+  });
+  previous.addEventListener('click', function () { goTo(current - 1); });
+  next.addEventListener('click', function () { goTo(current + 1); });
+
+  viewport.addEventListener('scroll', function () {
+    if (frame) return;
+    frame = requestAnimationFrame(function () {
+      frame = 0;
+      update();
+    });
+  }, { passive: true });
+
+  viewport.addEventListener('keydown', function (event) {
+    if (event.target !== viewport) return;
+    var destination = {
+      ArrowLeft: current - 1,
+      ArrowRight: current + 1,
+      Home: 0,
+      End: steps.length - 1
+    }[event.key];
+    if (destination === undefined) return;
+    event.preventDefault();
+    goTo(destination);
+  });
+})();
