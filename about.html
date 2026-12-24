@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About — Marvellous</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home-editorial.css">
+<link rel="stylesheet" href="profile-editorial.css">
 </head>
-<body>
+<body class="portfolio-editorial">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
@@ -36,35 +38,39 @@
 
 <main id="main-content" tabindex="-1">
 
-<header class="page-hero">
+<section class="editorial-hero profile-page" aria-labelledby="about-heading">
   <div class="wrap">
-    <h1>About</h1>
-    <p>Product Designer and hands-on builder, working across fintech, marketplace, and consumer products — mostly for Nigerian markets, and beyond.</p>
-  </div>
-</header>
-
-<section class="block">
-  <div class="wrap about-grid">
-    <div class="about-photo" data-reveal><img src="images/marvellous-portrait.png" alt="Portrait of Marvellous" loading="lazy"></div>
-    <div class="about-copy" data-reveal>
-      <p>I'm a Product Designer with experience spanning UX/UI, design systems, fintech, e-commerce, and healthcare. I don't stop at the design file — I love to vibe code or sometimes build, which shapes how I design: every decision has to survive contact with real implementation constraints, not just look good in a prototype.</p>
-      <p>I'm the founder of Marves Hub the ecommerce and it is yet to be shipped. Outside of founder work, I take on product design engagements where I get to solve for real users inside real constraints, whether that's a fintech dashboard used daily by admins or a diagnostic tool built for a niche coaching audience.</p>
-      <p>I'm based in Nigeria, and most of my work is grounded in designing for the realities of that market — payment rails, connectivity, technical fluency, trust — while keeping an eye on what generalizes globally.</p>
-
-      <div class="cs-meta-label" style="margin-top:36px;">Tools &amp; skills</div>
-      <div class="skill-list">
-        <span class="tag">Figma</span>
-        <span class="tag">Adobe Suite</span>
-        <span class="tag">Design Systems</span>
-        <span class="tag">React</span>
-        <span class="tag">Supabase</span>
-        <span class="tag">AI-assisted workflows</span>
-        <span class="tag">UX Research</span>
-        <span class="tag">Prototyping</span>
-      </div>
-
-      <div style="margin-top:44px;">
-        <a href="contact.html" class="btn btn-primary">Get in touch</a>
+    <header class="editorial-intro">
+      <p class="home-kicker">About · Product designer &amp; builder</p>
+      <h1 id="about-heading">Marvellous <em>Afolabi</em></h1>
+    </header>
+    <div class="profile-opening">
+      <figure class="editorial-frame profile-portrait">
+        <div class="editorial-art">
+          <img src="images/marvellous-portrait.png" width="1024" height="1536" alt="Portrait of Marvellous Afolabi" fetchpriority="high">
+        </div>
+        <figcaption class="editorial-frame-label">Lagos, Nigeria</figcaption>
+      </figure>
+      <div class="profile-copy">
+        <h2>I design and build digital products for the way people work, shop, and connect.</h2>
+        <p>My work spans fintech, marketplaces, consumer products, and healthcare. Building software informs how I design: decisions about navigation, workflows, and components have to hold up when the product ships.</p>
+        <p>I founded <a href="https://marves.ng/">Marves</a>, a live marketplace that helps small Nigerian businesses sell online. I also work with teams on products like lending dashboards and leadership assessment tools.</p>
+        <p>Designing in Nigeria means accounting for local payment systems, unreliable connections, and different levels of technical confidence. Those constraints shape my work from research through implementation.</p>
+        <h3 class="home-kicker">Tools &amp; skills</h3>
+        <ul class="skill-list profile-skills">
+          <li class="tag">Figma</li>
+          <li class="tag">Adobe Suite</li>
+          <li class="tag">Design systems</li>
+          <li class="tag">React</li>
+          <li class="tag">Supabase</li>
+          <li class="tag">AI-assisted workflows</li>
+          <li class="tag">UX research</li>
+          <li class="tag">Prototyping</li>
+        </ul>
+        <div class="editorial-actions">
+          <a class="editorial-button" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+          <a class="editorial-text-link" href="index.html#work">View case studies <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </div>
   </div>

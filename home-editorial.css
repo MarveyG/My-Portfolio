@@ -1,4 +1,4 @@
-.portfolio-home {
+.portfolio-editorial {
   --max: 1320px;
   --home-glow: #edc5a94d;
   --home-rule: #d7c5b7;
@@ -8,7 +8,7 @@
   --amber: #8b351f;
 }
 
-[data-theme="dark"] .portfolio-home {
+[data-theme="dark"] .portfolio-editorial {
   --ink: #19161b;
   --ink-raised: #252027;
   --ink-deep: #131016;
@@ -26,15 +26,15 @@
   color: var(--paper);
 }
 
-.portfolio-home .nav {
+.portfolio-editorial .nav {
   --nav-bg: 249, 248, 246;
 }
 
-[data-theme="dark"] .portfolio-home .nav {
+[data-theme="dark"] .portfolio-editorial .nav {
   --nav-bg: 25, 22, 27;
 }
 
-.portfolio-home .nav-contact {
+.portfolio-editorial .nav-contact {
   background: var(--home-cta);
   color: var(--home-cta-text);
   border-color: var(--home-cta);
@@ -71,8 +71,8 @@
   text-wrap: balance;
 }
 
-.portfolio-home h1 em,
-.portfolio-home h2 em {
+.portfolio-editorial h1 em,
+.portfolio-editorial h2 em {
   color: var(--amber);
   font-weight: 400;
 }
@@ -305,16 +305,16 @@
   margin-top: 24px;
 }
 
-.portfolio-home .site-footer {
+.portfolio-editorial .site-footer {
   margin-top: 0;
   background: var(--ink);
 }
 
-.portfolio-home .footer-links a {
+.portfolio-editorial .footer-links a {
   color: var(--paper);
 }
 
-.portfolio-home .footer-links a:hover {
+.portfolio-editorial .footer-links a:hover {
   color: var(--amber);
 }
 

@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact — Marvellous</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home-editorial.css">
+<link rel="stylesheet" href="profile-editorial.css">
 </head>
-<body>
+<body class="portfolio-editorial">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
@@ -36,50 +38,54 @@
 
 <main id="main-content" tabindex="-1">
 
-<header class="page-hero">
+<section class="editorial-hero profile-page" aria-labelledby="contact-heading">
   <div class="wrap">
-    <h1>Let's work together</h1>
-    <p>Open to product design roles and select freelance engagements. Based in Nigeria, working with teams anywhere.</p>
-  </div>
-</header>
+    <header class="editorial-intro">
+      <p class="home-kicker">Contact</p>
+      <h1 id="contact-heading">Let’s work <em>together.</em></h1>
+    </header>
 
-<section class="block">
-  <div class="wrap contact-grid">
-    <div>
-      <div class="contact-block">
-        <div class="contact-label">Email</div>
-        <div class="contact-value"><a href="mailto:afolabimarvellous07@gmail.com">afolabimarvellous07@gmail.com</a></div>
-      </div>
-      <div class="contact-block">
-        <div class="contact-label">Based in</div>
-        <div class="contact-value">Nigeria (Remote-friendly)</div>
-      </div>
-      <div class="contact-block">
-        <div class="contact-label">Elsewhere</div>
-        <div class="contact-value contact-social">
-          <a href="https://www.linkedin.com/in/marvellous-afolabi" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://dribbble.com/marveyg" target="_blank" rel="noopener">Dribbble</a>
-          <a href="https://www.behance.net/marveyg" target="_blank" rel="noopener">Behance</a>
-          <a href="https://x.com/MarveyyG" target="_blank" rel="noopener">X / Twitter</a>
+    <div class="profile-opening contact-opening">
+      <div class="profile-copy">
+        <h2>Tell me what you’re working on.</h2>
+        <p>I’m open to product design roles and select freelance projects. I’m based in Lagos and work with teams remotely.</p>
+
+        <div class="profile-channels">
+          <a href="mailto:afolabimarvellous07@gmail.com">
+            <span><strong>Email</strong><span class="profile-channel-detail">afolabimarvellous07@gmail.com</span></span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://wa.me/2347038646496" target="_blank" rel="noopener">
+            <span><strong>WhatsApp</strong><span class="profile-channel-detail">Start a chat</span></span>
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
-      </div>
-    </div>
 
-    <form class="contact-form" data-reveal action="https://formspree.io/f/mvkoqdpj" method="POST">
-      <div class="form-field">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" autocomplete="name" required>
+        <ul class="profile-social" aria-label="Social profiles">
+          <li><a href="https://www.linkedin.com/in/marvellous-afolabi" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://dribbble.com/marveyg" target="_blank" rel="noopener">Dribbble</a></li>
+          <li><a href="https://www.behance.net/marveyg" target="_blank" rel="noopener">Behance</a></li>
+          <li><a href="https://x.com/MarveyyG" target="_blank" rel="noopener">X / Twitter</a></li>
+        </ul>
       </div>
-      <div class="form-field">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="_replyto" autocomplete="email" required>
-      </div>
-      <div class="form-field">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" required></textarea>
-      </div>
-      <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send message</button>
-    </form>
+
+      <form class="contact-form profile-form" action="https://formspree.io/f/mvkoqdpj" method="POST" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a message</h2>
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="_replyto" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="editorial-button">Send message <span aria-hidden="true">↗</span></button>
+      </form>
+    </div>
   </div>
 </section>
 
