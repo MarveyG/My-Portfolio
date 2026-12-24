@@ -48,7 +48,7 @@
           '</div>' +
           '<span class="project-link">Read case study →</span>' +
         '</div>' +
-        '<div class="project-media mockup-stage" aria-label="' + item.title + ' preview screens">' +
+        '<div class="project-media mockup-stage" data-preview-motion aria-label="' + item.title + ' preview screens">' +
           mediaMarkup(item.media) +
         '</div>' +
       '</a>'
@@ -60,11 +60,17 @@
     if (!container) return;
     items = items.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
     container.innerHTML = items.map(cardMarkup).join("\n");
-    // Cards are injected after motion.js's scroll-reveal observer already ran
-    // (fetch is async), so make them visible immediately rather than missing
-    // the reveal animation entirely.
-    container.querySelectorAll("[data-reveal]").forEach(function (el) {
-      el.classList.add("is-visible");
+    if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("preview-entered");
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.22 });
+    container.querySelectorAll(".mockup-stage").forEach(function (stage) {
+      observer.observe(stage);
     });
   }
 

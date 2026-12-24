@@ -184,3 +184,37 @@
   reduced.addEventListener('change', updateReel);
   updateReel();
 })();
+
+/* Small depth shifts on pointer devices. Reset as soon as the pointer leaves. */
+(function () {
+  if (!document.querySelector('.home-hero')) return;
+  var enabled = window.matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+  var active;
+  var frame;
+
+  function reset() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    if (!active) return;
+    active.style.removeProperty('--preview-x');
+    active.style.removeProperty('--preview-y');
+    active = null;
+  }
+
+  document.addEventListener('pointermove', function (event) {
+    if (!enabled.matches || event.pointerType !== 'mouse') return;
+    var preview = event.target.closest('[data-preview-motion]');
+    if (preview !== active) reset();
+    if (!preview || frame) return;
+
+    active = preview;
+    frame = requestAnimationFrame(function () {
+      frame = 0;
+      var bounds = preview.getBoundingClientRect();
+      preview.style.setProperty('--preview-x', ((event.clientX - bounds.left) / bounds.width - 0.5) * 12 + 'px');
+      preview.style.setProperty('--preview-y', ((event.clientY - bounds.top) / bounds.height - 0.5) * 10 + 'px');
+    });
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', reset);
+  enabled.addEventListener('change', reset);
+})();

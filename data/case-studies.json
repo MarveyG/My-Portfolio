@@ -14,9 +14,9 @@
       "link": "case-study-marves.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/marves-vendor-dashboard.png", "alt": "Marves seller dashboard showing an overview of orders and revenue" },
-        "secondary": { "src": "images/marves-onboarding-1-basics.png", "alt": "Marves seller onboarding with the store basics form" },
-        "layout": "stage"
+        "primary": { "src": "images/marves-current-storefront.webp", "alt": "Kaftan & Co. seller storefront on Marves with its product collection" },
+        "secondary": { "src": "images/marves-current-mobile-product.webp", "alt": "A Marves product page on mobile showing a listing and its price" },
+        "layout": "stage-phone"
       }
     },
     {
