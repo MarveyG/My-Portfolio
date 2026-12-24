@@ -64,28 +64,41 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
 
   targets.forEach(function (el) { observer.observe(el); });
+})();
 
-  // --- THEME SYSTEM ---
+/* Theme controls work independently of reveal animation. */
+(function () {
   function initTheme() {
     var navLinks = document.querySelector('.nav-links');
     if (!navLinks) return;
 
     var toggle = document.createElement('button');
     toggle.className = 'theme-toggle';
-    toggle.ariaLabel = 'Toggle theme';
+    toggle.type = 'button';
     toggle.innerHTML = '<span class="sun">☀️</span><span class="moon">🌙</span>';
     navLinks.prepend(toggle);
 
-    var saved = localStorage.getItem('marve-theme');
-    if (saved) document.documentElement.setAttribute('data-theme', saved);
+    var saved;
+    try { saved = localStorage.getItem('marve-theme'); } catch (_) {}
+    if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+
+    var system = window.matchMedia('(prefers-color-scheme: dark)');
+    function isDark() {
+      var current = document.documentElement.getAttribute('data-theme');
+      return current === 'dark' || (!current && system.matches);
+    }
+    function updateLabel() {
+      toggle.setAttribute('aria-label', isDark() ? 'Switch to light theme' : 'Switch to dark theme');
+    }
+    system.addEventListener('change', updateLabel);
+    updateLabel();
 
     toggle.addEventListener('click', function() {
-      var current = document.documentElement.getAttribute('data-theme');
-      var isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
-      var next = isDark ? 'light' : 'dark';
+      var next = isDark() ? 'light' : 'dark';
       
       document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('marve-theme', next);
+      updateLabel();
+      try { localStorage.setItem('marve-theme', next); } catch (_) {}
     });
   }
   
@@ -120,8 +133,14 @@
       if (!wrap.contains(e.target)) close();
     });
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') close();
+    wrap.addEventListener('focusout', function (e) {
+      if (!wrap.contains(e.relatedTarget)) close();
+    });
+    wrap.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || !wrap.classList.contains('is-open')) return;
+      e.preventDefault();
+      close();
+      btn.focus();
     });
   });
 })();
@@ -133,6 +152,7 @@
 
   var track = reel.querySelector('.work-reel-track');
   var original = track.firstElementChild;
+  var toggle = document.querySelector('.work-reel-toggle');
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function updateReel() {
@@ -150,7 +170,13 @@
     track.style.setProperty('--reel-offset', -distance + 'px');
     track.style.setProperty('--reel-duration', (distance / 44) + 's');
     reel.classList.toggle('is-looping', copies > 0);
+    toggle.hidden = !copies;
   }
+
+  toggle.addEventListener('click', function () {
+    var paused = reel.classList.toggle('is-paused');
+    toggle.textContent = paused ? 'Play reel' : 'Pause reel';
+  });
 
   var observer = new ResizeObserver(updateReel);
   observer.observe(reel);

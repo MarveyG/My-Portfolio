@@ -9,22 +9,23 @@
 </head>
 <body>
 
-<nav class="nav">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="nav" aria-label="Main navigation">
   <div class="wrap">
     <a href="index.html" class="nav-mark">Marvellous Afolabi <span>Portfolio</span></a>
     <div class="nav-links">
       <a href="index.html#work" class="active">Projects</a>
       <a href="about.html">About</a>
       <div class="nav-contact-wrap" data-contact-dropdown>
-        <button class="nav-contact" type="button" aria-haspopup="true" aria-expanded="false">
+        <button class="nav-contact" type="button" aria-controls="contact-options" aria-expanded="false">
           Contact me <span aria-hidden="true">↗</span>
         </button>
-        <div class="nav-contact-menu" role="menu">
-          <a href="https://wa.me/2347038646496" target="_blank" rel="noopener" role="menuitem" class="nav-contact-item">
+        <div class="nav-contact-menu" id="contact-options">
+          <a href="https://wa.me/2347038646496" target="_blank" rel="noopener" class="nav-contact-item">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39c1.44.79 3.06 1.2 4.71 1.2h.01c5.46 0 9.9-4.45 9.9-9.9C21.91 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.19 1.25-1.95 1.42-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.83 2.01.9 2.16.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.17-.29.38-.42.51-.14.14-.28.29-.12.57.16.28.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.28.14.44.12.6-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.43.19.5.3.07.11.07.62-.17 1.3z"/></svg>
             WhatsApp
           </a>
-          <a href="contact.html" role="menuitem" class="nav-contact-item">
+          <a href="contact.html" class="nav-contact-item">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
             Email
           </a>
@@ -34,6 +35,8 @@
   </div>
 </nav>
 
+<main id="main-content" tabindex="-1">
+
 <header class="hero">
   <div class="wrap">
     <div class="hero-eyebrow">Product designer I UX designer</div>
@@ -42,50 +45,55 @@
     <div class="hero-actions">
       <a href="#work" class="btn btn-primary">View case studies</a>
 
-      <a href="https://wa.me/2347038646496" class="btn btn-ghost" target="_blank">Get in touch</a>
+      <a href="contact.html" class="btn btn-ghost">Get in touch</a>
     </div>
   </div>
 </header>
 
-<section class="work-reel" aria-label="Selected project screens" tabindex="0">
-  <div class="work-reel-track">
-    <div class="work-reel-set">
-      <figure class="work-reel-card" style="--screen-ratio: 1280 / 720">
-        <img src="images/marves-browse-marketplace.jpg" width="1280" height="720" alt="Marketplace browse page with seller products and category filters">
-        <figcaption>Marves marketplace</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 375 / 812">
-        <img src="images/xp-quiz-question.png" width="375" height="812" alt="Xparience personality quiz question with voice input">
-        <figcaption>Xparience quiz</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1440 / 1224">
-        <img src="images/mindshift-site-home-crop.png" width="1440" height="1224" alt="Mindshift marketing homepage and product introduction">
-        <figcaption>Mindshift website</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1440 / 2682">
-        <img src="images/vetlep-dashboard.png" width="1440" height="2682" alt="Vetlep lending dashboard with branch performance and loan metrics">
-        <figcaption>Vetlep dashboard</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1080 / 1350">
-        <img src="images/xp-poster-stopswiping.png" width="1080" height="1350" alt="Xparience campaign poster">
-        <figcaption>Xparience campaign</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1440 / 980">
-        <img src="images/marves-vendor-dashboard.png" width="1440" height="980" alt="Marves seller dashboard with orders and revenue">
-        <figcaption>Marves seller tools</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1440 / 1024">
-        <img src="images/mindshift-coach-calendar.png" width="1440" height="1024" alt="Mindshift coach dashboard with session calendar">
-        <figcaption>Mindshift calendar</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1442 / 1946">
-        <img src="images/xp-admin-dashboard.png" width="1442" height="1946" alt="Xparience admin dashboard">
-        <figcaption>Xparience admin</figcaption>
-      </figure>
-      <figure class="work-reel-card" style="--screen-ratio: 1440 / 1024">
-        <img src="images/vetlep-login.png" width="1440" height="1024" alt="Vetlep administrator login screen">
-        <figcaption>Vetlep login</figcaption>
-      </figure>
+<section class="work-showcase" aria-label="Selected project screens">
+  <div class="wrap work-reel-controls">
+    <button class="work-reel-toggle" type="button" aria-controls="project-screens" hidden>Pause reel</button>
+  </div>
+  <div class="work-reel" id="project-screens" role="region" aria-label="Project screenshots" tabindex="0">
+    <div class="work-reel-track">
+      <div class="work-reel-set">
+        <figure class="work-reel-card" style="--screen-ratio: 1280 / 720">
+          <img src="images/marves-browse-marketplace.jpg" width="1280" height="720" alt="Marketplace browse page with seller products and category filters">
+          <figcaption>Marves marketplace</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 375 / 812">
+          <img src="images/xp-quiz-question.png" width="375" height="812" alt="Xparience personality quiz question with voice input">
+          <figcaption>Xparience quiz</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1440 / 1224">
+          <img src="images/mindshift-site-home-crop.png" width="1440" height="1224" alt="Mindshift marketing homepage and product introduction">
+          <figcaption>Mindshift website</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1440 / 2682">
+          <img src="images/vetlep-dashboard.png" width="1440" height="2682" alt="Vetlep lending dashboard with branch performance and loan metrics">
+          <figcaption>Vetlep dashboard</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1080 / 1350">
+          <img src="images/xp-poster-stopswiping.png" width="1080" height="1350" alt="Xparience campaign poster">
+          <figcaption>Xparience campaign</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1440 / 980">
+          <img src="images/marves-vendor-dashboard.png" width="1440" height="980" alt="Marves seller dashboard with orders and revenue">
+          <figcaption>Marves seller tools</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1440 / 1024">
+          <img src="images/mindshift-coach-calendar.png" width="1440" height="1024" alt="Mindshift coach dashboard with session calendar">
+          <figcaption>Mindshift calendar</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1442 / 1946">
+          <img src="images/xp-admin-dashboard.png" width="1442" height="1946" alt="Xparience admin dashboard">
+          <figcaption>Xparience admin</figcaption>
+        </figure>
+        <figure class="work-reel-card" style="--screen-ratio: 1440 / 1024">
+          <img src="images/vetlep-login.png" width="1440" height="1024" alt="Vetlep administrator login screen">
+          <figcaption>Vetlep login</figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
@@ -93,8 +101,7 @@
 <section class="block" id="work">
   <div class="wrap">
     <div class="section-head" data-reveal>
-      <h2>Selected project</h2>
-      <p>Four case studies, four different roles</p>
+      <h2>Selected work</h2>
     </div>
 
     <div class="projects" data-cms-cards>
@@ -102,6 +109,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <footer class="site-footer">
   <div class="wrap footer-row">
