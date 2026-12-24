@@ -21,8 +21,8 @@
         '<div class="mockup-window mockup-primary"><span class="mockup-chrome" aria-hidden="true"></span>' +
         '<img loading="lazy" decoding="async" src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>' +
         (media.secondary
-          ? '<div class="mockup-phone"><span class="mockup-speaker" aria-hidden="true"></span>' +
-            '<img loading="lazy" decoding="async" src="' + media.secondary.src + '" alt="' + (media.secondary.alt || "") + '"></div>'
+          ? '<div class="mockup-phone"><div class="mockup-phone-display"><span class="mockup-speaker" aria-hidden="true"></span>' +
+            '<img loading="lazy" decoding="async" src="' + media.secondary.src + '" alt="' + (media.secondary.alt || "") + '"></div></div>'
           : "")
       );
     }
