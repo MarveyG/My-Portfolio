@@ -125,3 +125,36 @@
     });
   });
 })();
+
+/* Repeat one measured set far enough to cover the viewport throughout the loop. */
+(function () {
+  var reel = document.querySelector('.work-reel');
+  if (!reel || !('ResizeObserver' in window)) return;
+
+  var track = reel.querySelector('.work-reel-track');
+  var original = track.firstElementChild;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function updateReel() {
+    var distance = original.getBoundingClientRect().width;
+    var copies = reduced.matches || !distance ? 0 : Math.ceil(reel.clientWidth / distance);
+
+    while (track.children.length > copies + 1) track.lastElementChild.remove();
+    while (track.children.length < copies + 1) {
+      var copy = original.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      track.appendChild(copy);
+    }
+
+    if (copies && !reel.classList.contains('is-looping')) reel.scrollLeft = 0;
+    track.style.setProperty('--reel-offset', -distance + 'px');
+    track.style.setProperty('--reel-duration', (distance / 44) + 's');
+    reel.classList.toggle('is-looping', copies > 0);
+  }
+
+  var observer = new ResizeObserver(updateReel);
+  observer.observe(reel);
+  observer.observe(original);
+  reduced.addEventListener('change', updateReel);
+  updateReel();
+})();

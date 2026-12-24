@@ -968,31 +968,39 @@ button:focus-visible {
 /* ---------- Moving work showcase ---------- */
 
 .work-reel {
-  overflow: hidden;
-  padding: 36px 0 28px;
+  --reel-gap: 20px;
+  --screen-height: 164px;
+  overflow-x: auto;
+  padding: 36px 0 32px;
   border-bottom: 1px solid var(--ink-line);
   background: linear-gradient(180deg, var(--ink) 0%, var(--ink-deep) 100%);
 }
 
+.work-reel.is-looping { overflow: hidden; }
+
 .work-reel-track {
   display: flex;
   width: max-content;
-  animation: workReel 34s linear infinite;
+}
+
+.work-reel.is-looping .work-reel-track {
+  animation: workReel var(--reel-duration) linear infinite;
 }
 
 .work-reel-set {
   display: flex;
+  flex: none;
   align-items: center;
-  gap: 20px;
-  padding-right: 20px;
+  gap: var(--reel-gap);
+  padding-inline-end: var(--reel-gap);
 }
 
 .work-reel-card {
   position: relative;
-  flex: 0 0 260px;
-  height: 164px;
+  flex: none;
+  height: var(--screen-height);
+  aspect-ratio: var(--screen-ratio);
   margin: 0;
-  overflow: hidden;
   border: 1px solid var(--ink-line);
   border-radius: 8px;
   background: var(--ink-raised);
@@ -1000,60 +1008,38 @@ button:focus-visible {
 }
 
 .work-reel-card img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top center;
-}
-
-.work-reel-card figcaption {
-  position: absolute;
-  right: 9px;
-  bottom: 8px;
-  margin: 0;
-  padding: 3px 7px;
-  border: 1px solid rgba(255,255,255,0.13);
-  border-radius: 999px;
-  background: rgba(10, 13, 22, 0.82);
-  color: var(--paper);
-  font-size: 11px;
-  line-height: 1.2;
-}
-
-.work-reel-card.work-reel-card-full-image {
-  flex-basis: auto;
-  overflow: visible;
-}
-
-.work-reel-card-dashboard { aspect-ratio: 1442 / 1946; }
-.work-reel-card-quiz { aspect-ratio: 375 / 812; }
-.work-reel-card-poster { aspect-ratio: 1080 / 1350; }
-
-.work-reel-card-full-image img {
   object-fit: contain;
   border-radius: inherit;
 }
 
-.work-reel-card-full-image figcaption {
-  color: #fff;
-  right: 50%;
-  top: calc(100% + 3px);
-  bottom: auto;
-  transform: translateX(50%);
+.work-reel-card figcaption {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  color: var(--paper);
+  font-size: 10px;
+  line-height: 1.2;
   text-align: center;
   white-space: nowrap;
 }
 
-.work-reel:hover .work-reel-track { animation-play-state: paused; }
+.work-reel:is(:hover, :focus-within) .work-reel-track { animation-play-state: paused; }
 
 @keyframes workReel {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  to { transform: translateX(var(--reel-offset)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-reel.is-looping .work-reel-track { animation: none; }
 }
 
 @media (max-width: 560px) {
-  .work-reel { padding: 26px 0 22px; }
-  .work-reel-card { flex-basis: 210px; height: 136px; }
+  .work-reel { --screen-height: 136px; padding: 26px 0 28px; }
 }
 
 /* ---------- Section headers ---------- */
