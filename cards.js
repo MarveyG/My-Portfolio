@@ -7,32 +7,32 @@
     if (layout === "stage-macbook") {
       return (
         '<div class="macbook"><div class="macbook-display">' +
-        '<img src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div></div>'
+        '<img loading="lazy" decoding="async" src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div></div>'
       );
     }
     if (layout === "stage-solo") {
       return (
         '<div class="mockup-window mockup-primary mockup-solo"><span class="mockup-chrome" aria-hidden="true"></span>' +
-        '<img src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>'
+        '<img loading="lazy" decoding="async" src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>'
       );
     }
     if (layout === "stage-phone") {
       return (
         '<div class="mockup-window mockup-primary"><span class="mockup-chrome" aria-hidden="true"></span>' +
-        '<img src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>' +
+        '<img loading="lazy" decoding="async" src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>' +
         (media.secondary
           ? '<div class="mockup-phone"><span class="mockup-speaker" aria-hidden="true"></span>' +
-            '<img src="' + media.secondary.src + '" alt="' + (media.secondary.alt || "") + '"></div>'
+            '<img loading="lazy" decoding="async" src="' + media.secondary.src + '" alt="' + (media.secondary.alt || "") + '"></div>'
           : "")
       );
     }
     // default "stage": two windows
     return (
       '<div class="mockup-window mockup-primary"><span class="mockup-chrome" aria-hidden="true"></span>' +
-      '<img src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>' +
+      '<img loading="lazy" decoding="async" src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div>' +
       (media.secondary
         ? '<div class="mockup-window mockup-secondary"><span class="mockup-chrome" aria-hidden="true"></span>' +
-          '<img src="' + media.secondary.src + '" alt="' + (media.secondary.alt || "") + '"></div>'
+          '<img loading="lazy" decoding="async" src="' + media.secondary.src + '" alt="' + (media.secondary.alt || "") + '"></div>'
         : "")
     );
   }

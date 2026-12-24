@@ -10,7 +10,14 @@
   padding-top: clamp(24px, 4vw, 52px);
 }
 
+.profile-about {
+  grid-template-areas: "portrait statement" "portrait bio";
+  grid-template-rows: auto 1fr;
+  row-gap: 18px;
+}
+
 .profile-portrait {
+  grid-area: portrait;
   justify-self: start;
   width: 100%;
   max-width: 470px;
@@ -28,12 +35,22 @@
   object-position: center 31%;
 }
 
+.profile-statement,
 .profile-copy h2,
 .profile-form h2 {
   margin: 0 0 18px;
   font: 400 clamp(1.8rem, 3.5vw, 3.55rem)/1.07 var(--serif);
   letter-spacing: -0.036em;
   text-wrap: balance;
+}
+
+.profile-statement {
+  grid-area: statement;
+  margin: 0;
+}
+
+.profile-about .profile-copy {
+  grid-area: bio;
 }
 
 .profile-copy p {
@@ -70,6 +87,13 @@
 
 .contact-opening {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  grid-template-areas: "channels form" "social form";
+  grid-template-rows: auto 1fr;
+  row-gap: 10px;
+}
+
+.contact-opening .profile-copy {
+  grid-area: channels;
 }
 
 .profile-channels {
@@ -103,6 +127,7 @@
 }
 
 .profile-social {
+  grid-area: social;
   display: flex;
   flex-wrap: wrap;
   column-gap: 18px;
@@ -116,6 +141,7 @@
 }
 
 .profile-form {
+  grid-area: form;
   border: 1px solid var(--home-rule);
   border-radius: 12px;
   padding: clamp(16px, 3vw, 36px);
@@ -142,13 +168,35 @@
 }
 
 @media (max-width: 760px) {
-  .profile-opening,
-  .contact-opening {
-    grid-template-columns: minmax(0, 1fr);
+  .profile-about {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-areas: "portrait statement" "bio bio";
+    grid-template-rows: auto auto;
+    gap: 20px 14px;
+    align-items: center;
   }
 
-  .profile-portrait {
-    max-width: 420px;
+  .profile-statement {
+    font-size: clamp(1.35rem, 5.1vw, 2.5rem);
+    text-wrap: pretty;
+  }
+
+  .profile-portrait .editorial-frame-label {
+    min-height: 0;
+    padding: 7px;
+    font-size: 0.72rem;
+  }
+
+  .contact-opening {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "channels" "form" "social";
+    grid-template-rows: auto;
+    gap: 16px;
+  }
+
+  .profile-form .editorial-button {
+    align-self: stretch;
+    justify-content: center;
   }
 }
 

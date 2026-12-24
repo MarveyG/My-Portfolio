@@ -8,13 +8,14 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="macbook.css">
 <link rel="stylesheet" href="home-editorial.css">
+<link rel="stylesheet" href="mobile.css">
 </head>
 <body class="portfolio-editorial">
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="nav" aria-label="Main navigation">
   <div class="wrap">
-    <a href="index.html" class="nav-mark">Marvellous Afolabi <span>Portfolio</span></a>
+    <a href="index.html" class="nav-mark" aria-label="Marvellous Afolabi portfolio"><span class="nav-name">Marvellous Afolabi</span> <span class="nav-label">Portfolio</span><span class="nav-initials" aria-hidden="true">MA</span></a>
     <div class="nav-links">
       <a href="#work">Projects</a>
       <a href="#gallery" class="home-gallery-nav">Gallery</a>
@@ -67,7 +68,7 @@
           <span class="editorial-frame-label">Marves storefront <span aria-hidden="true">↗</span></span>
         </a>
         <a class="editorial-frame editorial-frame-poster" href="case-study-xparience.html">
-          <span class="editorial-art"><img src="images/xp-poster-stopswiping.png" width="1080" height="1350" alt=""></span>
+          <span class="editorial-art"><img src="images/xp-poster-stopswiping-480.jpg" srcset="images/xp-poster-stopswiping-480.jpg 480w, images/xp-poster-stopswiping-960.jpg 960w" sizes="(max-width: 760px) 33vw, 280px" width="1080" height="1350" alt=""></span>
           <span class="editorial-frame-label">Xparience campaign <span aria-hidden="true">↗</span></span>
         </a>
       </div>
@@ -79,7 +80,7 @@
   <div class="wrap">
     <div class="home-section-head">
       <h2 id="work-heading">Selected <em>work</em></h2>
-      <p>Four case studies across commerce, dating, coaching, and lending.</p>
+      <a class="editorial-text-link" href="#gallery">Browse the screen gallery <span aria-hidden="true">↓</span></a>
     </div>
     <div class="projects" data-cms-cards>
       <!-- Cards are rendered from data/case-studies.json by cards.js. -->

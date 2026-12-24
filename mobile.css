@@ -1,0 +1,163 @@
+.nav-mark .nav-name {
+  display: inline;
+  color: var(--paper);
+}
+
+.nav-mark .nav-initials {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .wrap {
+    padding-inline: clamp(16px, 5vw, 28px);
+  }
+
+  .nav .wrap {
+    height: auto;
+    min-height: 60px;
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding-block: 4px;
+  }
+
+  .nav-mark,
+  .nav-links > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .nav-mark {
+    gap: 3px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links .theme-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .nav-links .nav-contact,
+  .nav-contact-menu .nav-contact-item {
+    min-height: 44px;
+  }
+
+  .site-footer {
+    padding-block: 25px;
+  }
+
+  .footer-row {
+    gap: 5px 16px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    column-gap: 16px;
+  }
+
+  .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .home-work,
+  .home-gallery,
+  .home-invitation {
+    padding-block: clamp(35px, 7vw, 56px);
+  }
+
+  .home-section-head {
+    gap: 6px 18px;
+  }
+
+  .home-work .project-body {
+    padding: 22px;
+  }
+
+  .home-work .project-media.mockup-stage {
+    min-height: clamp(218px, 68vw, 320px);
+  }
+
+  .home-work .project-meta {
+    margin-bottom: 16px;
+  }
+
+  .home-work .project-role,
+  .home-work .project-desc {
+    margin-bottom: 12px;
+  }
+
+  .case-cover-frame figcaption,
+  .editorial-frame-label {
+    overflow-wrap: anywhere;
+  }
+
+  .portfolio-case .case-flow {
+    scroll-margin-top: 64px;
+  }
+
+  .portfolio-case .flow-step {
+    gap: 8px;
+    padding: clamp(8px, 2.8vw, 18px);
+  }
+
+  .portfolio-case .flow-step h3 {
+    margin-bottom: 6px;
+  }
+
+  .portfolio-case .flow-screen {
+    --flow-padding: clamp(8px, 3vw, 16px);
+  }
+
+  .portfolio-case .flow-controls {
+    gap: 6px;
+  }
+
+  .portfolio-case .flow-controls button {
+    padding-inline: 9px;
+  }
+
+  .portfolio-case .cs-body h2 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-links > .home-gallery-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 440px) {
+  .nav-mark .nav-label {
+    display: none;
+  }
+
+  .nav .wrap,
+  .nav-links {
+    gap: 6px;
+  }
+
+  .nav-links .nav-contact {
+    padding-inline: 9px;
+  }
+}
+
+@media (max-width: 410px) {
+  .nav-mark .nav-name {
+    display: none;
+  }
+
+  .nav-mark .nav-initials {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    color: var(--paper);
+    font-size: 17px;
+  }
+}
