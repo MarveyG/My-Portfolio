@@ -69,6 +69,7 @@
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
   <h2 id="flow-heading">Blocking a match in chat</h2>
   <p class="case-flow-intro">See how someone can block a match, report the account, or reverse the decision without leaving the conversation.</p>
+  <p class="flow-demo-hint" hidden>Tap the highlighted controls to try the demo.</p>
   <div class="flow-jump" role="group" aria-label="Jump to a step" hidden>
     <button type="button" data-flow-step aria-controls="flow-screens"><span>1</span> Chat menu</button>
     <button type="button" data-flow-step aria-controls="flow-screens"><span>2</span> Confirm</button>
@@ -83,7 +84,12 @@
           <p>Open the conversation menu to see the options to unmatch, block, and report.</p>
           <a class="flow-full-image" href="images/xp-chat-menu.png" target="_blank" rel="noopener" aria-label="View full screenshot: Chat menu (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/xp-chat-menu.png" width="375" height="812" alt="Xparience conversation menu with blocking and reporting options" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.46182266">
+            <img src="images/xp-chat-menu.png" width="375" height="812" alt="Xparience conversation menu with blocking and reporting options" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="1" style="--hit-x: 54.93%; --hit-y: 32.03%; --hit-w: 34.86%; --hit-h: 6.02%" aria-label="Block" hidden><span class="flow-hotspot-label">Block</span></button>
+          </div>
+        </figure>
       </li>
       <li class="flow-step">
         <div class="flow-step-copy">
@@ -91,7 +97,12 @@
           <p>The confirmation explains what blocking does and gives the user the option to report the account as well.</p>
           <a class="flow-full-image" href="images/xp-block-confirm.png" target="_blank" rel="noopener" aria-label="View full screenshot: Confirm (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/xp-block-confirm.png" width="375" height="812" alt="Block confirmation with an optional report checkbox" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.46182266">
+            <img src="images/xp-block-confirm.png" width="375" height="812" alt="Block confirmation with an optional report checkbox" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="2" style="--hit-x: 50.00%; --hit-y: 69.92%; --hit-w: 76.41%; --hit-h: 5.85%" aria-label="Block User" hidden><span class="flow-hotspot-label">Block User</span></button>
+          </div>
+        </figure>
       </li>
       <li class="flow-step">
         <div class="flow-step-copy">
@@ -99,15 +110,25 @@
           <p>The conversation shows the blocked state and offers an immediate way to undo it.</p>
           <a class="flow-full-image" href="images/xp-blocked-state.png" target="_blank" rel="noopener" aria-label="View full screenshot: Blocked (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/xp-blocked-state.png" width="375" height="812" alt="Blocked conversation with the Undo action" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.46182266">
+            <img src="images/xp-blocked-state.png" width="375" height="812" alt="Blocked conversation with the Undo action" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="3" style="--hit-x: 50.00%; --hit-y: 67.97%; --hit-w: 75.70%; --hit-h: 6.83%" aria-label="Undo" hidden><span class="flow-hotspot-label">Undo</span></button>
+          </div>
+        </figure>
       </li>
       <li class="flow-step">
         <div class="flow-step-copy">
           <h3>Get confirmation</h3>
           <p>A toast confirms when the account has been unblocked.</p>
           <a class="flow-full-image" href="images/xp-unblocked-toast.png" target="_blank" rel="noopener" aria-label="View full screenshot: Undo (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
+          <button class="flow-restart" type="button" data-flow-target="0" hidden>Restart demo <span aria-hidden="true">↺</span></button>
         </div>
-        <figure class="flow-screen"><img src="images/xp-unblocked-toast.png" width="375" height="812" alt="Chat with a user-unblocked confirmation toast" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.46182266">
+            <img src="images/xp-unblocked-toast.png" width="375" height="812" alt="Chat with a user-unblocked confirmation toast" decoding="async">
+          </div>
+        </figure>
       </li>
     </ol>
   </div>

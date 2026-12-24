@@ -227,6 +227,7 @@
   var viewport = flow.querySelector('.flow-viewport');
   var steps = Array.from(flow.querySelectorAll('.flow-step'));
   var jumps = Array.from(flow.querySelectorAll('[data-flow-step]'));
+  var actions = steps.map(function (step) { return step.querySelector('[data-flow-target]'); });
   var previous = flow.querySelector('[data-flow-prev]');
   var next = flow.querySelector('[data-flow-next]');
   var position = flow.querySelector('.flow-position');
@@ -234,33 +235,52 @@
   var current = -1;
   var frame = 0;
   var announcement;
+  var focusStep;
 
   function update() {
-    var index = Math.min(steps.length - 1, Math.round(viewport.scrollLeft / viewport.clientWidth));
+    var index = Math.max(0, Math.min(steps.length - 1, Math.round(viewport.scrollLeft / viewport.clientWidth)));
     if (index === current) return;
     if (current >= 0) {
       steps[current].classList.remove('is-current');
       jumps[current].removeAttribute('aria-current');
+      if (actions[current]) actions[current].tabIndex = -1;
     }
     current = index;
     steps[index].classList.add('is-current');
     jumps[index].setAttribute('aria-current', 'step');
+    if (actions[index]) actions[index].tabIndex = 0;
     previous.setAttribute('aria-disabled', String(index === 0));
     next.setAttribute('aria-disabled', String(index === steps.length - 1));
     clearTimeout(announcement);
     announcement = setTimeout(function () {
       position.textContent = 'Step ' + (index + 1) + ' of ' + steps.length;
+      if (focusStep === index) {
+        (actions[index] || viewport).focus({ preventScroll: true });
+        focusStep = null;
+      }
     }, 150);
   }
 
-  function goTo(index) {
+  function goTo(index, moveFocus) {
     if (index < 0 || index >= steps.length) return;
+    focusStep = moveFocus ? index : null;
     viewport.scrollTo({ left: index * viewport.clientWidth, behavior: reduced.matches ? 'auto' : 'smooth' });
   }
 
   viewport.classList.add('is-interactive');
   flow.querySelector('.flow-jump').hidden = false;
   flow.querySelector('.flow-controls').hidden = false;
+  flow.querySelector('.flow-demo-hint').hidden = false;
+
+  actions.forEach(function (action) {
+    if (!action) return;
+    action.hidden = false;
+    action.tabIndex = -1;
+    action.addEventListener('click', function (event) {
+      goTo(Number(action.dataset.flowTarget), event.detail === 0);
+    });
+  });
+
   update();
 
   jumps.forEach(function (button, index) {

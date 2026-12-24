@@ -69,11 +69,13 @@
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
   <h2 id="flow-heading">From branch selection to loan setup</h2>
   <p class="case-flow-intro">Walk through how a lending administrator adds a member and prepares a loan.</p>
+  <p class="flow-demo-hint" hidden>Tap the highlighted controls to try the demo.</p>
   <div class="flow-jump" role="group" aria-label="Jump to a step" hidden>
     <button type="button" data-flow-step aria-controls="flow-screens"><span>1</span> Branch</button>
     <button type="button" data-flow-step aria-controls="flow-screens"><span>2</span> Add member</button>
     <button type="button" data-flow-step aria-controls="flow-screens"><span>3</span> Profile</button>
     <button type="button" data-flow-step aria-controls="flow-screens"><span>4</span> Loan</button>
+    <button type="button" data-flow-step aria-controls="flow-screens"><span>5</span> Review</button>
   </div>
   <div id="flow-screens" class="flow-viewport" role="region" aria-label="Product flow screens" tabindex="0">
     <ol class="flow-steps">
@@ -83,7 +85,12 @@
           <p>Start in the branch where the member and loan will be managed.</p>
           <a class="flow-full-image" href="images/vetlep-select-branch.png" target="_blank" rel="noopener" aria-label="View full screenshot: Branch (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/vetlep-select-branch.png" width="1440" height="1024" alt="Vetlep branch selection screen showing available branches" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 1.40625000">
+            <img src="images/vetlep-select-branch.png" width="1440" height="1024" alt="Vetlep branch selection screen showing available branches" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="1" style="--hit-x: 15.71%; --hit-y: 44.18%; --hit-w: 20.57%; --hit-h: 18.47%" aria-label="Vetlep General" hidden><span class="flow-hotspot-label">Vetlep General</span></button>
+          </div>
+        </figure>
       </li>
       <li class="flow-step">
         <div class="flow-step-copy">
@@ -91,7 +98,12 @@
           <p>Create a member record from the branch’s member list.</p>
           <a class="flow-full-image" href="images/vetlep-add-member-modal.png" target="_blank" rel="noopener" aria-label="View full screenshot: Add member (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/vetlep-add-member-modal.png" width="1440" height="1155" alt="Add Member form opened from the branch member list" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 1.24675325">
+            <img src="images/vetlep-add-member-modal.png" width="1440" height="1155" alt="Add Member form opened from the branch member list" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="2" data-flow-align="inside" style="--hit-x: 91.71%; --hit-y: 95.02%; --hit-w: 13.71%; --hit-h: 4.63%" aria-label="Create Member" hidden><span class="flow-hotspot-label">Create Member</span></button>
+          </div>
+        </figure>
       </li>
       <li class="flow-step">
         <div class="flow-step-copy">
@@ -99,7 +111,12 @@
           <p>Check the member’s details, credit summary, and guarantor information before proceeding.</p>
           <a class="flow-full-image" href="images/vetlep-member-profile.png" target="_blank" rel="noopener" aria-label="View full screenshot: Profile (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/vetlep-member-profile.png" width="1440" height="1757" alt="Member profile with loan and credit summary" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.81957883">
+            <img src="images/vetlep-member-profile.png" width="1440" height="1757" alt="Member profile with loan and credit summary" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="3" style="--hit-x: 72.57%; --hit-y: 1.64%; --hit-w: 12.57%; --hit-h: 2.81%" aria-label="New Loan" hidden><span class="flow-hotspot-label">New Loan</span></button>
+          </div>
+        </figure>
       </li>
       <li class="flow-step">
         <div class="flow-step-copy">
@@ -107,13 +124,31 @@
           <p>Enter the terms and review the loan summary before creating it.</p>
           <a class="flow-full-image" href="images/vetlep-create-loan.png" target="_blank" rel="noopener" aria-label="View full screenshot: Loan (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="flow-screen"><img src="images/vetlep-create-loan.png" width="1440" height="1559" alt="Create Loan form with loan terms and summary" loading="lazy" decoding="async"></figure>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.92366902">
+            <img src="images/vetlep-create-loan.png" width="1440" height="1559" alt="Create Loan form with loan terms and summary" decoding="async">
+            <button type="button" class="flow-hotspot" data-flow-target="4" style="--hit-x: 62.00%; --hit-y: 92.35%; --hit-w: 22.29%; --hit-h: 3.69%" aria-label="Next" hidden><span class="flow-hotspot-label">Next</span></button>
+          </div>
+        </figure>
+      </li>
+      <li class="flow-step">
+        <div class="flow-step-copy">
+          <h3>Review the application</h3>
+          <p>Check the documents, guarantors, and loan summary before approving a disbursement.</p>
+          <a class="flow-full-image" href="images/vetlep-loan-review.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Loan review (opens in a new tab)">View full screenshot <span aria-hidden="true">↗</span></a>
+          <button class="flow-restart" type="button" data-flow-target="0" hidden>Restart demo <span aria-hidden="true">↺</span></button>
+        </div>
+        <figure class="flow-screen">
+          <div class="flow-shot-frame" style="--shot-ratio: 0.98901099">
+            <img src="images/vetlep-loan-review.webp" width="1440" height="1456" alt="Vetlep loan documentation and application review screen" decoding="async">
+          </div>
+        </figure>
       </li>
     </ol>
   </div>
   <div class="flow-controls" hidden>
     <button type="button" data-flow-prev aria-controls="flow-screens"><span aria-hidden="true">←</span> Previous</button>
-    <p class="flow-position" aria-live="polite" aria-atomic="true">Step 1 of 4</p>
+    <p class="flow-position" aria-live="polite" aria-atomic="true">Step 1 of 5</p>
     <button type="button" data-flow-next aria-controls="flow-screens">Next <span aria-hidden="true">→</span></button>
   </div>
 </section>
