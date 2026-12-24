@@ -14,7 +14,7 @@
       "link": "case-study-marves.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/marves-current-storefront.webp", "alt": "Kaftan & Co. seller storefront on Marves with its product collection" },
+        "primary": { "src": "images/marves-marketplace-home.jpg", "alt": "Marves marketplace homepage with product discovery and seller sign-up" },
         "layout": "stage-macbook"
       }
     },

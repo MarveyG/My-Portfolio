@@ -235,6 +235,11 @@
   background: var(--ink-raised);
 }
 
+.home-work .project-card[href="case-study-xparience.html"] .mockup-phone {
+  bottom: 11%;
+  height: min(64%, clamp(130px, 38vw, 206px));
+}
+
 .home-work .project-card::before {
   display: none;
 }
@@ -311,7 +316,7 @@
 
 .editorial-quiz-screen {
   display: block;
-  width: min(44%, calc(100cqh * var(--phone-aspect)));
+  width: min(42%, 92px, calc(82cqh * var(--phone-aspect)));
   aspect-ratio: var(--phone-aspect);
   overflow: hidden;
   border: 2px solid #16232e;
