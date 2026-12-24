@@ -1,0 +1,57 @@
+/* The screen keeps its own dimensions so screenshots and demo taps share coordinates. */
+.macbook {
+  position: relative;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0 5% 2%;
+  isolation: isolate;
+}
+
+.macbook::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3.5%;
+  min-height: 7px;
+  border-radius: 1px 1px 48% 48% / 1px 1px 85% 85%;
+  background:
+    linear-gradient(90deg, #92939c, #dbdce2 5%, #c1c1cb 45%, #9a9ba5 45% 55%, #c1c1cb 55%, #dbdce2 95%, #92939c) top / 100% 41% no-repeat,
+    linear-gradient(#a7a8b0, #62636d);
+  box-shadow: 0 8px 13px #0f071a66;
+  pointer-events: none;
+}
+
+.macbook-display {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  border: clamp(4px, 0.85vw, 12px) solid #16141b;
+  border-bottom-width: clamp(6px, 1vw, 14px);
+  border-radius: clamp(7px, 1.3vw, 17px) clamp(7px, 1.3vw, 17px) 4px 4px;
+  background: linear-gradient(135deg, #3f2855, #1d132b);
+  box-shadow: 0 0 0 1px #9c98a3, 0 12px 30px #120c2180;
+}
+
+.macbook-display::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: calc(-0.5 * clamp(4px, 0.85vw, 12px));
+  left: 50%;
+  width: clamp(2px, 0.3vw, 4px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #514b5e;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.macbook-display > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  object-fit: contain;
+}

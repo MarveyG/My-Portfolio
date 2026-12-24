@@ -4,6 +4,12 @@
   function mediaMarkup(media) {
     if (!media) return "";
     var layout = media.layout || "stage";
+    if (layout === "stage-macbook") {
+      return (
+        '<div class="macbook"><div class="macbook-display">' +
+        '<img src="' + media.primary.src + '" alt="' + (media.primary.alt || "") + '"></div></div>'
+      );
+    }
     if (layout === "stage-solo") {
       return (
         '<div class="mockup-window mockup-primary mockup-solo"><span class="mockup-chrome" aria-hidden="true"></span>' +

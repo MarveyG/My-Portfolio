@@ -7,16 +7,15 @@
       "indexLabel": "01 · Marketplace",
       "title": "Marves",
       "role": "Founder & Product Designer",
-      "description": "A Nigeria-first, commission-based marketplace giving small businesses a low-friction way to sell online — from onboarding to inventory to payouts.",
-      "status": { "label": "Pre-launch", "class": "status-pre" },
+      "description": "A live marketplace where small Nigerian businesses can open a free storefront, manage stock, and take payments with escrow protection.",
+      "status": { "label": "Live", "class": "status-live" },
       "tags": ["E-commerce", "Vendor tools", "Payments"],
       "panelColor": "#6C3FC5",
       "link": "case-study-marves.html",
       "custom": true,
       "media": {
         "primary": { "src": "images/marves-current-storefront.webp", "alt": "Kaftan & Co. seller storefront on Marves with its product collection" },
-        "secondary": { "src": "images/marves-current-mobile-product.webp", "alt": "A Marves product page on mobile showing a listing and its price" },
-        "layout": "stage-phone"
+        "layout": "stage-macbook"
       }
     },
     {

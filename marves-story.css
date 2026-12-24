@@ -98,8 +98,7 @@
   position: relative;
   isolation: isolate;
   margin: clamp(34px, 5vw, 66px) auto 0;
-  max-width: 920px;
-  padding: 0 11% 0 3%;
+  max-width: 1080px;
 }
 
 .marves-stage::before {
@@ -112,63 +111,9 @@
   mask-image: radial-gradient(ellipse, #000 36%, transparent 74%);
 }
 
-.marves-browser,
-.marves-phone {
-  overflow: hidden;
-  background: #1d1329;
-  box-shadow: 0 22px 54px #14082291;
-  border: 1px solid #a787c9a8;
-}
-
-.marves-browser {
-  border-radius: clamp(7px, 1.35vw, 17px);
-  transform: rotate(-3deg);
-}
-
-.marves-browser-bar {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  padding: 7px 10px;
-  font-size: 10px;
-  color: var(--marves-lavender);
-}
-
-.marves-browser-bar i {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #c69ee7;
-}
-
-.marves-browser-bar span {
-  margin-inline-start: 5px;
-}
-
-.marves-stage img,
-.marves-boards img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.marves-phone {
-  position: absolute;
-  width: 23%;
-  right: 1%;
-  bottom: clamp(32px, 5vw, 62px);
-  padding: clamp(2px, 0.65vw, 7px);
-  border-radius: clamp(9px, 2vw, 28px);
-  transform: rotate(7deg);
-}
-
-.marves-phone img {
-  border-radius: inherit;
-}
-
 .marves-stage figcaption {
   position: relative;
-  margin: clamp(23px, 4vw, 52px) -8% 0 0;
+  margin: 16px 0 0;
   text-align: center;
   font-size: 0.86rem;
   color: var(--marves-lavender);
@@ -233,8 +178,8 @@
 
 .marves-boards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(14px, 3vw, 34px);
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 56px);
   margin-top: clamp(26px, 6vw, 70px);
 }
 
@@ -260,11 +205,6 @@
   outline-offset: -5px;
 }
 
-.marves-boards img {
-  border-radius: 8px;
-  box-shadow: 0 12px 26px #41305843;
-}
-
 .marves-boards figcaption {
   padding: 0 16px 14px;
   text-align: center;
@@ -281,29 +221,19 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .marves-editorial,
-  .marves-boards {
+  .marves-editorial {
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .marves-browser {
-    animation: marves-desktop-enter 800ms ease-out both;
-  }
-
-  .marves-phone {
-    animation: marves-mobile-enter 900ms ease-out both;
+  .marves-stage .macbook {
+    animation: marves-desktop-enter 700ms ease-out both;
   }
 
   @keyframes marves-desktop-enter {
-    from { transform: translateY(20px) rotate(-5deg); }
-    to { transform: translateY(0) rotate(-3deg); }
-  }
-
-  @keyframes marves-mobile-enter {
-    from { transform: translateY(26px) rotate(10deg); }
-    to { transform: translateY(0) rotate(7deg); }
+    from { transform: translateY(18px); }
+    to { transform: translateY(0); }
   }
 }
 
@@ -317,13 +247,6 @@
   border-radius: 16px;
   background: var(--marves-surface);
   color: var(--marves-text);
-}
-
-.marves-workbench img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
 }
 
 .marves-workbench figcaption {
@@ -344,41 +267,99 @@
   cursor: pointer;
 }
 
-@media (min-width: 1000px) {
-  .marves-hero > .wrap {
-    display: grid;
-    grid-template-columns: minmax(0, 0.76fr) minmax(0, 1.24fr);
-    align-items: center;
-    column-gap: clamp(20px, 3vw, 48px);
+.marves-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 20px;
+}
+
+.marves-demo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--marves-lavender);
+  text-underline-offset: 4px;
+}
+
+.marves-demo-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.marves-facts a,
+.case-story-marves .cs-body a[href="https://marves.ng/"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.case-story-marves .macbook-display > .cs-shot {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+}
+
+.marves-workbench > a,
+.marves-boards figure > a {
+  display: block;
+}
+
+.marves-stage .macbook {
+  padding-inline: 4%;
+}
+
+.case-story-marves .flow-step {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.case-story-marves .flow-screen {
+  height: auto;
+  padding: clamp(8px, 2.5vw, 32px);
+}
+
+.case-story-marves .flow-screen .macbook {
+  max-width: 920px;
+  container-type: inline-size;
+}
+
+.case-story-marves .flow-screen .macbook-display {
+  padding-block: 8px;
+}
+
+.case-story-marves .flow-shot-frame {
+  width: min(100%, calc((62.5cqw - 26px) * var(--shot-ratio)), calc(520px * var(--shot-ratio)));
+}
+
+@media (max-width: 640px) {
+  .case-story-marves .flow-screen .macbook-display {
+    aspect-ratio: 1.12;
   }
 
-  .marves-hero .cs-back,
-  .marves-facts {
-    grid-column: 1 / -1;
+  .case-story-marves .flow-shot-frame {
+    width: min(100%, calc((89.28cqw - 26px) * var(--shot-ratio)));
   }
+}
 
-  .marves-hero .cs-back {
-    justify-self: start;
-  }
-
-  .marves-hero-copy {
-    text-align: left;
-  }
-
-  .case-story-marves .marves-hero h1,
-  .marves-hero-copy > p:not(.marves-kicker) {
-    margin-inline: 0;
-  }
-
-  .case-story-marves .marves-hero h1 {
-    font-size: clamp(2rem, 3.5vw, 3.4rem);
+@media (min-width: 900px) {
+  .case-story-marves .marves-hero {
+    padding-top: 26px;
   }
 
   .marves-hero h1 span {
-    font-size: clamp(6.3rem, 10vw, 11rem);
+    font-size: clamp(7rem, 11vw, 10rem);
+  }
+
+  .case-story-marves .marves-hero h1 {
+    max-width: 31ch;
+    font-size: clamp(2rem, 3.5vw, 3.25rem);
   }
 
   .marves-stage {
-    margin-top: 30px;
+    margin-top: 32px;
   }
 }

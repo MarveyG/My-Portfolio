@@ -2701,26 +2701,12 @@ section.block-line { border-top: 1px solid var(--ink-line); }
   text-align: right;
 }
 
-/* Keep the current Marves catalog and its mobile product screen legible. */
+/* Marves storefront preview */
 .project-card[href="case-study-marves.html"] .mockup-stage {
+  display: grid;
+  place-items: center;
+  padding: clamp(12px, 2.5vw, 28px);
   background: radial-gradient(ellipse at 22% 25%, #7146ce, transparent 75%), #241446;
-}
-
-.project-card[href="case-study-marves.html"] .mockup-window {
-  left: 5%;
-  bottom: auto;
-  top: 12%;
-  width: 83%;
-  height: auto;
-  aspect-ratio: 1400 / 900;
-}
-
-.project-card[href="case-study-marves.html"] .mockup-phone {
-  right: 5%;
-  bottom: 7%;
-  width: 23%;
-  height: auto;
-  aspect-ratio: 390 / 825;
 }
 
 @media (min-width: 801px) {
