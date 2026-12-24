@@ -295,6 +295,37 @@
   object-fit: contain;
 }
 
+.editorial-gallery .editorial-quiz {
+  background: radial-gradient(ellipse at 50% 55%, #2f656f, #172d3a 73%);
+}
+
+.editorial-quiz-pair {
+  position: absolute;
+  inset: var(--gallery-padding);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 2vw, 22px);
+}
+
+.editorial-quiz-screen {
+  display: block;
+  width: min(42%, 170px);
+  height: 100%;
+  overflow: hidden;
+  border: 2px solid #16232e;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px #102533ad;
+}
+
+.editorial-gallery .editorial-quiz img {
+  position: static;
+  width: 100%;
+  height: auto;
+  object-fit: initial;
+  transform-origin: center top;
+}
+
 .home-invitation {
   padding-block: clamp(48px, 8vw, 105px);
   text-align: center;
