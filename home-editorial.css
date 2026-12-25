@@ -235,6 +235,10 @@
   background: var(--ink-raised);
 }
 
+.home-work .project-card[href="case-study-xparience.html"] .mockup-phone img {
+  object-fit: contain;
+}
+
 .home-work .project-card::before {
   display: none;
 }

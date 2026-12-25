@@ -32,7 +32,7 @@
       "custom": true,
       "media": {
         "primary": { "src": "images/xp-admin-dashboard.png", "alt": "Xparience admin dashboard overview" },
-        "secondary": { "src": "images/xp-report-user.png", "alt": "Xparience match profile showing compatibility scores and the report option" },
+        "secondary": { "src": "images/xp-chat-screen.png", "alt": "Xparience chat showing suggested date activities and a Continue button" },
         "layout": "stage-phone"
       }
     },
