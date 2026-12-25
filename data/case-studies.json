@@ -32,7 +32,7 @@
       "custom": true,
       "media": {
         "primary": { "src": "images/xp-admin-dashboard.png", "alt": "Xparience admin dashboard overview" },
-        "secondary": { "src": "images/xp-quiz-question.png", "alt": "Xparience personality quiz question with voice input" },
+        "secondary": { "src": "images/xp-report-user.png", "alt": "Xparience match profile showing compatibility scores and the report option" },
         "layout": "stage-phone"
       }
     },

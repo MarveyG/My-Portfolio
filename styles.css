@@ -1392,8 +1392,6 @@ section.block-line { border-top: 1px solid var(--ink-line); }
   transform: rotateY(-4deg) rotate(1.6deg) translateZ(30px);
 }
 
-.mockup-phone-display { display: contents; }
-
 .mockup-speaker {
   position: absolute;
   z-index: 4;
