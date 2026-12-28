@@ -55,6 +55,25 @@
   border-bottom: 1px solid var(--home-rule);
 }
 
+.home-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 24px;
+}
+
+.home-cv-button {
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  .home-title-row {
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
 .home-kicker {
   margin: 0 0 12px;
   color: var(--amber);
