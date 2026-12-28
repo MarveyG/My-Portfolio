@@ -239,9 +239,11 @@ function buildItemFromForm() {
   var isCustom = f.custom.checked;
   var link = isCustom ? (f.link.value.trim() || ("case-study-" + slug + ".html")) : ("case-study-template.html?slug=" + slug);
 
+  var existing = state.items.find(function (i) { return i.slug === slug; }) || {};
   return {
     slug: slug,
-    order: (state.items.find(function (i) { return i.slug === slug; }) || {}).order || (state.items.length + 1),
+    order: existing.order || (state.items.length + 1),
+    impact: existing.impact,
     indexLabel: f.indexLabel.value.trim(),
     title: f.title.value.trim(),
     role: f.role.value.trim(),

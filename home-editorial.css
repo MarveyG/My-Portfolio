@@ -405,3 +405,128 @@
     to { opacity: 1; transform: translateY(0); }
   }
 }
+
+.home-impact {
+  padding-block: clamp(16px, 3vw, 32px);
+  border-bottom: 1px solid var(--home-rule);
+}
+
+.home-impact-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 16px;
+  margin-bottom: 10px;
+}
+
+.home-impact-head h2 {
+  margin: 0;
+  font: 500 clamp(1.3rem, 2.8vw, 2.05rem)/1.15 var(--serif);
+  letter-spacing: -.025em;
+}
+
+.home-impact-head > a {
+  color: var(--amber);
+  font-size: .84rem;
+}
+
+.home-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.home-impact-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  align-items: start;
+  gap: 6px;
+  min-width: 0;
+  min-height: 124px;
+  padding: clamp(12px, 2.1vw, 24px);
+  border: 1px solid var(--home-rule);
+  border-radius: 9px;
+  background: var(--ink-raised);
+  color: var(--paper);
+}
+
+.home-impact-card:hover,
+.home-impact-card:focus-visible {
+  border-color: var(--amber);
+}
+
+.home-impact-project {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  color: var(--paper-dim);
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.home-impact-project span {
+  color: var(--amber);
+}
+
+.home-impact-card strong {
+  color: var(--amber);
+  font: 400 clamp(1.5rem, 3.35vw, 3rem)/1 var(--serif);
+  letter-spacing: -.04em;
+  overflow-wrap: anywhere;
+}
+
+.home-impact-label {
+  font-size: .86rem;
+  line-height: 1.35;
+}
+
+.project-impact {
+  display: grid;
+  gap: 4px;
+  margin-block: 4px 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--home-rule);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.project-impact-value {
+  color: var(--amber);
+  font: 400 clamp(1.8rem, 3.6vw, 3.35rem)/1 var(--serif);
+  letter-spacing: -.04em;
+  overflow-wrap: anywhere;
+}
+
+.project-impact-label {
+  font-size: .94rem;
+  font-weight: 650;
+}
+
+.project-impact-detail {
+  color: var(--paper-dim);
+  font-size: .85rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 760px) {
+  .home-impact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .home-impact-card {
+    min-height: 110px;
+    padding: 11px;
+  }
+
+  .home-impact-head > a {
+    min-height: 44px;
+  }
+
+  .project-impact {
+    margin-bottom: 12px;
+  }
+}

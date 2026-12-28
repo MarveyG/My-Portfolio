@@ -37,6 +37,36 @@
     );
   }
 
+  function escapeText(value) {
+    return String(value || "").replace(/[&<>"']/g, function (char) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char];
+    });
+  }
+
+  function impactMarkup(item) {
+    if (!item.impact) return "";
+    return '<div class="project-impact">' +
+      '<span class="project-impact-value">' + escapeText(item.impact.value) + '</span>' +
+      '<span class="project-impact-label">' + escapeText(item.impact.label) + '</span>' +
+      '<span class="project-impact-detail">' + escapeText(item.impact.detail) + '</span>' +
+      '</div>';
+  }
+
+  function renderImpact(items) {
+    var grid = document.querySelector("[data-project-impact]");
+    if (!grid) return;
+    var verified = items.filter(function (item) { return item.impact; });
+    if (!verified.length) return;
+    grid.innerHTML = verified.map(function (item) {
+      return '<a class="home-impact-card" href="' + escapeText(item.link) + '#case-outcome">' +
+        '<span class="home-impact-project">' + escapeText(item.title) + '<span aria-hidden="true">↗</span></span>' +
+        '<strong>' + escapeText(item.impact.value) + '</strong>' +
+        '<span class="home-impact-label">' + escapeText(item.impact.label) + '</span>' +
+        '</a>';
+    }).join("");
+    grid.closest(".home-impact").hidden = false;
+  }
+
   function cardMarkup(item, i) {
     var tags = (item.tags || []).map(function (t) { return '<span class="tag">' + t + '</span>'; }).join("");
     var style = item.panelColor ? ' style="--panel:' + item.panelColor + '"' : "";
@@ -47,6 +77,7 @@
           '<div class="project-index">' + item.indexLabel + '</div>' +
           '<h3>' + item.title + '</h3>' +
           '<div class="project-role">' + item.role + '</div>' +
+          impactMarkup(item) +
           '<p class="project-desc">' + item.description + '</p>' +
           '<div class="project-meta">' +
             '<span class="status ' + item.status.class + '">' + item.status.label + '</span>' +
@@ -66,6 +97,7 @@
     if (!container) return;
     items = items.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
     container.innerHTML = items.map(cardMarkup).join("\n");
+    renderImpact(items);
     if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     var observer = new IntersectionObserver(function (entries) {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-11",
+  "updated": "2026-12-28",
   "items": [
     {
       "slug": "marves",
@@ -8,6 +8,7 @@
       "title": "Marves",
       "role": "Founder & Product Designer",
       "description": "A live marketplace where small Nigerian businesses can open a free storefront, manage stock, and take payments with escrow protection.",
+      "impact": {"value": "15", "label": "Integration test suites passed", "detail": "Live test checkout completed with digital delivery."},
       "status": { "label": "Live", "class": "status-live" },
       "tags": ["E-commerce", "Vendor tools", "Payments"],
       "panelColor": "#6C3FC5",
@@ -25,6 +26,7 @@
       "title": "Xparience",
       "role": "Product Designer",
       "description": "Redesigned onboarding and match logic for a premium dating app, then built its full marketing site, admin dashboard, and campaign posters.",
+      "impact": {"value": "Re-engaged", "label": "Second design engagement", "detail": "Returned to design admin tools after the consumer-app work. Positive reviewer feedback on date suggestions."},
       "status": { "label": "In development", "class": "status-dev" },
       "tags": ["Mobile app", "Web", "Admin dashboard"],
       "panelColor": "#006989",
@@ -43,6 +45,7 @@
       "title": "Mindshift",
       "role": "Product Designer",
       "description": "A psychometric leadership diagnostic platform — designed end to end for a multi-tenant coaching SaaS, from landing page to assessment to coach dashboard.",
+      "impact": {"value": "49 of 50", "label": "Reviewed threads marked resolved", "detail": "April 2026 design-review sample involving three reviewers."},
       "status": { "label": "In development", "class": "status-dev" },
       "tags": ["SaaS", "Multi-tenant", "Assessment UX"],
       "panelColor": "#19132D",
@@ -61,6 +64,7 @@
       "title": "Vetlep",
       "role": "Product Designer",
       "description": "A full redesign of a lending business's admin dashboard — issue escalation, SLA tracking, audit logs, and multi-branch monitoring across states.",
+      "impact": {"value": "Live", "label": "Internal lending platform", "detail": "Two documented positive revision reviews covering branch selection and the landing page."},
       "status": { "label": "Live", "class": "status-live" },
       "tags": ["Fintech", "Admin dashboard", "Compliance"],
       "panelColor": "#1E59BF",
