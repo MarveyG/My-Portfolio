@@ -851,3 +851,16 @@
   .home-demo-card h3 { margin-bottom: 10px; }
   .home-demo-preview-nav { min-height: 48px; }
 }
+
+.gallery-more-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: clamp(14px, 2.5vw, 28px);
+}
+.gallery-more-link {
+  color: var(--amber);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.gallery-more-link:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
