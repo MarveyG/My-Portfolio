@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Product design case study on lending operations, branch monitoring, member management, loan review and issue escalation.">
 <title>Vetlep — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="case-editorial.css">
 <link rel="stylesheet" href="mobile.css">
 <link rel="stylesheet" href="portfolio-motion.css">
+<link rel="stylesheet" href="case-review.css">
 </head>
 <body class="portfolio-case">
 
@@ -83,6 +85,24 @@
     </div>
   </div>
 </header>
+
+<section class="case-brief" aria-labelledby="case-brief-title">
+  <div class="wrap">
+    <h2 id="case-brief-title">Project at a glance</h2>
+    <dl class="case-brief-grid">
+      <div><dt>Challenge</dt><dd>The existing lending dashboard fragmented information across workflows and branches. Staff needed clearer loan status, issue escalation and traceability.</dd></div>
+      <div><dt>My contribution</dt><dd>Product designer responsible for the dashboard redesign, including member and loan workflows, branch monitoring, issue management, reporting and role-based views.</dd></div>
+      <div><dt>Evidence</dt><dd>The redesigned internal product is live and in active use. The case study uses design screenshots and sample information because the system is restricted to authorized staff.</dd></div>
+    </dl>
+    <div class="case-quick-links" aria-label="Case study sections">
+      <a href="#product-flow">Try the interactive demo ↓</a>
+      <a href="#design-decisions">Key design decisions ↓</a>
+      <a href="#case-outcome">Outcome ↓</a>
+    </div>
+  </div>
+</section>
+
+
 
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
   <p class="case-kicker">Interactive walkthrough</p>
@@ -172,91 +192,60 @@
   </div>
 </section>
 
+<section class="case-decisions" id="design-decisions" aria-labelledby="case-decisions-title">
+  <div class="wrap">
+    <h2 id="case-decisions-title">What shaped the design</h2>
+    <div class="case-decision-grid">
+      <article class="case-decision">
+        <h3>Prioritize the work that requires action</h3>
+        <p>Organize service issues by severity and SLA countdown, with quick responses and a resolution trail. This gives operational staff a reason to act on the information.</p>
+        <a class="decision-artifact" href="images/vetlep-issues-contact-member.png" target="_blank" rel="noopener">
+          <img src="images/vetlep-issues-contact-member.png" alt="" loading="lazy" decoding="async">
+          <span>Issue management <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Keep branch context clear</h3>
+        <p>Make branch selection explicit before member and lending tasks. Administrators can work within the right branch and leadership can compare operations across locations.</p>
+        <a class="decision-artifact" href="images/vetlep-select-branch.png" target="_blank" rel="noopener">
+          <img src="images/vetlep-select-branch.png" alt="" loading="lazy" decoding="async">
+          <span>Branch selection <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Put review before disbursement</h3>
+        <p>Break loan creation into details and documentation review, with repayment totals and terms visible before confirmation. This supports careful decisions where mistakes have financial consequences.</p>
+        <a class="decision-artifact" href="images/vetlep-loan-review.webp" target="_blank" rel="noopener">
+          <img src="images/vetlep-loan-review.webp" alt="" loading="lazy" decoding="async">
+          <span>Loan application review <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="wrap case-supporting-wrap">
+  <details class="case-supporting"><summary>Explore the dashboard overview</summary>
 <div class="wrap">
   <div class="cs-shot-figure" data-reveal>
     <div class="device-solo">
       <div class="device-bar"><span></span><span></span><span></span></div>
       <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-dashboard.png" alt="Vetlep dashboard — revenue, loans, savings overview with charts">
     </div>
-    <p class="cs-shot-caption">Vetlep dashboard — live build (member names shown are test data)</p>
+    <p class="cs-shot-caption">Vetlep dashboard preview with sample member information</p>
   </div>
+</div>
+  </details>
 </div>
 
 <section class="cs-section" data-reveal>
   <div class="wrap cs-section-inner">
-    <div class="cs-label">01 — Context</div>
+    <div class="cs-label">Design process</div>
     <div class="cs-body">
-      <h2>Modernizing how a lending business runs</h2>
-      <p>Vetlep is a fintech admin dashboard used to manage a lending business end to end — from onboarding users to tracking active loans and monitoring overall business performance. I was brought on to redesign the platform's existing dashboard, which had grown outdated, alongside adding new features the business needed. Vetlep is live and currently in use.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">02 — The Problem</div>
-    <div class="cs-body">
-      <h2>An outdated system running a growing business</h2>
-      <p>Before the redesign, the team was working with a dashboard that had become outdated — manual and error-prone in places, with data fragmented across different views rather than unified, and limited visibility into loan status and service-level performance.</p>
-      <p>On top of modernizing the interface itself, the business wanted deeper statistical information and analysis built in, plus a set of new features that hadn't existed in the original version — including the ability to monitor branches across multiple states from one place.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">03 — Constraints</div>
-    <div class="cs-body">
-      <h2>A dense, multi-layered design problem</h2>
-      <p>The dashboard needed to handle a high volume of complex data — user profiles, loan records, statuses — without becoming overwhelming. It had to meet compliance and audit requirements, meaning certain actions and histories needed to be tracked and traceable, not just visible. It needed to support multiple user roles with different permissions and views rather than a single generic admin experience.</p>
-      <p>A major new addition in this redesign was multi-branch monitoring — the business operates across multiple states, and the dashboard needed to let administrators view and compare performance across branches from one unified interface, rather than treating each location as a separate silo. Underlying all of it was the challenge of making dense financial and operational data usable for non-technical staff — administrators who needed to act on the information quickly, not decode it.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">04 — Process &amp; Solution</div>
-    <div class="cs-body">
-      <h2>From silos to a single unified view</h2>
+      <h2>Operational priorities and branch context</h2>
       <p>I redesigned the dashboard around clearer information hierarchy — surfacing the statistics and analysis the business wanted without burying day-to-day operational tasks under them. Core to the rebuild was an issue management system with an escalation queue and SLA tracking, so problems could be flagged, routed, and resolved within accountable timeframes rather than getting lost.</p>
 
-      <p class="cs-persona-note">Who this is for</p>
-      <div class="ledger-card">
-        <div class="ledger-card-head">
-          <span class="lid">USER RECORD — ADM-0142</span>
-          <span class="lstatus">Active</span>
-        </div>
-        <div class="ledger-rows">
-          <div class="ledger-row">
-            <div class="lfield">Name</div>
-            <div class="lvalue ledger-name-row"><img loading="lazy" decoding="async" class="ledger-avatar" src="images/persona-funmi-avatar.jpg" alt=""><strong>Funmi</strong></div>
-          </div>
-          <div class="ledger-row">
-            <div class="lfield">Role</div>
-            <div class="lvalue">Branch operations admin, manages 2 states</div>
-          </div>
-          <div class="ledger-row">
-            <div class="lfield">Context</div>
-            <div class="lvalue">Funmi processes 40–60 loan actions a day across two branches. She's not looking for more data — she's looking for the three things that need her attention right now.</div>
-          </div>
-          <div class="ledger-row">
-            <div class="lfield">Needs</div>
-            <div class="ltags">
-              <span>Fast issue triage</span>
-              <span>Cross-branch comparison</span>
-              <span>Traceable action history</span>
-            </div>
-          </div>
-          <div class="ledger-row">
-            <div class="lfield">Risk if unmet</div>
-            <div class="ltags risk">
-              <span>Missed SLA windows</span>
-              <span>Compliance gaps</span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div class="case-user-scenario"><h3>Representative user scenario</h3><p>A representative branch administrator needs to identify urgent issues, act on member and loan information, and maintain a traceable record of decisions.</p></div>
 
       <p>I designed a multi-branch monitoring view, allowing administrators to track and compare performance across the business's branches in different states from a single, unified interface. I built in audit logs to satisfy compliance needs and give administrators a traceable history of key actions. User onboarding and profile management were redesigned to give admins full visibility into user data alongside the tools to act on it, and the interface was structured to accommodate different user roles rather than a one-size-fits-all view.</p>
       <ul>
@@ -284,7 +273,7 @@
         </div>
         <div class="sidebar-ia-detail">
           <h3>Issue queue</h3>
-          <p>The default landing view for admins — every open issue, its severity, and its SLA countdown, so the most urgent item is never more than one glance away.</p>
+          <p>The default landing view for admins — every open issue, its severity, and its SLA countdown, to help staff identify urgent work.</p>
         </div>
       </div>
 
@@ -329,13 +318,14 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">Once onboarded, each member has a full profile — personal, business, and financial information, credit score, loan summary, and verified guarantors — giving admins everything they need in one place instead of piecing it together across screens.</p>
+      <h3 class="case-subhead">Member and loan review</h3>
+      <p>Once onboarded, each member has a full profile — personal, business, and financial information, credit score, loan summary, and verified guarantors — giving admins everything they need in one place instead of piecing it together across screens.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-member-profile.png" alt="Full member profile with credit score, loan summary, and guarantor information">
         <p class="cs-shot-caption">Member profile — credit score, loan summary, guarantors, verified residence</p>
       </div>
 
-      <p style="margin-top:8px;">Loan issuance runs as a guided two-step flow — loan details first, then documentation and review — with the interest, repayment amount, and due date all calculated and shown before the loan is confirmed, so there's no ambiguity for the admin issuing it.</p>
+      <p>Loan issuance runs as a guided two-step flow — loan details first, then documentation and review — with the interest, repayment amount, and due date all calculated and shown before the loan is confirmed, so the administrator can verify the terms before continuing.</p>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-create-loan.png" alt="Create new loan — member selection, loan amount, duration, and summary">
@@ -347,7 +337,8 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">The redesign also covers the business side — a Customers view for the corporate entities registered on the platform — and a granular notification system so admins can control exactly which events (loan status changes, failed transactions, suspicious activity) they're alerted on.</p>
+      <details class="case-supporting"><summary>Explore reporting, savings, withdrawals and other tools</summary>
+      <p>The redesign also covers the business side — a Customers view for the corporate entities registered on the platform — and a granular notification system so admins can control exactly which events (loan status changes, failed transactions, suspicious activity) they're alerted on.</p>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-customers.png" alt="Customers — registered business entities">
@@ -359,13 +350,13 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">A dedicated Reports &amp; Analytics view answers the "deeper statistical information" ask directly — portfolio-at-risk tracking, revenue breakdown, savings growth trends, member insights, and a top-defaulters list, all in one place for leadership to review without digging through raw tables.</p>
+      <p>A dedicated Reports &amp; Analytics view answers the "deeper statistical information" ask directly — portfolio-at-risk tracking, revenue breakdown, savings growth trends, member insights, and a top-defaulters list, all in one place for leadership to review without digging through raw tables.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-reports-analytics.png" alt="Reports and Analytics — PAR, revenue summary, savings growth, member insights, top defaulters">
         <p class="cs-shot-caption">Reports &amp; Analytics — portfolio risk, revenue, and member insights in one view</p>
       </div>
 
-      <p style="margin-top:8px;">Withdrawals get the same treatment as loans — a filterable list with status tracking, plus a guided creation flow that shows the withdrawal summary before it's confirmed.</p>
+      <p>Withdrawals get the same treatment as loans — a filterable list with status tracking, plus a guided creation flow that shows the withdrawal summary before it's confirmed.</p>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-withdrawals.png" alt="Withdrawals list with status filters and summary metrics">
@@ -377,22 +368,30 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">The redesign also extended to the product's public-facing surface — a marketing landing page and login screen — so the platform presents a consistent, professional face before an admin even reaches the dashboard.</p>
+      <p>The redesign also extended to the product's public-facing surface — a marketing landing page and login screen — so the platform presents a consistent, professional face before an admin even reaches the dashboard.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/vetlep-login.png" alt="Vetlep administrator login screen">
         <p class="cs-shot-caption">Administrator login</p>
       </div>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">05 — Outcome</div>
-    <div class="cs-body">
-      <h2>Live, and running the business today</h2>
-      <p>Vetlep replaced the business's outdated system and is live in active use today, giving administrators modern visibility into loans, users, and business performance across every branch, along with the issue-tracking and compliance infrastructure the previous version lacked.</p>
-      <p><em style="color:var(--muted); font-style:italic;">Note: Vetlep is an internal, admin-only tool behind login and is not publicly browsable. Screens shown here are from the design files.</em></p>
+<section class="case-outcome" id="case-outcome" aria-labelledby="case-outcome-title">
+  <div class="wrap">
+    <div class="case-outcome-grid">
+      <div>
+        <p class="case-kicker">Outcome</p>
+        <h2 id="case-outcome-title">The redesigned platform is in active use</h2>
+        <p>Vetlep’s redesigned internal dashboard is live. It brings branch performance, member records, loans, issue tracking and audit information into the operational experience. The product is behind login, so the evidence shown is design documentation and sample screenshots.</p>
+        <a href="contact.html">Discuss this project with me <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="case-measurement">
+        <h3>What I would measure next</h3>
+        <p>Measure time to triage issues, SLA compliance, loan preparation errors and task completion across branches with operational staff. These measures would test whether the redesign improves day-to-day work.</p>
+        <p class="case-evidence-note">These are proposed measures. Performance results are not available in this case study.</p>
+      </div>
     </div>
   </div>
 </section>

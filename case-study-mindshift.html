@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Product design case study on assessment authoring, psychometric scoring, results and multi-tenant coaching workflows.">
 <title>Mindshift — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="case-editorial.css">
 <link rel="stylesheet" href="mobile.css">
 <link rel="stylesheet" href="portfolio-motion.css">
+<link rel="stylesheet" href="case-review.css">
 </head>
 <body class="portfolio-case">
 
@@ -86,6 +88,24 @@
   </div>
 </header>
 
+<section class="case-brief" aria-labelledby="case-brief-title">
+  <div class="wrap">
+    <h2 id="case-brief-title">Project at a glance</h2>
+    <dl class="case-brief-grid">
+      <div><dt>Challenge</dt><dd>Turn a complex psychometric model into a product that coaches can configure and clients can understand, even as the brief and scoring model evolve.</dd></div>
+      <div><dt>My contribution</dt><dd>End-to-end product design across the marketing site, 60-question assessment, scoring and results, client profiles, and multi-tenant coach dashboard.</dd></div>
+      <div><dt>Evidence</dt><dd>The deliverables include the assessment builder, scoring configuration, results and coaching workflows. The product is in development; screenshots show the build and design artifacts.</dd></div>
+    </dl>
+    <div class="case-quick-links" aria-label="Case study sections">
+      <a href="#product-flow">Try the interactive demo ↓</a>
+      <a href="#design-decisions">Key design decisions ↓</a>
+      <a href="#case-outcome">Outcome ↓</a>
+    </div>
+  </div>
+</section>
+
+
+
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
   <p class="case-kicker">Interactive walkthrough</p>
   <h2 id="flow-heading">Building and publishing an assessment</h2>
@@ -160,84 +180,62 @@
   </div>
 </section>
 
+<section class="case-decisions" id="design-decisions" aria-labelledby="case-decisions-title">
+  <div class="wrap">
+    <h2 id="case-decisions-title">What shaped the design</h2>
+    <div class="case-decision-grid">
+      <article class="case-decision">
+        <h3>Make the scoring logic inspectable</h3>
+        <p>Group questions by domain and expose rating scales, domain weights and reverse-scoring checks before publication. This makes complex configuration easier to review.</p>
+        <a class="decision-artifact" href="images/mindshift-configure-scoring.png" target="_blank" rel="noopener">
+          <img src="images/mindshift-configure-scoring.png" alt="" loading="lazy" decoding="async">
+          <span>Scoring configuration <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Show the assessment before publishing</h3>
+        <p>Give coaches a client-facing preview and controls for access, retakes and distribution. Separating review from publishing helps catch configuration mistakes early.</p>
+        <a class="decision-artifact" href="images/mindshift-assessment-builder-preview.png" target="_blank" rel="noopener">
+          <img src="images/mindshift-assessment-builder-preview.png" alt="" loading="lazy" decoding="async">
+          <span>Preview and access controls <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Turn a score into a next step</h3>
+        <p>Pair the composite score with domain breakdowns, strengths, growth areas and recommended coaching. Connect results to client goals, session history and follow-up.</p>
+        <a class="decision-artifact" href="images/mindshift-assessment-results.png" target="_blank" rel="noopener">
+          <img src="images/mindshift-assessment-results.png" alt="" loading="lazy" decoding="async">
+          <span>Assessment result <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="wrap case-supporting-wrap">
+  <details class="case-supporting"><summary>Explore the dashboard overview</summary>
 <div class="wrap">
   <div class="cs-shot-figure" data-reveal>
     <div class="device-solo">
       <div class="device-bar"><span></span><span></span><span></span></div>
       <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-admin-dashboard.png" alt="Mindshift admin dashboard — coaches, clients, platform performance, domain overview">
     </div>
-    <p class="cs-shot-caption">Mindshift admin dashboard — live build (names and figures shown are test data)</p>
+    <p class="cs-shot-caption">Mindshift admin dashboard — development build with sample data</p>
   </div>
+</div>
+  </details>
 </div>
 
 <section class="cs-section" data-reveal>
   <div class="wrap cs-section-inner">
-    <div class="cs-label">01 — Context</div>
+    <div class="cs-label">Design process</div>
     <div class="cs-body">
-      <h2>A diagnostic tool for coaches, at scale</h2>
-      <p>Mindshift is a psychometric leadership diagnostic platform built for a coaching client, centered on a 60-question assessment that generates a proprietary composite mindset score. The platform was designed as a multi-tenant SaaS product, allowing coaches to administer assessments and manage results across multiple clients.</p>
-      <p>I was engaged to design the full experience — the marketing website, the assessment and question-flow logic, the web app itself, and the coach-facing dashboard for the multi-tenant side.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">02 — The Problem</div>
-    <div class="cs-body">
-      <h2>Four layers of complexity at once</h2>
-      <p>The brief arrived layered with complexity: the underlying psychometric scoring logic was intricate and unfamiliar to me going in, the client's vision for the product was still taking shape and evolved as we worked, the domain itself — leadership coaching and psychometric assessment — was new territory for me as a designer, and the product needed a multi-tenant structure to support coaches managing multiple clients simultaneously.</p>
-      <p>Untangling which of these was a design problem versus a business-logic or domain problem was, in itself, the first real challenge.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">03 — Constraints</div>
-    <div class="cs-body">
-      <h2>Designing against a moving target</h2>
-      <p>With the concept still solidifying on the client's end, I had to design without a fully fixed spec — building in a way that could flex as the scoring logic and product vision were refined, rather than locking into decisions too early.</p>
-      <p>The multi-tenant requirement added structural demands most single-user tools don't have: the dashboard needed to work for a coach managing many clients' results, not just one user's own data.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">04 — Process &amp; Solution</div>
-    <div class="cs-body">
-      <h2>Understanding as its own design task</h2>
+      <h2>Mapping the assessment and coaching experience</h2>
       <p>I spent significant time upfront getting to a clear understanding of the assessment logic and scoring model before designing around it with confidence — treating comprehension as its own design task, not a preamble to one.</p>
 
-      <p class="cs-persona-note">Who this is for</p>
-      <div class="scorecard-wrap">
-        <div class="score-ring">
-          <svg viewBox="0 0 180 180" width="180" height="180">
-            <circle class="ring-bg" cx="90" cy="90" r="80"/>
-            <circle class="ring-fill" cx="90" cy="90" r="80" stroke-dasharray="502" stroke-dashoffset="126"/>
-          </svg>
-          <div class="score-ring-label">
-            <div class="num">75%</div>
-            <div class="lbl">Composite</div>
-          </div>
-        </div>
-        <div>
-          <div class="scorecard-name-row">
-            <img loading="lazy" decoding="async" class="scorecard-avatar" src="images/persona-kunle-avatar.jpg" alt="">
-            <div class="scorecard-name">Kunle</div>
-          </div>
-          <div class="scorecard-role">Mid-level manager, first leadership role</div>
-          <p class="scorecard-blurb">Kunle was promoted for being technically excellent, not for people skills he's never had to formally develop. He wants to know, concretely, what "being a better leader" means for him — not generic advice.</p>
-          <div class="scorecard-domains">
-            <div class="scorecard-domain-row"><span class="dlabel">Self-Perception</span><div class="dbar"><span style="width:82%"></span></div></div>
-            <div class="scorecard-domain-row"><span class="dlabel">Achievement Capacity</span><div class="dbar"><span style="width:88%"></span></div></div>
-            <div class="scorecard-domain-row"><span class="dlabel">Interpersonal Influence</span><div class="dbar"><span style="width:54%"></span></div></div>
-          </div>
-        </div>
-      </div>
+      <div class="case-user-scenario"><h3>Representative user scenario</h3><p>A representative client is a new manager who needs to understand specific development areas. Their coach needs to configure assessments and turn results into a useful coaching plan.</p></div>
 
-      <p>Once that clicked, I designed the full landing page and marketing site — homepage, coaches page, pricing, and contact — the assessment and question-flow experience for end users, the results and score presentation, and the coach dashboard for managing multiple clients across the multi-tenant structure.</p>
+      <p>I mapped the product around three audiences: prospective coaches evaluating the platform, clients taking an assessment, and coaches configuring assessments and managing several clients.</p>
 
       <div class="cs-diagram-label">Information architecture — grouped by who uses each part</div>
       <div class="domain-clusters">
@@ -298,6 +296,7 @@
         </div>
       </div>
 
+      <details class="case-supporting"><summary>Explore the responsive marketing site</summary>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-site-home-crop.png" alt="Mindshift marketing homepage hero and product preview">
         <p class="cs-shot-caption">Marketing homepage — translating the diagnostic concept for prospective coaches</p>
@@ -328,19 +327,22 @@
         <li>Score and results presentation</li>
         <li>Coach dashboard for managing multiple clients within a multi-tenant structure</li>
       </ul>
-      <p style="margin-top:8px;">Building an assessment starts with the question builder — organizing items by diagnostic domain (Self-Perception, Achievement Capacity, Interpersonal Influence, and others), with support for reverse-scored items where a high raw answer should count as a low score.</p>
+      </details>
+
+      <h3 class="case-subhead">Assessment creation and scoring</h3>
+      <p>Building an assessment starts with the question builder — organizing items by diagnostic domain (Self-Perception, Achievement Capacity, Interpersonal Influence, and others), with support for reverse-scored items where a high raw answer should count as a low score.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-assessment-builder-questions.png" alt="Assessment builder — domain question builder with reverse scoring toggle">
         <p class="cs-shot-caption">Assessment builder — domain question builder</p>
       </div>
 
-      <p style="margin-top:8px;">Scoring configuration is where the psychometric complexity lives — rating-scale point values, per-domain question counts and weight distribution, and an automatic audit that flags every reverse-scored item so nothing gets miscalculated at publish time.</p>
+      <p>Scoring configuration is where the psychometric complexity lives — rating-scale point values, per-domain question counts and weight distribution, and an automatic audit that flags reverse-scored items for review before publishing.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-configure-scoring.png" alt="Configure scoring — rating scale, domain weight distribution, reverse-scored audit">
         <p class="cs-shot-caption">Configure scoring — domain weights and reverse-scored audit</p>
       </div>
 
-      <p style="margin-top:8px;">Before publishing, coaches get a live preview of exactly what the client will see, plus access controls — public marketplace visibility, retake rules — and distribution options, from a shareable link to assigning it directly to specific clients.</p>
+      <p>Before publishing, coaches get a live preview of exactly what the client will see, plus access controls — public marketplace visibility, retake rules — and distribution options, from a shareable link to assigning it directly to specific clients.</p>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-assessment-builder-preview.png" alt="Assessment preview with access controls and distribution options">
@@ -352,19 +354,21 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">On the client side, completed assessments return a full breakdown — an overall composite score, per-domain performance, strengths versus growth areas, and a recommended coaching program based on the result.</p>
+      <h3 class="case-subhead">Results that guide coaching</h3>
+      <p>On the client side, completed assessments return a full breakdown — an overall composite score, per-domain performance, strengths versus growth areas, and a recommended coaching program based on the result.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-assessment-results.png" alt="Assessment results — overall score, domain breakdown, strengths, growth opportunities">
         <p class="cs-shot-caption">Assessment results — composite score and domain breakdown</p>
       </div>
 
-      <p style="margin-top:8px;">Each client then gets a profile bringing everything together — progress, session history, growth trend, goals, and coach notes — so a coach walks into every session already knowing where the client stands.</p>
+      <p>Each client then gets a profile bringing everything together — progress, session history, growth trend, goals, and coach notes — so a coach walks into every session already knowing where the client stands.</p>
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-client-profile.png" alt="Client profile — progress, session history, growth trend, goals, coach notes">
         <p class="cs-shot-caption">Client profile — progress, goals, and coach notes in one view</p>
       </div>
 
-      <p style="margin-top:8px;">Coaches manage their own side of the platform too: a dedicated account setup, a calendar view of scheduled sessions, and full session detail pages showing focus agenda, clinical context, and the client's latest assessment score right alongside the join-session button.</p>
+      <details class="case-supporting"><summary>Explore coaching and scheduling workflows</summary>
+      <p>Coaches manage their own side of the platform too: a dedicated account setup, a calendar view of scheduled sessions, and full session detail pages showing focus agenda, clinical context, and the client's latest assessment score right alongside the join-session button.</p>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-coach-signup.png" alt="Coach account creation screen">
@@ -380,7 +384,7 @@
         <p class="cs-shot-caption">Create Session menu for individual and group coaching</p>
       </div>
 
-      <p style="margin-top:8px;">Scheduling covers both formats coaching happens in — one-on-one and group — plus a dedicated availability system so coaches control exactly when clients can book, down to session duration and buffer time between calls.</p>
+      <p>Scheduling covers both formats coaching happens in — one-on-one and group — plus a dedicated availability system so coaches control exactly when clients can book, down to session duration and buffer time between calls.</p>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/mindshift-schedule-individual.png" alt="Schedule individual coaching session form">
@@ -401,17 +405,25 @@
           <p class="cs-shot-caption">Set availability — duration, buffer, and booking rules</p>
         </div>
       </div>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">05 — Outcome</div>
-    <div class="cs-body">
-      <h2>A complete system for a complex product</h2>
-      <p>The result was a full-scope design system for a genuinely complex product: a marketing site that translates a technical psychometric concept into something approachable for prospective clients, an assessment flow that guides users through 60 questions without feeling like a chore, clear score presentation, and a coach dashboard capable of handling multiple clients within a multi-tenant structure.</p>
-      <p>The project pushed me to treat understanding a complex domain as a first-class part of the design process — before a single screen could be designed well, the underlying logic had to be genuinely understood, not just approximated.</p>
+<section class="case-outcome" id="case-outcome" aria-labelledby="case-outcome-title">
+  <div class="wrap">
+    <div class="case-outcome-grid">
+      <div>
+        <p class="case-kicker">Outcome</p>
+        <h2 id="case-outcome-title">Designed an end-to-end coaching experience</h2>
+        <p>The design brings assessment creation, scoring, distribution, results and client management into a coherent workflow. The build is in development. The work demonstrates how I translated a complex client-owned scoring model into reviewable product interactions.</p>
+        <a href="contact.html">Discuss this project with me <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="case-measurement">
+        <h3>What I would measure next</h3>
+        <p>Validate the scoring configuration with domain experts, observe coaches publishing an assessment, and measure completion time, configuration errors and clients’ comprehension of their results.</p>
+        <p class="case-evidence-note">These are proposed measures. Performance results are not available in this case study.</p>
+      </div>
     </div>
   </div>
 </section>

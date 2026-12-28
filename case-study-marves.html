@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Founder and product designer of Marves, a live Nigeria-first marketplace. Explore the seller journey, product setup, payout and checkout decisions.">
 <title>Marves — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="macbook.css">
@@ -10,6 +11,7 @@
 <link rel="stylesheet" href="case-editorial.css">
 <link rel="stylesheet" href="mobile.css">
 <link rel="stylesheet" href="portfolio-motion.css">
+<link rel="stylesheet" href="case-review.css">
 </head>
 <body class="portfolio-case">
 
@@ -75,6 +77,24 @@
     </dl>
   </div>
 </header>
+
+<section class="case-brief" aria-labelledby="case-brief-title">
+  <div class="wrap">
+    <h2 id="case-brief-title">Project at a glance</h2>
+    <dl class="case-brief-grid">
+      <div><dt>Challenge</dt><dd>Small Nigerian vendors already selling through social channels needed an affordable storefront, local payment support and a way to manage orders.</dd></div>
+      <div><dt>My contribution</dt><dd>Founder and product designer. I led the product direction, seller and buyer journeys, interface design and implementation using React, Supabase and Paystack.</dd></div>
+      <div><dt>Evidence</dt><dd>A publicly available marketplace at marves.ng. Early conversations with sellers informed the product, and several sellers responded positively to the direction.</dd></div>
+    </dl>
+    <div class="case-quick-links" aria-label="Case study sections">
+      <a href="#product-flow">Try the interactive demo ↓</a>
+      <a href="#design-decisions">Key design decisions ↓</a>
+      <a href="#case-outcome">Outcome ↓</a>
+    </div>
+  </div>
+</section>
+
+
 
 <section class="marves-context" aria-labelledby="marves-problem">
   <div class="wrap marves-editorial">
@@ -179,6 +199,40 @@
   </div>
 </section>
 
+<section class="case-decisions" id="design-decisions" aria-labelledby="case-decisions-title">
+  <div class="wrap">
+    <h2 id="case-decisions-title">What shaped the design</h2>
+    <div class="case-decision-grid">
+      <article class="case-decision">
+        <h3>Make the first store achievable</h3>
+        <p>Separate store setup into four manageable decisions: identity, branding, payout details and launch. Optional branding can wait while a seller gets a storefront online.</p>
+        <a class="decision-artifact" href="images/marves-onboarding-1-basics.png" target="_blank" rel="noopener">
+          <img src="images/marves-onboarding-1-basics.png" alt="" loading="lazy" decoding="async">
+          <span>Store setup form <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Make fees and earnings visible</h3>
+        <p>Use a live earnings preview for sellers and itemized charges for buyers. This makes the trade-off between product price, service fees and delivery costs explicit before commitment.</p>
+        <a class="decision-artifact" href="images/marves-product-form-filled.png" target="_blank" rel="noopener">
+          <img src="images/marves-product-form-filled.png" alt="" loading="lazy" decoding="async">
+          <span>Product and earnings preview <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Support different products without a bigger form</h3>
+        <p>Separate physical and digital product inputs. Sellers see weight and inventory fields or download settings based on the type of item they are listing.</p>
+        <a class="decision-artifact" href="images/marves-product-form-digital.png" target="_blank" rel="noopener">
+          <img src="images/marves-product-form-digital.png" alt="" loading="lazy" decoding="async">
+          <span>Digital product setup <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
 <section class="marves-showcase" aria-labelledby="marves-shopping">
   <div class="wrap">
     <div class="marves-editorial">
@@ -207,48 +261,9 @@
   <div class="wrap cs-section-inner">
     <div class="cs-label">Design process</div>
     <div class="cs-body">
-      <h2>Researching the drop-off point</h2>
+      <h2>Identifying barriers to opening a store</h2>
 
-      <div class="cs-bold-headline">
-        <h3>Who is Marves actually for?</h3>
-        <div class="cs-scatter-tags">
-          <span class="cs-scatter-tag">not technical</span>
-          <span class="cs-scatter-tag">low budget</span>
-          <span class="cs-scatter-tag">needs trust fast</span>
-          <span class="cs-scatter-tag">sells on WhatsApp today</span>
-          <span class="cs-scatter-tag">wants to look legit</span>
-        </div>
-      </div>
-
-      <p class="cs-persona-note">Who this is for</p>
-      <div class="cs-persona-card">
-        <div>
-          <div class="cs-persona-avatar"><img src="images/persona-adaeze-avatar.jpg" alt="" loading="lazy"></div>
-        </div>
-        <div>
-          <div class="cs-persona-name">Adaeze</div>
-          <div class="cs-persona-role">Small business owner, Lagos</div>
-          <p class="cs-persona-blurb">Adaeze represents the seller Marves is designed around — someone already selling informally through WhatsApp and Instagram DMs, who wants a real storefront but has been put off by Shopify's cost and setup complexity. She's confident running her business day to day, but not confident setting up software from scratch.</p>
-          <div class="cs-persona-cols">
-            <div class="cs-persona-col goals">
-              <h4>Goals</h4>
-              <ul>
-                <li>Get a shareable storefront live without hiring a developer</li>
-                <li>Understand exactly what she'll pay in fees, upfront</li>
-                <li>Look credible to new customers who don't know her yet</li>
-              </ul>
-            </div>
-            <div class="cs-persona-col pain">
-              <h4>Frustrations</h4>
-              <ul>
-                <li>Shopify's cost and setup steps feel built for a bigger business</li>
-                <li>Payment and logistics options that don't fit Nigerian rails</li>
-                <li>Fear of getting stuck mid-signup and giving up</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div class="case-user-scenario"><h3>Representative user scenario</h3><p>A representative seller already uses WhatsApp or Instagram, wants a shareable storefront, and needs to understand costs and payout setup before committing.</p></div>
 
       <p>I ran competitor and market analysis to understand where existing platforms — both global (Shopify) and local alternatives — fell short for small Nigerian vendors, particularly around cost, setup complexity, and payment and logistics fit.</p>
       <p>A core focus of this research was onboarding and registration friction: since small business owners are often not technical, I mapped where users were likely to drop off and designed the onboarding flow specifically to minimize that — reducing steps, clarifying what's needed upfront, and avoiding assumptions about technical fluency.</p>
@@ -371,7 +386,7 @@
 
       <details class="marves-gallery">
         <summary>Explore more seller and buyer screens</summary>
-        <p>These screenshots use sample accounts, store details, and payout data.</p>
+        <p>The screens below use sample accounts, store details, and payout data.</p>
         <div class="cs-shot-grid" data-reveal-group="shots">
           <div data-reveal>
             <div class="macbook">
@@ -515,12 +530,20 @@
   </div>
 </section>
 
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">Launch</div>
-    <div class="cs-body">
-      <h2>Marves is now live</h2>
-      <p>I showed Marves to the sellers whose requests started the project. Several preferred its direction to the platforms they had considered. Businesses can open a free storefront and buyers can shop from Nigerian sellers at <a href="https://marves.ng/">marves.ng</a>.</p>
+<section class="case-outcome" id="case-outcome" aria-labelledby="case-outcome-title">
+  <div class="wrap">
+    <div class="case-outcome-grid">
+      <div>
+        <p class="case-kicker">Outcome</p>
+        <h2 id="case-outcome-title">A marketplace people can use today</h2>
+        <p>Marves is publicly available. Sellers can create a storefront and buyers can discover products and check out. The early feedback was qualitative. Several sellers preferred this direction to platforms they had considered. <a href="https://marves.ng/">Visit the live marketplace ↗</a></p>
+        <a href="contact.html">Discuss this project with me <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="case-measurement">
+        <h3>What I would measure next</h3>
+        <p>Track completion of store setup, time to first published product and checkout completion. These would show whether the released experience reduces the barriers that motivated the project.</p>
+        <p class="case-evidence-note">These are proposed measures. Performance results are not available in this case study.</p>
+      </div>
     </div>
   </div>
 </section>

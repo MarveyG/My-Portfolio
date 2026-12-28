@@ -3,11 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Product design case study on dating app onboarding, consumer safety, moderation tools and marketing design.">
 <title>Xparience — Case Study | Marvellous</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="case-editorial.css">
 <link rel="stylesheet" href="mobile.css">
 <link rel="stylesheet" href="portfolio-motion.css">
+<link rel="stylesheet" href="case-review.css">
 </head>
 <body class="portfolio-case">
 
@@ -74,7 +76,7 @@
       </div>
       <div>
         <div class="cs-meta-label">Engagement</div>
-        <div class="cs-meta-value">Joined post-launch design, re-hired for phase 2</div>
+        <div class="cs-meta-value">Joined an existing design, then re-hired for phase 2</div>
       </div>
       <div>
         <div class="cs-meta-label">Status</div>
@@ -83,6 +85,24 @@
     </div>
   </div>
 </header>
+
+<section class="case-brief" aria-labelledby="case-brief-title">
+  <div class="wrap">
+    <h2 id="case-brief-title">Project at a glance</h2>
+    <dl class="case-brief-grid">
+      <div><dt>Challenge</dt><dd>The existing dating app needed lower-friction onboarding, clearer safety controls and a public web presence that could explain its compatibility-first proposition.</dd></div>
+      <div><dt>My contribution</dt><dd>Product designer joining an established design system. I redesigned onboarding, quiz and safety flows, designed the 11-page marketing site and campaign, then returned to design the admin dashboard.</dd></div>
+      <div><dt>Evidence</dt><dd>The product is in development. Internal reviewers and testers responded positively to the onboarding and safety work, and I was re-engaged for the admin phase.</dd></div>
+    </dl>
+    <div class="case-quick-links" aria-label="Case study sections">
+      <a href="#product-flow">Try the interactive demo ↓</a>
+      <a href="#design-decisions">Key design decisions ↓</a>
+      <a href="#case-outcome">Outcome ↓</a>
+    </div>
+  </div>
+</section>
+
+
 
 <section class="case-flow wrap" id="product-flow" aria-labelledby="flow-heading">
   <p class="case-kicker">Interactive walkthrough</p>
@@ -158,6 +178,40 @@
   </div>
 </section>
 
+<section class="case-decisions" id="design-decisions" aria-labelledby="case-decisions-title">
+  <div class="wrap">
+    <h2 id="case-decisions-title">What shaped the design</h2>
+    <div class="case-decision-grid">
+      <article class="case-decision">
+        <h3>Ask for preferences with less effort</h3>
+        <p>Replace selected open-ended prompts with tap-to-select choices for lifestyle and dealbreakers. Keep free-form or voice answers for personal questions where nuance matters.</p>
+        <a class="decision-artifact" href="images/xp-onboarding-nonnegotiables.png" target="_blank" rel="noopener">
+          <span class="decision-phone-preview"><img src="images/xp-onboarding-nonnegotiables.png" alt="" loading="lazy" decoding="async"></span>
+          <span>Guided onboarding <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Give people control when a conversation becomes unsafe</h3>
+        <p>Put block, unmatch and report inside chat. Explain consequences before confirming and provide immediate undo for a block.</p>
+        <a class="decision-artifact" href="images/xp-block-confirm.png" target="_blank" rel="noopener">
+          <img src="images/xp-block-confirm.png" alt="" loading="lazy" decoding="async">
+          <span>Blocking confirmation <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+      <article class="case-decision">
+        <h3>Extend the product language into operations</h3>
+        <p>Use different information density for administrators while retaining the established brand. Prioritize safety queues, identity verification and activity signals in the admin experience.</p>
+        <a class="decision-artifact" href="images/xp-admin-verification.png" target="_blank" rel="noopener">
+          <img src="images/xp-admin-verification.png" alt="" loading="lazy" decoding="async">
+          <span>Identity verification queue <span aria-hidden="true">↗</span></span>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="wrap case-supporting-wrap">
+  <details class="case-supporting"><summary>Explore the dashboard overview</summary>
 <div class="wrap">
   <div class="device-stack" data-reveal>
     <div class="hero-mosaic-clip">
@@ -176,76 +230,18 @@
     <div class="device-badge">Xparience <strong>·</strong> app, web &amp; admin platform</div>
   </div>
 </div>
+  </details>
+</div>
 
 <section class="cs-section" data-reveal>
   <div class="wrap cs-section-inner">
-    <div class="cs-label">01 — Context</div>
-    <div class="cs-body">
-      <h2>A dating app built on deeper compatibility</h2>
-      <p>Xparience is a premium dating and relationship app aiming to solve loneliness and poor matching through deeper compatibility — factoring in users' goals, patterns, deal-breakers, and non-negotiables — alongside features like virtual dating, community forums, events, and a wellbeing hub offering mental health support and relationship coaching.</p>
-      <p>I joined the project after the core app had already been designed, later returning for a second phase of work on the admin dashboard.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">02 — The Problem</div>
-    <div class="cs-body">
-      <h2>Gaps in an otherwise finished product</h2>
-      <p>By the time I joined, Xparience's product design was largely in place, but key gaps remained: onboarding needed rework to reduce drop-off, several flows needed new screens to support features still being built out, and the product had no public-facing web presence — no landing page, no way for prospective users to learn about the app before downloading it.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">03 — Constraints</div>
-    <div class="cs-body">
-      <h2>Designing inside someone else's system</h2>
-      <p>Working within an existing, already-designed app meant every new or modified screen had to match an established visual language and interaction pattern rather than introduce my own — a different discipline from greenfield design.</p>
-      <p>The website, meanwhile, had to work hard as a standalone conversion tool: dating apps compete in a crowded market, so the landing page needed to clearly communicate Xparience's differentiators — AI-driven matching depth, wellbeing focus, community features — without the benefit of an in-app experience to lean on.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">04 — Process &amp; Solution</div>
+    <div class="cs-label">Design process</div>
     <div class="cs-body">
       <h2>From open text fields to guided choices</h2>
 
-      <p class="cs-persona-note">Who this is for</p>
-      <div class="dating-profile-wrap">
-        <div class="dating-profile-card">
-          <div class="dating-profile-photo">
-            <img loading="lazy" decoding="async" src="images/persona-tomi-card.jpg" alt="">
-            <div class="dating-profile-match">94% match</div>
-          </div>
-          <div class="dating-profile-body">
-            <div class="dating-profile-name">Tomi <span>28</span></div>
-            <div class="dating-profile-role">Tired of surface-level swiping</div>
-            <p class="dating-profile-bio">Tomi has tried three dating apps this year and matched constantly — but conversations fizzle within a day. She wants to feel like the app actually understands what she's looking for, not just her photos.</p>
-            <div class="dating-profile-tags-label">Looking for</div>
-            <div class="dating-profile-tags looking-for">
-              <span>Shared values, fast</span>
-              <span>Safety she can trust</span>
-              <span>Conversations with direction</span>
-            </div>
-            <div class="dating-profile-tags-label">Dealbreakers</div>
-            <div class="dating-profile-tags dealbreakers">
-              <span>Endless small talk</span>
-              <span>No moderation when it matters</span>
-            </div>
-            <div class="dating-profile-actions" aria-hidden="true">
-              <span class="pass">✕</span>
-              <span class="like">♥</span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div class="case-user-scenario"><h3>Representative user scenario</h3><p>A representative dating app user wants meaningful matches, enough control over their preferences, and a quick way to act if a conversation feels unsafe.</p></div>
 
-      <p>I redesigned the onboarding flow, restructuring how phases and questions were sequenced — including shifting key questions from open-ended typing to multiple-choice selection, specifically to reduce friction and drop-off. Steps like Non-Negotiables &amp; Lifestyle and Nutritional Vibe use tap-to-select chips instead of free text, directly feeding the matching algorithm's read on goals, deal-breakers, and non-negotiables.</p>
+      <p>I redesigned the onboarding flow, restructuring how phases and questions were sequenced — including shifting key questions from open-ended typing to multiple-choice selection, specifically to reduce friction and drop-off. Steps like Non-Negotiables &amp; Lifestyle and Nutritional Vibe use tap-to-select chips instead of free text, capturing structured preferences for the matching system.</p>
 
       <div class="cs-diagram radial" tabindex="0" role="region" aria-label="Information architecture — everything orbiting the core product">
         <div class="cs-diagram-label">Information architecture — everything orbiting the core product</div>
@@ -303,6 +299,7 @@
         </div>
       </div>
 
+      <details class="case-supporting"><summary>Explore the onboarding prototype in Figma</summary>
       <div class="figma-embed-wrap" data-reveal>
         <div class="figma-embed-frame">
           <iframe title="Xparience onboarding in Figma" loading="lazy" src="https://embed.figma.com/design/CJNzCe8FAaH36WBmJpdEhk/Xparience-%F0%9F%94%97?node-id=7466-19362&embed-host=share" allowfullscreen></iframe>
@@ -312,6 +309,8 @@
           <a href="https://www.figma.com/design/CJNzCe8FAaH36WBmJpdEhk/Xparience-%F0%9F%94%97?node-id=7466-19362" target="_blank" rel="noopener">Open in Figma ↗</a>
         </div>
       </div>
+
+      </details>
 
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
@@ -324,7 +323,7 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">I redesigned the settings area to include a mandatory personality quiz, a core input for match accuracy, and introduced an alert/banner system explaining why completing it mattered — turning a passive setting into an active part of the user journey. The quiz itself accepts either typed or voice-to-text answers, and profile depth is tracked visibly so users can see exactly how much is left.</p>
+      <p>I redesigned the settings area to include a mandatory personality quiz, a core input for match accuracy, and introduced an alert/banner system explaining why completing it mattered — turning a passive setting into an active part of the user journey. The quiz itself accepts either typed or voice-to-text answers, and profile depth is tracked visibly so users can see exactly how much is left.</p>
 
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
@@ -347,8 +346,10 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">Rather than a single report button, I designed a full safety toolkit reachable from any conversation — pin, unmatch, block, or report — each with its own confirmation step so a user can't take an irreversible action by accident, and a visible undo immediately after blocking someone.</p>
+      <h3 class="case-subhead">Consumer safety</h3>
+      <p>Rather than a single report button, I designed a full safety toolkit reachable from any conversation — pin, unmatch, block, or report — each with confirmation that helps users avoid unintended actions, and a visible undo immediately after blocking someone.</p>
 
+      <details class="case-supporting"><summary>More consumer safety screens</summary>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <div class="phone-shot"><a href="images/xp-chat-menu.png" aria-label="View the full screenshot: Chat menu options — pin, unmatch, block, report"><img loading="lazy" decoding="async" src="images/xp-chat-menu.png" alt="Chat menu options — pin, unmatch, block, report"></a></div>
@@ -380,12 +381,16 @@
         </div>
       </div>
 
-      <p style="margin-top:8px;">I later designed the platform's entire admin dashboard from scratch — the internal tool the Xparience team uses to run the business day to day, covering everything from user verification and match quality to subscriptions and virtual date scheduling. It's a different design problem from the consumer app: dense, data-heavy screens built for speed and clarity rather than delight, but still carrying Xparience's visual identity through to the back office.</p>
+      </details>
+
+      <h3 class="case-subhead">Admin and moderation</h3>
+      <p>I later designed the platform's entire admin dashboard from scratch — the internal tool the Xparience team uses to run the business day to day, covering everything from user verification and match quality to subscriptions and virtual date scheduling. It's a different design problem from the consumer app: dense, data-heavy screens built for speed and clarity rather than delight, but still carrying Xparience's visual identity through to the back office.</p>
 
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/xp-admin-dashboard.png" alt="Admin dashboard overview with platform performance, user growth, AI performance, and trust and safety metrics">
         <p class="cs-shot-caption">Dashboard overview — platform health, growth, revenue, and safety signals at a glance</p>
       </div>
+      <details class="case-supporting"><summary>Explore admin tools</summary>
       <div class="cs-shot-grid" data-reveal-group="shots">
         <div data-reveal>
           <img loading="lazy" decoding="async" class="cs-shot" src="images/xp-admin-verification.png" alt="Identity verification queue with face match scores, risk levels, and fraud detection summary">
@@ -421,9 +426,12 @@
         <p class="cs-shot-caption">Admin profile — account, security, and activity log</p>
       </div>
 
-      <p style="margin-top:8px;">The virtual dating flow within the consumer app — one of Xparience's core features — is still in design; I'll add those screens once they're ready.</p>
+      </details>
 
-      <p style="margin-top:8px;">The marketing site ended up as a full 11-page build — home, about, features, pricing, safety, well-being, virtual dates, community, blog, "how it works," and a dedicated AI physical-date-suggestion page — each written and designed to carry a different part of the pitch rather than cramming everything onto one landing page.</p>
+      <p>The consumer virtual dating flow remains in design.</p>
+
+      <details class="case-supporting"><summary>Marketing website and launch campaign</summary>
+      <p>The marketing site ended up as a full 11-page build — home, about, features, pricing, safety, well-being, virtual dates, community, blog, "how it works," and a dedicated AI physical-date-suggestion page — each written and designed to carry a different part of the pitch rather than cramming everything onto one landing page.</p>
 
       <div class="cs-shot-figure" data-reveal>
         <img loading="lazy" decoding="async" class="cs-shot" src="images/xp-site-home-crop.png" alt="Xparience marketing homepage hero">
@@ -454,7 +462,7 @@
         <p class="cs-shot-caption">About — mission and positioning</p>
       </div>
 
-      <p style="margin-top:8px;">Alongside the marketing site, I designed a full run of campaign posters for social — Instagram and app-store-style promotional assets introducing the app, its value proposition, and its "launching soon" moment across a consistent visual system built on Xparience's brand palette.</p>
+      <p>Alongside the marketing site, I designed a full run of campaign posters for social — Instagram and app-store-style promotional assets introducing the app, its value proposition, and its "launching soon" moment across a consistent visual system built on Xparience's brand palette.</p>
 
       <div class="poster-wall">
         <div class="poster-item" data-reveal data-reveal-group="posters"><img src="images/xp-poster-welcome.png" alt="Welcome to Xparience — a new era of intentional dating" loading="lazy"></div>
@@ -469,17 +477,25 @@
         <div class="poster-item" data-reveal data-reveal-group="posters"><img src="images/xp-poster-beamongfirst.png" alt="Be among the first to experience Xparience campaign poster" loading="lazy"></div>
         <div class="poster-item" data-reveal data-reveal-group="posters"><img src="images/xp-poster-launchingsoon.png" alt="Xparience is launching soon campaign poster" loading="lazy"></div>
       </div>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="cs-section" data-reveal>
-  <div class="wrap cs-section-inner">
-    <div class="cs-label">05 — Outcome</div>
-    <div class="cs-body">
-      <h2>Re-hired on the strength of the work</h2>
-      <p>Though Xparience is still in development, the redesign work was well received internally. Shifting the personality quiz and onboarding questions from open-ended typing to multiple-choice selection, aimed at reducing drop-off and improving conversion, resonated with the project owner, project manager, developers, and testers who tried it.</p>
-      <p>The report-user flow was similarly well received — and that response led directly to being re-hired to design the platform's admin dashboard, a strong internal validation signal, if not a public metric. Beyond the deliverables, the project broadened my range as a designer: it was my first time working within an existing product's design language rather than starting from scratch, and it pushed me further into marketing and graphic design through the website and poster work — experience that's since become a core part of my skill set.</p>
+<section class="case-outcome" id="case-outcome" aria-labelledby="case-outcome-title">
+  <div class="wrap">
+    <div class="case-outcome-grid">
+      <div>
+        <p class="case-kicker">Outcome</p>
+        <h2 id="case-outcome-title">Re-engaged for a second design phase</h2>
+        <p>The onboarding and reporting designs were positively received by the project owner, manager, developers and testers. I was re-hired to design the admin dashboard. This is qualitative stakeholder validation during development.</p>
+        <a href="contact.html">Discuss this project with me <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="case-measurement">
+        <h3>What I would measure next</h3>
+        <p>When the app launches, track onboarding completion, drop-off by question type and successful completion of safety tasks. Review moderation response time and repeat reports as operational measures.</p>
+        <p class="case-evidence-note">These are proposed measures. Performance results are not available in this case study.</p>
+      </div>
     </div>
   </div>
 </section>

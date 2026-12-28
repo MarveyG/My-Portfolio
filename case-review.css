@@ -1,0 +1,271 @@
+.case-brief,
+.case-decisions,
+.case-outcome {
+  padding-block: clamp(38px, 6vw, 84px);
+  border-block-start: 1px solid var(--case-rule);
+}
+
+.case-brief h2,
+.case-decisions h2,
+.case-outcome h2 {
+  margin: 0 0 clamp(18px, 3vw, 32px);
+  font: 400 clamp(2.3rem, 5vw, 4.5rem)/1.04 var(--serif);
+  letter-spacing: -.045em;
+  text-wrap: pretty;
+}
+
+.case-brief-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  border-block: 1px solid var(--case-rule);
+}
+
+.case-brief-grid > div {
+  min-width: 0;
+  padding: 20px clamp(14px, 2.6vw, 32px);
+}
+
+.case-brief-grid > div:first-child {
+  padding-inline-start: 0;
+}
+
+.case-brief-grid > div + div {
+  border-inline-start: 1px solid var(--case-rule);
+}
+
+.case-brief-grid dt {
+  margin-bottom: 8px;
+  color: var(--case-accent);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.case-brief-grid dd,
+.case-decision p,
+.case-outcome p {
+  margin: 0;
+  color: var(--paper-dim);
+  line-height: 1.65;
+}
+
+.case-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-top: 12px;
+}
+
+.case-quick-links a,
+.case-outcome a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--case-accent);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.case-decisions,
+.case-outcome {
+  scroll-margin-top: 70px;
+}
+
+.case-decisions {
+  background: var(--ink-deep);
+}
+
+.case-decision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.case-decision {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: clamp(15px, 2.4vw, 28px);
+  border: 1px solid var(--case-rule);
+  border-radius: 12px;
+  background: var(--ink-raised);
+}
+
+.case-decision h3,
+.case-measurement h3,
+.case-user-scenario h3,
+.case-subhead {
+  margin: 0;
+  font: 500 clamp(1.35rem, 2.3vw, 2rem)/1.15 var(--serif);
+  letter-spacing: -.025em;
+}
+
+.decision-artifact {
+  display: grid;
+  grid-template-rows: 190px auto;
+  min-width: 0;
+  margin-top: auto;
+  border: 1px solid var(--case-rule);
+  border-radius: 8px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, var(--case-hero-glow), var(--case-hero-base));
+}
+
+.decision-artifact img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.decision-artifact > span:not(.decision-phone-preview) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.decision-phone-preview {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding-top: 5px;
+}
+
+.decision-phone-preview img {
+  width: 87px;
+  height: auto;
+  margin-inline: auto;
+  border: 2px solid #151922;
+  border-radius: 8px;
+}
+
+.decision-artifact:hover > span:not(.decision-phone-preview) {
+  color: var(--case-accent);
+  text-decoration: underline;
+}
+
+.case-user-scenario {
+  margin-block: 24px;
+  padding: 18px 20px;
+  border-inline-start: 3px solid var(--case-accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--ink-raised);
+}
+
+.case-user-scenario p {
+  margin: 8px 0 0;
+}
+
+.case-subhead {
+  margin-block: 36px 16px;
+}
+
+.case-supporting-wrap {
+  margin-block: 24px;
+}
+
+.case-supporting {
+  margin-block: 22px;
+  padding-inline: 16px;
+  border: 1px solid var(--case-rule);
+  border-radius: 9px;
+  background: var(--ink-raised);
+}
+
+.case-supporting > summary {
+  display: list-item;
+  min-height: 48px;
+  align-content: center;
+  padding-block: 12px;
+  font-weight: 650;
+  color: var(--case-accent);
+  cursor: pointer;
+}
+
+.case-supporting[open] > summary {
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--case-rule);
+}
+
+.case-supporting > .wrap {
+  padding-inline: 0;
+}
+
+.case-outcome-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, .8fr);
+  gap: clamp(18px, 5vw, 66px);
+  align-items: start;
+}
+
+.case-measurement {
+  display: grid;
+  gap: 12px;
+  padding: clamp(18px, 3vw, 34px);
+  border-radius: 12px;
+  border: 1px solid var(--case-rule);
+  background: var(--ink-raised);
+}
+
+.case-measurement .case-evidence-note {
+  font-size: .87rem;
+  color: var(--muted);
+}
+
+.case-outcome .case-kicker {
+  margin-bottom: 10px;
+  color: var(--case-accent);
+}
+
+@media (max-width: 760px) {
+  .case-brief-grid,
+  .case-decision-grid,
+  .case-outcome-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .case-brief-grid > div {
+    padding-inline: 0;
+  }
+
+  .case-brief-grid > div + div {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--case-rule);
+  }
+
+  .case-decision {
+    gap: 9px;
+  }
+
+  .decision-artifact {
+    grid-template-rows: 190px auto;
+  }
+
+  .case-supporting {
+    padding-inline: 10px;
+  }
+}
+
+/* Theme changes should immediately update the next-project card colors. */
+.case-story .cs-nextprev .np-card {
+  transition: transform 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-story .cs-nextprev .np-card:hover {
+    transform: none;
+  }
+}

@@ -14,7 +14,8 @@
     '.editorial-gallery .editorial-frame', '.home-invitation h2', '.home-invitation .editorial-button',
     '.cs-section .cs-body > h2', '.cs-section .cs-label', '.cs-shot-figure',
     '.cs-shot-grid > div', '.marves-editorial h2', '.marves-boards figure',
-    '.case-flow > h2', '.cs-nextprev .np-card'
+    '.case-flow > h2', '.cs-nextprev .np-card', '.case-brief h2', '.case-brief-grid > div',
+    '.case-decisions h2', '.case-decision', '.case-outcome-grid > div'
   ].join(',');
   var depthSelector = [
     '.editorial-hero', '.case-editorial', '.editorial-collage .editorial-frame',
