@@ -222,6 +222,15 @@
     return demo;
   }
 
+  function openLinkedJourney() {
+    const id = location.hash.slice(1);
+    if (!Object.hasOwn(configurations, id)) return;
+    const target = document.getElementById(id);
+    if (!target) return;
+    if (target.tagName === 'DETAILS') target.open = true;
+    requestAnimationFrame(() => target.scrollIntoView({block: 'start', behavior: 'instant'}));
+  }
+
   for (const [id, configuration] of Object.entries(configurations)) {
     const container = document.getElementById(id);
     if (!container) continue;
@@ -238,4 +247,6 @@
       container.after(demo);
     }
   }
+  openLinkedJourney();
+  window.addEventListener("hashchange", openLinkedJourney);
 })();

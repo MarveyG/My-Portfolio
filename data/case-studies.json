@@ -13,6 +13,7 @@
       "tags": ["E-commerce", "Vendor tools", "Payments"],
       "panelColor": "#6C3FC5",
       "link": "case-study-marves.html",
+      "demos": [{"label": "Seller workspace", "target": "seller-management"}, {"label": "Buyer checkout", "target": "checkout-details"}, {"label": "Seller onboarding", "target": "product-flow"}],
       "custom": true,
       "media": {
         "primary": { "src": "images/marves-home-discovery.jpg", "alt": "Marves homepage product discovery grid and category navigation" },
@@ -31,6 +32,7 @@
       "tags": ["Mobile app", "Web", "Admin dashboard"],
       "panelColor": "#006989",
       "link": "case-study-xparience.html",
+      "demos": [{"label": "Mobile app", "target": "mobile-onboarding"}, {"label": "Admin dashboard", "target": "admin-operations"}, {"label": "Virtual dates", "target": "mobile-dates"}],
       "custom": true,
       "media": {
         "primary": { "src": "images/xp-admin-dashboard.png", "alt": "Xparience admin dashboard overview" },
@@ -50,6 +52,7 @@
       "tags": ["SaaS", "Multi-tenant", "Assessment UX"],
       "panelColor": "#19132D",
       "link": "case-study-mindshift.html",
+      "demos": [{"label": "Client assessment", "target": "client-journey"}, {"label": "Admin tools", "target": "admin-journey"}, {"label": "Coach workspace", "target": "coach-journey"}],
       "custom": true,
       "media": {
         "primary": { "src": "images/mindshift-site-home-crop.png", "alt": "Mindshift marketing website homepage" },
@@ -69,6 +72,7 @@
       "tags": ["Fintech", "Admin dashboard", "Compliance"],
       "panelColor": "#1E59BF",
       "link": "case-study-vetlep.html",
+      "demos": [{"label": "Member & lending", "target": "member-journey"}, {"label": "Issue management", "target": "admin-journey"}, {"label": "Business tools", "target": "business-administration"}],
       "custom": true,
       "media": {
         "primary": { "src": "images/vetlep-dashboard.png", "alt": "Vetlep lending dashboard showing performance metrics" },

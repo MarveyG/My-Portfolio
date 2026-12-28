@@ -67,15 +67,44 @@
     grid.closest(".home-impact").hidden = false;
   }
 
+  function demoLink(item, demo, className) {
+    return '<a class="' + className + '" href="' + escapeText(item.link + '#' + demo.target) +
+      '" aria-label="Try ' + escapeText(item.title + ' ' + demo.label) + ' demo">' +
+      escapeText(demo.label) + '<span aria-hidden="true">↗</span></a>';
+  }
+
+  function demoMarkup(item) {
+    if (!item.demos || !item.demos.length) return "";
+    return '<div class="project-demo-links" aria-label="' + escapeText(item.title) + ' interactive demos">' +
+      '<span class="project-demo-label">Interactive demos</span>' +
+      '<div class="project-demo-actions">' +
+      item.demos.map(function (demo) { return demoLink(item, demo, "project-demo-link"); }).join("") +
+      '</div></div>';
+  }
+
+  function renderDemos(items) {
+    var grid = document.querySelector("[data-project-demos]");
+    if (!grid) return;
+    var projects = items.filter(function (item) { return item.demos && item.demos.length; });
+    if (!projects.length) return;
+    grid.innerHTML = projects.map(function (item) {
+      return '<div class="home-demo-card">' +
+        '<h3>' + escapeText(item.title) + '</h3>' +
+        item.demos.slice(0, 2).map(function (demo) { return demoLink(item, demo, "home-demo-link"); }).join("") +
+        '</div>';
+    }).join("");
+    grid.closest(".home-demos").hidden = false;
+  }
+
   function cardMarkup(item, i) {
     var tags = (item.tags || []).map(function (t) { return '<span class="tag">' + t + '</span>'; }).join("");
     var style = item.panelColor ? ' style="--panel:' + item.panelColor + '"' : "";
     return (
-      '<a href="' + item.link + '" class="project-card" data-index="' +
+      '<article class="project-card" data-project="' + escapeText(item.slug) + '" data-index="' +
       String(i + 1).padStart(2, "0") + '"' + style + ' data-reveal data-reveal-group="projects">' +
         '<div class="project-body">' +
           '<div class="project-index">' + item.indexLabel + '</div>' +
-          '<h3>' + item.title + '</h3>' +
+          '<h3><a href="' + escapeText(item.link) + '">' + escapeText(item.title) + '</a></h3>' +
           '<div class="project-role">' + item.role + '</div>' +
           impactMarkup(item) +
           '<p class="project-desc">' + item.description + '</p>' +
@@ -83,12 +112,13 @@
             '<span class="status ' + item.status.class + '">' + item.status.label + '</span>' +
             tags +
           '</div>' +
-          '<span class="project-link">Read case study →</span>' +
+          demoMarkup(item) +
+          '<a class="project-link" href="' + escapeText(item.link) + '" aria-label="Read ' + escapeText(item.title) + ' case study">Read case study →</a>' +
         '</div>' +
-        '<div class="project-media mockup-stage" data-preview-motion aria-label="' + item.title + ' preview screens">' +
+        '<a href="' + escapeText(item.link) + '" class="project-media mockup-stage" data-preview-motion aria-label="View ' + escapeText(item.title) + ' case study">' +
           mediaMarkup(item.media) +
-        '</div>' +
-      '</a>'
+        '</a>' +
+      '</article>'
     );
   }
 
@@ -98,6 +128,7 @@
     items = items.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
     container.innerHTML = items.map(cardMarkup).join("\n");
     renderImpact(items);
+    renderDemos(items);
     if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     var observer = new IntersectionObserver(function (entries) {

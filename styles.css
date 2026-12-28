@@ -2768,7 +2768,7 @@ section.block-line { border-top: 1px solid var(--ink-line); }
 }
 
 /* Marves storefront preview */
-.project-card[href="case-study-marves.html"] .mockup-stage {
+.project-card[data-project="marves"] .mockup-stage {
   display: grid;
   place-items: center;
   padding: clamp(12px, 2.5vw, 28px);

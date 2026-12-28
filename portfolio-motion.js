@@ -167,8 +167,19 @@
   }, { passive: true });
   document.documentElement.addEventListener('pointerleave', resetPointer);
   pointer.addEventListener('change', resetPointer);
+  function handleTransitionSkip(event) {
+    if (!event.viewTransition) return;
+    // A native navigation transition can be skipped by the browser (for example, a deep link).
+    event.viewTransition.ready.catch(function () {});
+    event.viewTransition.finished.catch(function () {});
+    event.viewTransition.updateCallbackDone.catch(function () {});
+  }
+
+  window.addEventListener('pageswap', handleTransitionSkip);
   window.addEventListener('pagereveal', function (event) {
+    handleTransitionSkip(event);
     if (!event.viewTransition || !document.querySelector('.case-masthead')) return;
+    if (location.hash) return;
     sharedTitleTransition = true;
     // The browser is already animating the title from its outgoing snapshot.
     var title = document.querySelector('.case-masthead h1');
@@ -200,10 +211,13 @@
   var nativeTransition = 'onpageswap' in window && 'onpagereveal' in window;
   var activeTitle = null;
   var navigationTimer = 0;
+  var directNavigationStyle = null;
 
   function reset() {
     clearTimeout(navigationTimer);
     navigationTimer = 0;
+    if (directNavigationStyle) directNavigationStyle.remove();
+    directNavigationStyle = null;
     document.documentElement.classList.remove('case-navigation-out');
     if (activeTitle) activeTitle.style.removeProperty('view-transition-name');
     activeTitle = null;
@@ -218,8 +232,8 @@
     if (destination.origin !== location.origin || !/\/case-study-(marves|xparience|mindshift|vetlep)\.html$/.test(destination.pathname)) return;
     if (destination.pathname === location.pathname) return;
 
-    if (nativeTransition) {
-      var title = link.querySelector('.project-body h3');
+    if (nativeTransition && !destination.hash) {
+      var title = link.closest('.project-card')?.querySelector('.project-body h3') || link.querySelector('.project-body h3');
       if (title) {
         if (activeTitle) activeTitle.style.removeProperty('view-transition-name');
         activeTitle = title;
@@ -233,6 +247,12 @@
       return;
     }
     event.preventDefault();
+    // Direct links use the short page fade so the browser can land at the demo immediately.
+    if (nativeTransition && destination.hash) {
+      directNavigationStyle = document.createElement('style');
+      directNavigationStyle.textContent = '@view-transition { navigation: none; }';
+      document.head.append(directNavigationStyle);
+    }
     document.documentElement.classList.add('case-navigation-out');
     navigationTimer = setTimeout(function () {
       navigationTimer = 0;
