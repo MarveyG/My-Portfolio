@@ -28,6 +28,7 @@
   var hovered = null;
   var pendingPointer = null;
   var enabled = false;
+  var sharedTitleTransition = false;
 
   var progress = document.createElement('span');
   progress.className = 'motion-progress';
@@ -38,6 +39,7 @@
     if (seen.has(element) || reduced.matches) return;
     seen.add(element);
     var title = element.matches('h1');
+    if (title && sharedTitleTransition) return;
     var visual = element.matches('.editorial-frame, .case-cover-frame, .marves-stage, .cs-shot-figure, .cs-shot-grid > div, .marves-boards figure, .profile-portrait');
     var frames = title
       ? [{ opacity: .25, clipPath: 'inset(0 0 85% 0)', translate: '0 32px' }, { opacity: 1, clipPath: 'inset(0 -5% -12% -5%)', translate: '0 0' }]
@@ -68,6 +70,7 @@
       else {
         depth.delete(entry.target);
         entry.target.style.removeProperty('--scene-y');
+        entry.target.style.removeProperty('--stage-enter');
       }
     });
     schedule();
@@ -108,6 +111,11 @@
       var rect = element.getBoundingClientRect();
       var offset = (height / 2 - (rect.top + rect.height / 2)) / height;
       element.style.setProperty('--scene-y', Math.max(-15, Math.min(15, offset * 24)) + 'px');
+      if (element.closest('.home-work, .home-gallery, .editorial-collage')) {
+        // 1 at the bottom edge, 0 once the artwork has reached the viewing area.
+        var entry = Math.min(1, Math.max(0, (rect.top - height * .42) / (height * .58)));
+        element.style.setProperty('--stage-enter', entry);
+      }
     });
     if (hovered && pendingPointer) {
       var bounds = hovered.getBoundingClientRect();
@@ -136,7 +144,10 @@
       entrances.disconnect();
       scenes.disconnect();
       animations.forEach(function (animation) { animation.cancel(); });
-      depth.forEach(function (element) { element.style.removeProperty('--scene-y'); });
+      depth.forEach(function (element) {
+        element.style.removeProperty('--scene-y');
+        element.style.removeProperty('--stage-enter');
+      });
       depth.clear();
       resetPointer();
       pendingPointer = null;
@@ -155,6 +166,15 @@
   }, { passive: true });
   document.documentElement.addEventListener('pointerleave', resetPointer);
   pointer.addEventListener('change', resetPointer);
+  window.addEventListener('pagereveal', function (event) {
+    if (!event.viewTransition || !document.querySelector('.case-masthead')) return;
+    sharedTitleTransition = true;
+    // The browser is already animating the title from its outgoing snapshot.
+    var title = document.querySelector('.case-masthead h1');
+    title.getAnimations().forEach(function (animation) {
+      if (animations.has(animation)) animation.cancel();
+    });
+  });
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', schedule, { passive: true });
   window.addEventListener('load', schedule, { once: true });
@@ -170,4 +190,60 @@
     }).observe(projects, { childList: true, subtree: true });
   }
   syncPreference();
+})();
+
+/* Preserve ordinary links, including opening in new tabs. On supporting browsers
+   the old and new documents share the selected project's title. */
+(function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var nativeTransition = 'onpageswap' in window && 'onpagereveal' in window;
+  var activeTitle = null;
+  var navigationTimer = 0;
+
+  function reset() {
+    clearTimeout(navigationTimer);
+    navigationTimer = 0;
+    document.documentElement.classList.remove('case-navigation-out');
+    if (activeTitle) activeTitle.style.removeProperty('view-transition-name');
+    activeTitle = null;
+  }
+
+  document.addEventListener('click', function (event) {
+    if (event.defaultPrevented || reduced.matches || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var link = event.target.closest('a[href]');
+    if (!link || link.target || link.hasAttribute('download')) return;
+    var destination = new URL(link.href, location.href);
+    if (destination.origin !== location.origin || !/\/case-study-(marves|xparience|mindshift|vetlep)\.html$/.test(destination.pathname)) return;
+    if (destination.pathname === location.pathname) return;
+
+    if (nativeTransition) {
+      var title = link.querySelector('.project-body h3');
+      if (title) {
+        if (activeTitle) activeTitle.style.removeProperty('view-transition-name');
+        activeTitle = title;
+        activeTitle.style.viewTransitionName = 'case-project-title';
+      }
+      return;
+    }
+
+    if (navigationTimer) {
+      event.preventDefault();
+      return;
+    }
+    event.preventDefault();
+    document.documentElement.classList.add('case-navigation-out');
+    navigationTimer = setTimeout(function () {
+      navigationTimer = 0;
+      location.assign(destination.href);
+    }, 210);
+  });
+
+  // A cached homepage should never retain an outgoing fade or a shared title.
+  window.addEventListener('pageshow', reset);
+  reduced.addEventListener('change', function () {
+    if (!reduced.matches || !navigationTimer) return;
+    // Finish the already requested navigation without interrupting it.
+    document.documentElement.classList.remove('case-navigation-out');
+  });
 })();

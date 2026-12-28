@@ -143,3 +143,102 @@ html.motion-ready body .nav::after { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .motion-progress { display: none; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-ready :is(.home-work, .home-gallery, .editorial-collage) .motion-depth {
+    --stage-enter: 0;
+    --stage-vertical: 88px;
+    --stage-horizontal: 48px;
+  }
+
+  .motion-ready .home-work .motion-depth .mockup-window {
+    translate: calc(var(--mouse-x) - var(--stage-enter) * var(--stage-horizontal))
+      calc(var(--scene-y) + var(--mouse-y) + var(--stage-enter) * var(--stage-vertical));
+    rotate: calc(var(--stage-enter) * -3deg);
+    scale: calc(1 - var(--stage-enter) * .10);
+    opacity: calc(1 - var(--stage-enter) * .26);
+    transition: translate 110ms ease-out, rotate 110ms ease-out, scale 110ms ease-out, opacity 110ms linear, transform 400ms ease-out;
+  }
+
+  .motion-ready .home-work .motion-depth .mockup-phone,
+  .motion-ready .home-work .motion-depth .mockup-secondary {
+    translate: calc(var(--mouse-x) + var(--stage-enter) * var(--stage-horizontal))
+      calc(var(--scene-y) * -.55 + var(--mouse-y) + var(--stage-enter) * var(--stage-vertical) * .7);
+    rotate: calc(var(--stage-enter) * 4deg);
+    scale: calc(1 - var(--stage-enter) * .09);
+    opacity: calc(1 - var(--stage-enter) * .24);
+    transition: translate 110ms ease-out, rotate 110ms ease-out, scale 110ms ease-out, opacity 110ms linear, transform 400ms ease-out;
+  }
+
+  .motion-ready .home-work .motion-depth .macbook,
+  .motion-ready .editorial-collage .motion-depth .macbook {
+    translate: var(--mouse-x) calc(var(--scene-y) * .5 + var(--mouse-y) + var(--stage-enter) * var(--stage-vertical));
+    scale: calc(1 - var(--stage-enter) * .1);
+    opacity: calc(1 - var(--stage-enter) * .24);
+    transition: translate 110ms ease-out, scale 110ms ease-out, opacity 110ms linear;
+  }
+
+  .motion-ready :is(.home-gallery, .editorial-collage) .motion-depth .editorial-art > :is(img, .editorial-quiz-pair) {
+    translate: 0 calc(var(--stage-enter) * var(--stage-vertical) * .6);
+    scale: calc(1 - var(--stage-enter) * .07);
+    opacity: calc(1 - var(--stage-enter) * .24);
+    transition: translate 110ms ease-out, scale 110ms ease-out, opacity 110ms linear, transform 400ms ease-out;
+  }
+
+  .case-navigation-out main {
+    opacity: .35;
+    translate: 0 -12px;
+    transition: opacity 210ms ease-in, translate 210ms ease-in;
+  }
+
+  /* Native same-origin navigation transitions where supported. */
+  @view-transition {
+    navigation: auto;
+  }
+
+  .case-story .case-masthead h1 {
+    view-transition-name: case-project-title;
+  }
+
+  ::view-transition-old(root) {
+    animation: case-page-out 280ms ease-in both;
+  }
+
+  ::view-transition-new(root) {
+    animation: case-page-in 460ms cubic-bezier(.16,.84,.3,1) both;
+  }
+
+  ::view-transition-group(case-project-title) {
+    animation-duration: 540ms;
+    animation-timing-function: cubic-bezier(.16,.84,.3,1);
+  }
+
+  @keyframes case-page-out {
+    to { opacity: 0; transform: translateY(-18px); }
+  }
+
+  @keyframes case-page-in {
+    from { opacity: .25; transform: translateY(28px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .motion-ready :is(.home-work, .home-gallery, .editorial-collage) .motion-depth {
+    --stage-vertical: 38px;
+    --stage-horizontal: 16px;
+  }
+
+  .motion-ready .home-work .motion-depth :is(.mockup-window, .mockup-phone) {
+    rotate: 0deg;
+  }
+
+  ::view-transition-group(case-project-title) {
+    animation-duration: 360ms;
+  }
+
+  ::view-transition-new(root),
+  ::view-transition-old(root) {
+    animation-duration: 280ms;
+  }
+}
