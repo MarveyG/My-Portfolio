@@ -86,7 +86,8 @@
 .editorial-intro h1 {
   margin: 0;
   font: 400 clamp(3.1rem, 10.6vw, 9.3rem)/0.95 var(--serif);
-  letter-spacing: -0.072em;
+  letter-spacing: -0.045em;
+  word-spacing: 0.04em;
   text-wrap: balance;
 }
 
@@ -547,5 +548,11 @@
 
   .project-impact {
     margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  body.portfolio-editorial .editorial-intro h1 {
+    font-size: clamp(2.65rem, 11.8vw, 3.15rem);
   }
 }

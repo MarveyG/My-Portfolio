@@ -15,7 +15,7 @@
       "link": "case-study-marves.html",
       "custom": true,
       "media": {
-        "primary": { "src": "images/marves-marketplace-home.jpg", "alt": "Marves marketplace homepage with product discovery and seller sign-up" },
+        "primary": { "src": "images/marves-home-discovery.jpg", "alt": "Marves homepage product discovery grid and category navigation" },
         "layout": "stage-macbook"
       }
     },
@@ -25,7 +25,7 @@
       "indexLabel": "02 · Dating & Relationships",
       "title": "Xparience",
       "role": "Product Designer",
-      "description": "Redesigned onboarding and match logic for a premium dating app, then built its full marketing site, admin dashboard, and campaign posters.",
+      "description": "Redesigned onboarding, compatibility preferences and safety for a dating app, then designed its admin dashboard, marketing site and campaign assets.",
       "impact": {"value": "Re-engaged", "label": "Second design engagement", "detail": "Returned to design admin tools after the consumer-app work. Positive reviewer feedback on date suggestions."},
       "status": { "label": "In development", "class": "status-dev" },
       "tags": ["Mobile app", "Web", "Admin dashboard"],
