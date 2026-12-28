@@ -17,3 +17,33 @@
   .desktop-preview .macbook { padding-inline: 1%; }
   .desktop-preview-actions { gap: 3px 7px; }
 }
+
+/* Full-length mobile app exports stay readable inside a handset frame. */
+.phone-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 20px;
+  margin: 28px 0;
+  align-items: start;
+}
+.phone-preview .phone-shot {
+  width: min(100%, 280px);
+  background: white;
+}
+.phone-preview .desktop-scroll {
+  border-radius: 17px;
+}
+.phone-preview .desktop-scroll img {
+  width: 100%;
+  height: auto;
+  object-fit: initial;
+}
+.phone-preview .desktop-scroll.is-zoomed img {
+  width: max(135%, 430px);
+}
+@media (max-width: 900px) {
+  .phone-preview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .phone-preview-grid { grid-template-columns: minmax(0, 1fr); }
+}
