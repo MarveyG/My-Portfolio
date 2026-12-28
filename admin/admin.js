@@ -245,6 +245,7 @@ function buildItemFromForm() {
     order: existing.order || (state.items.length + 1),
     impact: existing.impact,
     demos: existing.demos,
+    demoPreview: existing.demoPreview,
     indexLabel: f.indexLabel.value.trim(),
     title: f.title.value.trim(),
     role: f.role.value.trim(),

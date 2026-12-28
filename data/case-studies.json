@@ -13,6 +13,7 @@
       "tags": ["E-commerce", "Vendor tools", "Payments"],
       "panelColor": "#6C3FC5",
       "link": "case-study-marves.html",
+      "demoPreview": [{"label": "Seller dashboard", "target": "seller-management", "image": {"src": "images/home-demo-marves-1.webp", "width": 920, "height": 626}}, {"label": "Product inventory", "target": "seller-management", "image": {"src": "images/home-demo-marves-2.webp", "width": 920, "height": 626}}, {"label": "Buyer checkout", "target": "checkout-details", "image": {"src": "images/home-demo-marves-3.webp", "width": 920, "height": 626}}],
       "demos": [{"label": "Seller workspace", "target": "seller-management"}, {"label": "Buyer checkout", "target": "checkout-details"}, {"label": "Seller onboarding", "target": "product-flow"}],
       "custom": true,
       "media": {
@@ -32,6 +33,7 @@
       "tags": ["Mobile app", "Web", "Admin dashboard"],
       "panelColor": "#006989",
       "link": "case-study-xparience.html",
+      "demoPreview": [{"label": "Compatibility and matching", "target": "mobile-onboarding", "image": {"src": "images/home-demo-xparience-1.webp", "width": 920, "height": 1155}, "phone": {"src": "images/home-demo-xparience-1-phone.webp", "width": 375, "height": 2710}}, {"label": "Virtual game date", "target": "mobile-dates", "image": {"src": "images/home-demo-xparience-2.webp", "width": 920, "height": 1422}, "phone": {"src": "images/home-demo-xparience-2-phone.webp", "width": 375, "height": 812}}, {"label": "Trust and safety", "target": "admin-operations", "image": {"src": "images/home-demo-xparience-3.webp", "width": 920, "height": 1464}, "phone": {"src": "images/home-demo-xparience-3-phone.webp", "width": 375, "height": 812}}],
       "demos": [{"label": "Mobile app", "target": "mobile-onboarding"}, {"label": "Admin dashboard", "target": "admin-operations"}, {"label": "Virtual dates", "target": "mobile-dates"}],
       "custom": true,
       "media": {
@@ -52,6 +54,7 @@
       "tags": ["SaaS", "Multi-tenant", "Assessment UX"],
       "panelColor": "#19132D",
       "link": "case-study-mindshift.html",
+      "demoPreview": [{"label": "Client dashboard", "target": "client-journey", "image": {"src": "images/home-demo-mindshift-1.webp", "width": 920, "height": 1230}}, {"label": "Coach session calendar", "target": "coach-journey", "image": {"src": "images/home-demo-mindshift-2.webp", "width": 920, "height": 654}}, {"label": "Assessment management", "target": "admin-journey", "image": {"src": "images/home-demo-mindshift-3.webp", "width": 920, "height": 1533}}],
       "demos": [{"label": "Client assessment", "target": "client-journey"}, {"label": "Admin tools", "target": "admin-journey"}, {"label": "Coach workspace", "target": "coach-journey"}],
       "custom": true,
       "media": {
@@ -72,6 +75,7 @@
       "tags": ["Fintech", "Admin dashboard", "Compliance"],
       "panelColor": "#1E59BF",
       "link": "case-study-vetlep.html",
+      "demoPreview": [{"label": "Member directory", "target": "member-journey", "image": {"src": "images/home-demo-vetlep-1.webp", "width": 920, "height": 883}}, {"label": "Loan review", "target": "member-journey", "image": {"src": "images/home-demo-vetlep-2.webp", "width": 920, "height": 930}}, {"label": "Recovery planning", "target": "admin-journey", "image": {"src": "images/home-demo-vetlep-3.webp", "width": 920, "height": 818}}],
       "demos": [{"label": "Member & lending", "target": "member-journey"}, {"label": "Issue management", "target": "admin-journey"}, {"label": "Business tools", "target": "business-administration"}],
       "custom": true,
       "media": {

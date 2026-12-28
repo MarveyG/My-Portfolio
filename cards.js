@@ -82,18 +82,157 @@
       '</div></div>';
   }
 
+  function previewImage(image) {
+    return '<img src="' + escapeText(image.src) + '" width="' + Number(image.width) +
+      '" height="' + Number(image.height) + '" alt="" loading="lazy" decoding="async">';
+  }
+
+  function previewMarkup(item) {
+    var slides = item.demoPreview || [];
+    if (!slides.length) return "";
+    var first = slides[0];
+    var scenes = slides.map(function (slide, index) {
+      var devices = '<div class="macbook home-preview-device"><div class="macbook-display">' +
+        previewImage(slide.image) + '</div></div>';
+      if (slide.phone) {
+        devices += '<div class="home-preview-phone">' + previewImage(slide.phone) + '</div>';
+      }
+      return '<div class="home-demo-slide' + (index === 0 ? ' is-active' : '') +
+        (slide.phone ? ' home-demo-dual' : '') + '" data-label="' + escapeText(slide.label) +
+        '" data-destination="' + escapeText(item.link + '#' + slide.target) + '">' + devices + '</div>';
+    }).join("");
+    return '<a class="home-demo-visual" href="' + escapeText(item.link + '#' + first.target) +
+      '" aria-label="Open ' + escapeText(item.title + ' ' + first.label) + ' demo">' +
+      '<div class="home-demo-scenes" aria-hidden="true">' + scenes + '</div>' +
+      '<span class="home-demo-open">Open demo <span aria-hidden="true">↗</span></span></a>' +
+      '<div class="home-demo-preview-nav"><p class="home-demo-current">' + escapeText(first.label) + '</p>' +
+      '<div class="home-demo-dots" role="group" aria-label="' + escapeText(item.title) + ' preview screens">' +
+      slides.map(function (slide, index) {
+        return '<button type="button" class="home-demo-dot" aria-label="Preview ' + escapeText(slide.label) +
+          '" aria-pressed="' + (index === 0) + '" data-preview-index="' + index + '"><span></span></button>';
+      }).join("") + '</div></div>';
+  }
+
   function renderDemos(items) {
     var grid = document.querySelector("[data-project-demos]");
     if (!grid) return;
     var projects = items.filter(function (item) { return item.demos && item.demos.length; });
     if (!projects.length) return;
     grid.innerHTML = projects.map(function (item) {
-      return '<div class="home-demo-card">' +
+      return '<article class="home-demo-card" data-preview-project="' + escapeText(item.title) +
+        '" style="--demo-color:' + escapeText(item.panelColor || "#444") + '">' +
         '<h3>' + escapeText(item.title) + '</h3>' +
-        item.demos.slice(0, 2).map(function (demo) { return demoLink(item, demo, "home-demo-link"); }).join("") +
-        '</div>';
+        previewMarkup(item) +
+        '<div class="home-demo-links">' +
+        item.demos.map(function (demo) { return demoLink(item, demo, "home-demo-link"); }).join("") +
+        '</div></article>';
     }).join("");
     grid.closest(".home-demos").hidden = false;
+    initializePreviews(grid);
+  }
+
+  function initializePreviews(grid) {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var toggle = grid.closest(".home-demos").querySelector(".home-demo-motion-toggle");
+    var paused = false;
+    var cards = Array.from(grid.querySelectorAll(".home-demo-card")).filter(function (card) {
+      return card.querySelector(".home-demo-visual");
+    });
+    if (!cards.length || !toggle) return;
+
+    var states = cards.map(function (card, cardIndex) {
+      var visual = card.querySelector(".home-demo-visual");
+      var scenes = Array.from(card.querySelectorAll(".home-demo-slide"));
+      var dots = Array.from(card.querySelectorAll(".home-demo-dot"));
+      var currentLabel = card.querySelector(".home-demo-current");
+      var current = 0;
+      var visible = false;
+      var hovered = false;
+      var focused = false;
+      var timer = 0;
+      var change = 0;
+
+      function canPlay() {
+        return visible && !paused && !reduced.matches && !hovered && !focused &&
+          !document.hidden && scenes.length > 1;
+      }
+
+      function sync() {
+        clearTimeout(timer);
+        card.classList.toggle("is-preview-playing", canPlay());
+        if (canPlay()) {
+          timer = setTimeout(function () {
+            show((current + 1) % scenes.length, true).then(sync);
+          }, 4400 + cardIndex * 500);
+        }
+      }
+
+      async function show(index, automatic) {
+        var requested = ++change;
+        if (index === current) return;
+        var next = scenes[index];
+        var images = Array.from(next.querySelectorAll("img"));
+        await Promise.all(images.map(function (image) {
+          return image.decode().catch(function () {});
+        }));
+        if (requested !== change || (automatic && !canPlay()) ||
+            images.some(function (image) { return !image.naturalWidth; })) return;
+        scenes[current].classList.remove("is-active");
+        dots[current].setAttribute("aria-pressed", "false");
+        current = index;
+        next.classList.add("is-active");
+        dots[current].setAttribute("aria-pressed", "true");
+        currentLabel.textContent = next.dataset.label;
+        visual.href = next.dataset.destination;
+        visual.setAttribute("aria-label", "Open " + card.dataset.previewProject + " " + next.dataset.label + " demo");
+      }
+
+      dots.forEach(function (dot, index) {
+        dot.addEventListener("click", function () {
+          clearTimeout(timer);
+          show(index, false).then(sync);
+        });
+      });
+      card.addEventListener("pointerenter", function (event) {
+        if (event.pointerType === "mouse") { hovered = true; sync(); }
+      });
+      card.addEventListener("pointerleave", function (event) {
+        if (event.pointerType === "mouse") { hovered = false; sync(); }
+      });
+      card.addEventListener("focusin", function () { focused = true; sync(); });
+      card.addEventListener("focusout", function (event) {
+        if (!card.contains(event.relatedTarget)) { focused = false; sync(); }
+      });
+
+      return {
+        visual: visual,
+        sync: sync,
+        setVisible: function (value) { visible = value; sync(); }
+      };
+    });
+
+    function updateMotion() {
+      toggle.hidden = reduced.matches || !("IntersectionObserver" in window);
+      toggle.textContent = paused ? "Resume previews" : "Pause previews";
+      toggle.setAttribute("aria-pressed", String(paused));
+      states.forEach(function (state) { state.sync(); });
+    }
+    toggle.addEventListener("click", function () {
+      paused = !paused;
+      updateMotion();
+    });
+    reduced.addEventListener("change", updateMotion);
+    document.addEventListener("visibilitychange", updateMotion);
+    if ("IntersectionObserver" in window) {
+      var byVisual = new Map(states.map(function (state) { return [state.visual, state]; }));
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          byVisual.get(entry.target).setVisible(entry.intersectionRatio >= 0.25);
+        });
+      }, { threshold: 0.25 });
+      states.forEach(function (state) { observer.observe(state.visual); });
+    }
+    updateMotion();
   }
 
   function cardMarkup(item, i) {
