@@ -1,0 +1,148 @@
+.journey-demo {
+  margin-block: 24px 32px;
+  padding: clamp(12px, 2.5vw, 28px);
+  border: 1px solid var(--case-rule);
+  border-radius: 14px;
+  background: var(--ink-raised);
+  min-width: 0;
+}
+.journey-demo-header h3 {
+  color: var(--case-accent);
+  margin: 0 0 8px;
+  font-size: clamp(1.1rem, 2.5vw, 1.65rem);
+}
+.journey-demo-header p,
+.journey-demo-description,
+.journey-demo-status,
+.journey-demo-review {
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+.journey-demo-hint, .journey-demo-description { color: var(--paper-dim); }
+.journey-demo-status { font-size: .85rem; font-weight: 650; color: var(--case-accent); }
+.journey-demo-chooser {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-block: 18px;
+}
+.journey-demo-chooser label { font-weight: 650; font-size: .85rem; }
+.journey-demo-select {
+  min-width: 0;
+  max-width: 100%;
+  flex: 1 1 240px;
+  padding: 10px 12px;
+  min-height: 44px;
+  border: 1px solid var(--case-rule);
+  background: var(--ink-raised);
+  color: var(--paper);
+  border-radius: 7px;
+  font: inherit;
+}
+.journey-demo-screen-title {
+  margin: 0 0 7px;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.journey-demo-stage { max-width: 1050px; }
+.journey-demo-stage .phone-shot { width: min(100%, 320px); }
+.journey-phone-display { position: absolute; inset: 0; }
+.journey-image-layer { position: relative; width: 100%; min-height: 1px; }
+.journey-demo-viewport .journey-image-layer > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  margin: 0;
+}
+.journey-demo-viewport.is-zoomed .journey-image-layer { width: max(150%, 760px); }
+.journey-demo-viewport.is-zoomed .journey-image-layer > img,
+.journey-demo-stage.phone-preview .journey-demo-viewport.is-zoomed .journey-image-layer > img { width: 100%; }
+.journey-demo-stage.phone-preview .journey-demo-viewport.is-zoomed .journey-image-layer { width: max(135%, 430px); }
+.journey-hotspot {
+  position: absolute;
+  top: clamp(22px, var(--hotspot-y), calc(100% - 22px));
+  left: clamp(22px, var(--hotspot-x), calc(100% - 22px));
+  width: max(44px, var(--hotspot-width));
+  height: max(44px, var(--hotspot-height));
+  transform: translate(-50%, -50%);
+  border: 2px solid #fff;
+  border-radius: 7px;
+  outline: 2px solid #1455a7;
+  outline-offset: -1px;
+  background: rgba(29, 101, 192, .17);
+  color: #fff;
+  cursor: pointer;
+  padding: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 4px rgba(255,255,255,.4);
+}
+.journey-hotspot:hover, .journey-hotspot:focus-visible {
+  background: rgba(29, 101, 192, .4);
+  outline: 3px solid #1455a7;
+  outline-offset: 2px;
+}
+.journey-hotspot-number {
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  background: #1455a7;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  font: 700 .78rem/1 var(--sans);
+}
+.journey-demo-navigation, .journey-demo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.journey-demo-navigation { border-top: 1px solid var(--case-rule); padding-top: 12px; }
+.journey-demo-navigation button,
+.journey-demo-action {
+  color: var(--paper);
+  min-height: 44px;
+  background: var(--ink-raised);
+  border: 1px solid var(--case-rule);
+  border-radius: 7px;
+  padding: 8px 12px;
+  font: 600 .85rem/1.35 var(--sans);
+  cursor: pointer;
+}
+.journey-demo-action {
+  background: var(--case-accent);
+  color: var(--ink);
+  border-color: var(--case-accent);
+}
+.journey-demo-navigation button:disabled { opacity: .5; cursor: default; }
+.journey-demo-navigation button:focus-visible,
+.journey-demo-action:focus-visible,
+.journey-demo-select:focus-visible { outline: 2px solid var(--case-accent); outline-offset: 3px; }
+.journey-original-gallery { margin-bottom: 16px; }
+.journey-original-gallery > summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding-block: 12px;
+  font-weight: 650;
+  color: var(--case-accent);
+}
+@media (max-width: 480px) {
+  .journey-demo { margin-inline: -4px; }
+  .journey-demo-navigation > button { flex: 1 1 auto; }
+  .journey-demo-actions > button { flex: 1 1 100%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .journey-image-layer > img { animation: journey-screen-in 180ms ease-out; }
+  @keyframes journey-screen-in {
+    from { opacity: .65; }
+    to { opacity: 1; }
+  }
+}
