@@ -205,3 +205,116 @@
     animation: editorial-arrive 650ms ease-out 100ms both;
   }
 }
+
+.profile-primary-actions {
+  margin-top: 18px;
+}
+
+.profile-about .profile-primary-actions {
+  margin: 0 0 18px;
+}
+
+.profile-career {
+  padding-block: clamp(38px, 6vw, 82px);
+  border-bottom: 1px solid var(--home-rule);
+}
+
+.profile-experience-list {
+  border-top: 1px solid var(--home-rule);
+}
+
+.profile-experience {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.25fr) 106px;
+  align-items: start;
+  gap: 12px 22px;
+  padding-block: clamp(16px, 2.5vw, 28px);
+  border-bottom: 1px solid var(--home-rule);
+}
+
+.profile-experience h3,
+.profile-skill-grid h3,
+.profile-education h3,
+.profile-recruiter-card h3 {
+  margin: 0 0 5px;
+  font: 500 clamp(1.3rem, 2.4vw, 2rem)/1.1 var(--serif);
+  letter-spacing: -.02em;
+}
+
+.profile-experience span,
+.profile-experience p,
+.profile-skill-grid p,
+.profile-education p,
+.profile-recruiter-card p {
+  margin: 0;
+  color: var(--paper-dim);
+  line-height: 1.55;
+}
+
+.profile-experience span {
+  font-size: .86rem;
+}
+
+.profile-experience a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--amber);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+  font-size: .88rem;
+}
+
+.profile-capabilities {
+  background: var(--ink-deep);
+}
+
+.profile-skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.profile-skill-grid article,
+.profile-recruiter-card {
+  padding: clamp(15px, 2.6vw, 30px);
+  border: 1px solid var(--home-rule);
+  border-radius: 10px;
+  background: var(--ink-raised);
+}
+
+.profile-education {
+  margin: 24px 0;
+  padding-block: 18px;
+  border-block: 1px solid var(--home-rule);
+}
+
+.profile-recruiter-card {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.profile-recruiter-card .editorial-button {
+  justify-self: start;
+}
+
+.profile-recruiter-card .editorial-text-link {
+  color: var(--amber);
+}
+
+@media (max-width: 760px) {
+  .profile-experience {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+  .profile-skill-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .profile-primary-actions > .editorial-button,
+  .profile-recruiter-card .editorial-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
