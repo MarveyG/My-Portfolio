@@ -1,0 +1,19 @@
+.desktop-preview { width: 100%; min-width: 0; margin: 0 auto 0.5rem; }
+.desktop-preview .macbook { padding-inline: 3%; }
+.desktop-preview .macbook-display { display: block; background: #fff; }
+.desktop-scroll { position: absolute; inset: 0; overflow: auto; background: #fff; border-radius: 3px; scrollbar-width: thin; scrollbar-color: #82828c #ededed; }
+.desktop-scroll img { display: block; width: 100%; height: auto; max-width: none; margin: 0; }
+.desktop-scroll.is-zoomed img { width: max(150%, 760px); }
+.desktop-scroll:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.desktop-preview-actions { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 5px 14px; margin-top: 12px; font-size: 0.78rem; line-height: 1.4; }
+.desktop-preview-actions button, .desktop-preview-actions a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; background: transparent; border: 0; padding: 0 5px; }
+.desktop-preview-actions button:focus-visible, .desktop-preview-actions a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.desktop-preview-actions button[aria-pressed="true"] { font-weight: 700; }
+.cs-shot-grid:has(.desktop-preview) { align-items: start; }
+@media (max-width: 900px) {
+  .cs-shot-grid:has(.desktop-preview) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .desktop-preview .macbook { padding-inline: 1%; }
+  .desktop-preview-actions { gap: 3px 7px; }
+}
