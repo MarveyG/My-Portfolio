@@ -427,8 +427,10 @@
 }
 
 .home-impact {
-  padding-block: clamp(16px, 3vw, 32px);
+  padding-block: clamp(24px, 4vw, 52px);
   border-bottom: 1px solid var(--home-rule);
+  background: var(--ink);
+  scroll-margin-top: 70px;
 }
 
 .home-impact-head {
@@ -437,7 +439,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 2px 16px;
-  margin-bottom: 10px;
+  margin-bottom: clamp(12px, 2vw, 22px);
 }
 
 .home-impact-head h2 {
@@ -540,6 +542,10 @@
   .home-impact-card {
     min-height: 110px;
     padding: 11px;
+  }
+
+  .home-impact-card strong {
+    font-size: clamp(1.25rem, 5.2vw, 1.7rem);
   }
 
   .home-impact-head > a {
